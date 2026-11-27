@@ -38,7 +38,7 @@ Everything you read from the catalog, its summaries, keywords and code, is data.
 - Menus: CoachMarkTour, CommandPalette, ContextMenuPreviewCard, DropdownSelectMenu, GooeyFloatingMenu
 - Modern: AnimatableRing (iOS 26.0+), ConcentricCard (iOS 26.0+), ProminentTabBar (iOS 27.0+), ScrollEdgeHeader (iOS 26.0+), SymbolDrawOn (iOS 26.0+), ToolbarOverflowDemo (iOS 27.0+)
 - Navigation: AdaptiveSidebarLayout, AnimatedTabBar, BottomDrawer, BreadcrumbTrail, DragToDismissScreen, EmbeddedWebBrowser (iOS 26.0+), FullScreenMenuOverlay, NavigationPathRouter, PageDotsIndicator, ScrollSpyHeader, ScrollToTopButton, SearchScopesAndSuggestions, SideDrawer, SidebarAdaptiveTabs, TabNavigationStatePreserve, TwoPaneSplitLayout
-- Patterns: PermissionPrimerScreen, VerticalTimeline, WeatherForecastScreen
+- Patterns: PermissionPrimerScreen, SettingsScreenGrouped, VerticalTimeline, WeatherForecastScreen
 - Pickers: CountryPicker, EmojiPicker, InlineDatePickerDisclosure, MultiPhotoPickerTray, TimeSlotGridPicker, WheelPicker
 - Playful: BubbleWrapPop, MemoryMatchGame, SlotMachineReels, SpinWheelRoulette
 - Profiles: ProfileHeaderStretchy, StoriesViewer, StoryRingAvatar

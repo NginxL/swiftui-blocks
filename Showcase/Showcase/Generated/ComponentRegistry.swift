@@ -2376,6 +2376,15 @@ enum ComponentRegistry {
             demo: { AnyView(PermissionPrimerScreenDemo()) }
         ),
         ShowcaseEntry(
+            id: "settings-screen-grouped",
+            title: "Settings Screen Grouped",
+            category: "Patterns",
+            summary: "A settings screen like the system one: a profile row and grouped rows with switches, values that push a detail, pickers and actions, filtered by a search field.",
+            keywords: ["settings screen", "preferences", "grouped list", "form", "settings app", "search settings", "profile row", "toggle row", "pantalla de ajustes", "preferencias", "lista agrupada", "formulario", "app ajustes", "buscar ajustes", "fila de perfil", "fila con interruptor"],
+            minIOS: "18.0",
+            demo: { AnyView(SettingsScreenGroupedDemo()) }
+        ),
+        ShowcaseEntry(
             id: "vertical-timeline",
             title: "Vertical Timeline",
             category: "Patterns",

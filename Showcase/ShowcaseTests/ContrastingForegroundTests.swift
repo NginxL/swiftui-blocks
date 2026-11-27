@@ -33,6 +33,7 @@ struct ContrastingForegroundTests {
         ("PermissionPrimerScreen", { PermissionPrimerScreenContrastingForeground(background: $0).resolve(in: EnvironmentValues()) }),
         ("PulseRingButton", { PulseRingButtonContrastingForeground(background: $0).resolve(in: EnvironmentValues()) }),
         ("ScrollToTopButton", { ScrollToTopButtonContrastingForeground(background: $0).resolve(in: EnvironmentValues()) }),
+        ("SettingsScreenGrouped", { SettingsScreenGroupedContrastingForeground(background: $0).resolve(in: EnvironmentValues()) }),
         ("SlotMachineReels", { SlotMachineReelsContrastingForeground(background: $0).resolve(in: EnvironmentValues()) }),
         ("SelectAllChecklist", { SelectAllChecklistContrastingForeground(background: $0).resolve(in: EnvironmentValues()) }),
         ("SettingsToggleRow", { SettingsToggleRowContrastingForeground(background: $0).resolve(in: EnvironmentValues()) }),

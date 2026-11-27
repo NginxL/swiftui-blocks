@@ -1,5 +1,5 @@
 {
-  "count": 331,
+  "count": 332,
   "components": [
     {
       "id": "analog-clock-face",
@@ -10529,6 +10529,51 @@
       "path": "Components/Patterns/PermissionPrimerScreen/PermissionPrimerScreen.swift",
       "preview": "Components/Patterns/PermissionPrimerScreen/PermissionPrimerScreen.webp",
       "rawURL": "https://raw.githubusercontent.com/magnoscg/swiftui-blocks/HEAD/Components/Patterns/PermissionPrimerScreen/PermissionPrimerScreen.swift"
+    },
+    {
+      "id": "settings-screen-grouped",
+      "name": "SettingsScreenGrouped",
+      "title": "Settings Screen Grouped",
+      "category": "Patterns",
+      "summary": "A settings screen like the system one: a profile row and grouped rows with switches, values that push a detail, pickers and actions, filtered by a search field.",
+      "keywords": {
+        "en": [
+          "settings screen",
+          "preferences",
+          "grouped list",
+          "form",
+          "settings app",
+          "search settings",
+          "profile row",
+          "toggle row"
+        ],
+        "es": [
+          "pantalla de ajustes",
+          "preferencias",
+          "lista agrupada",
+          "formulario",
+          "app ajustes",
+          "buscar ajustes",
+          "fila de perfil",
+          "fila con interruptor"
+        ]
+      },
+      "difficulty": "beginner",
+      "minIOS": "18.0",
+      "apis": [
+        "List",
+        "searchable",
+        "NavigationLink",
+        "LabeledContent",
+        "Picker",
+        "ContentUnavailableView"
+      ],
+      "origin": {
+        "kind": "original"
+      },
+      "path": "Components/Patterns/SettingsScreenGrouped/SettingsScreenGrouped.swift",
+      "preview": "Components/Patterns/SettingsScreenGrouped/SettingsScreenGrouped.webp",
+      "rawURL": "https://raw.githubusercontent.com/magnoscg/swiftui-blocks/HEAD/Components/Patterns/SettingsScreenGrouped/SettingsScreenGrouped.swift"
     },
     {
       "id": "vertical-timeline",

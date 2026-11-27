@@ -81,6 +81,10 @@ on `main`.
   drawn checkmark while a spinner marks the current one. It advances by itself
   or through a binding and keeps the current step in view when the list is
   long.
+- Settings Screen Grouped, a settings screen like the system one, with a
+  profile row and grouped rows that hold switches, values that push a detail,
+  pickers, buttons and a destructive action. A search field filters the rows by
+  title, ignoring case and accents.
 
 ### Changed
 
