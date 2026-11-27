@@ -74,6 +74,9 @@ on `main`.
 - Username Availability Field, a lowercase username field that checks the local
   rules and then availability after a pause in typing, with a spinner, a
   checkmark or the reason a name cannot be used.
+- Todo Checklist, a to-do list whose checked tasks are struck through from the
+  leading edge and then move to a collapsible Completed section. It has a field
+  to add tasks, swipe to delete, and a slim progress bar with a count.
 
 ### Changed
 

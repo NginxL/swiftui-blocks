@@ -1905,6 +1905,15 @@ enum ComponentRegistry {
             }
         ),
         ShowcaseEntry(
+            id: "todo-checklist",
+            title: "Todo Checklist",
+            category: "Lists",
+            summary: "A to-do checklist that strikes a task through, moves it to a collapsible Completed section and tracks progress with a slim bar.",
+            keywords: ["todo", "to-do list", "checklist", "checkbox", "strikethrough", "tasks", "progress", "completed", "shopping list", "lista de tareas", "checklist", "casilla", "tachado", "tareas", "progreso", "completadas", "lista de la compra"],
+            minIOS: "18.0",
+            demo: { AnyView(TodoChecklistDemo()) }
+        ),
+        ShowcaseEntry(
             id: "arc-segments-loader",
             title: "Arc Segments Loader",
             category: "Loaders",
