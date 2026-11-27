@@ -53,6 +53,8 @@ on `main`.
   inner highlight and a shadow, for iOS 18 without Liquid Glass. It takes any
   content, a corner radius, a material and an optional tint, and turns opaque
   with Reduce Transparency.
+- Range Bar Chart, a health-style chart of daily ranges with a capsule from low
+  to high, an average marker and a callout for the day you tap or drag to.
 
 ### Changed
 

@@ -1,5 +1,5 @@
 {
-  "count": 322,
+  "count": 323,
   "components": [
     {
       "id": "analog-clock-face",
@@ -2614,6 +2614,53 @@
       "path": "Components/Charts/RadarChart/RadarChart.swift",
       "preview": "Components/Charts/RadarChart/RadarChart.webp",
       "rawURL": "https://raw.githubusercontent.com/magnoscg/swiftui-blocks/HEAD/Components/Charts/RadarChart/RadarChart.swift"
+    },
+    {
+      "id": "range-bar-chart",
+      "name": "RangeBarChart",
+      "title": "Range Bar Chart",
+      "category": "Charts",
+      "summary": "A chart of daily ranges, like a heart rate, with a capsule from low to high, a marker on the average and a callout for the day you touch.",
+      "keywords": {
+        "en": [
+          "range chart",
+          "heart rate",
+          "health",
+          "min max",
+          "floating bars",
+          "swift charts",
+          "daily range",
+          "selection"
+        ],
+        "es": [
+          "gráfico de rangos",
+          "frecuencia cardiaca",
+          "salud",
+          "mínimo y máximo",
+          "barras flotantes",
+          "swift charts",
+          "rango diario",
+          "selección"
+        ]
+      },
+      "difficulty": "beginner",
+      "minIOS": "18.0",
+      "apis": [
+        "Chart",
+        "BarMark",
+        "PointMark",
+        "RuleMark",
+        "chartXSelection",
+        "chartOverlay"
+      ],
+      "origin": {
+        "kind": "inspired",
+        "credit": "The charts of Apple's Health app",
+        "url": "https://www.apple.com/health/"
+      },
+      "path": "Components/Charts/RangeBarChart/RangeBarChart.swift",
+      "preview": "Components/Charts/RangeBarChart/RangeBarChart.webp",
+      "rawURL": "https://raw.githubusercontent.com/magnoscg/swiftui-blocks/HEAD/Components/Charts/RangeBarChart/RangeBarChart.swift"
     },
     {
       "id": "scrollable-bar-chart",

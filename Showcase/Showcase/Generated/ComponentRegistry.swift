@@ -573,6 +573,15 @@ enum ComponentRegistry {
             demo: { AnyView(RadarChartDemo()) }
         ),
         ShowcaseEntry(
+            id: "range-bar-chart",
+            title: "Range Bar Chart",
+            category: "Charts",
+            summary: "A chart of daily ranges, like a heart rate, with a capsule from low to high, a marker on the average and a callout for the day you touch.",
+            keywords: ["range chart", "heart rate", "health", "min max", "floating bars", "swift charts", "daily range", "selection", "gráfico de rangos", "frecuencia cardiaca", "salud", "mínimo y máximo", "barras flotantes", "swift charts", "rango diario", "selección"],
+            minIOS: "18.0",
+            demo: { AnyView(RangeBarChartDemo()) }
+        ),
+        ShowcaseEntry(
             id: "scrollable-bar-chart",
             title: "Scrollable Bar Chart",
             category: "Charts",
