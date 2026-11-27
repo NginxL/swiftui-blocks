@@ -68,6 +68,9 @@ on `main`.
 - Poll Voting Card, a poll whose results stay hidden until you vote, then grow
   in as bars with rolling percentages, a checkmark on your choice and the
   leader in bold. The vote can be changed or taken back.
+- QR Code Card, a card that turns any text into a crisp QR code in the color
+  you choose, with a quiet zone and an optional symbol badge at the center. It
+  shows a placeholder when the text is empty or too long to encode.
 
 ### Changed
 

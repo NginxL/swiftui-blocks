@@ -1,5 +1,5 @@
 {
-  "count": 327,
+  "count": 328,
   "components": [
     {
       "id": "analog-clock-face",
@@ -6941,6 +6941,49 @@
       "path": "Components/Images/PhotoMultiSelectGrid/PhotoMultiSelectGrid.swift",
       "preview": "Components/Images/PhotoMultiSelectGrid/PhotoMultiSelectGrid.webp",
       "rawURL": "https://raw.githubusercontent.com/magnoscg/swiftui-blocks/HEAD/Components/Images/PhotoMultiSelectGrid/PhotoMultiSelectGrid.swift"
+    },
+    {
+      "id": "qr-code-card",
+      "name": "QRCodeCard",
+      "title": "QR Code Card",
+      "category": "Images",
+      "summary": "A card that turns a text into a sharp QR code with Core Image, in a color of your choice, with a quiet zone and an optional symbol badge at the center.",
+      "keywords": {
+        "en": [
+          "qr code",
+          "qr generator",
+          "share profile",
+          "barcode",
+          "scan",
+          "core image",
+          "badge",
+          "link"
+        ],
+        "es": [
+          "código qr",
+          "generador qr",
+          "compartir perfil",
+          "código de barras",
+          "escanear",
+          "core image",
+          "insignia",
+          "enlace"
+        ]
+      },
+      "difficulty": "beginner",
+      "minIOS": "18.0",
+      "apis": [
+        "CIFilter.qrCodeGenerator",
+        "CIContext",
+        "Image",
+        "onChange"
+      ],
+      "origin": {
+        "kind": "original"
+      },
+      "path": "Components/Images/QRCodeCard/QRCodeCard.swift",
+      "preview": "Components/Images/QRCodeCard/QRCodeCard.webp",
+      "rawURL": "https://raw.githubusercontent.com/magnoscg/swiftui-blocks/HEAD/Components/Images/QRCodeCard/QRCodeCard.swift"
     },
     {
       "id": "scattered-photo-board",

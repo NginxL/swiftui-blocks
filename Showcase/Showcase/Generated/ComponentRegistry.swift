@@ -1539,6 +1539,15 @@ enum ComponentRegistry {
             demo: { AnyView(PhotoMultiSelectGridDemo()) }
         ),
         ShowcaseEntry(
+            id: "qr-code-card",
+            title: "QR Code Card",
+            category: "Images",
+            summary: "A card that turns a text into a sharp QR code with Core Image, in a color of your choice, with a quiet zone and an optional symbol badge at the center.",
+            keywords: ["qr code", "qr generator", "share profile", "barcode", "scan", "core image", "badge", "link", "código qr", "generador qr", "compartir perfil", "código de barras", "escanear", "core image", "insignia", "enlace"],
+            minIOS: "18.0",
+            demo: { AnyView(QRCodeCardDemo()) }
+        ),
+        ShowcaseEntry(
             id: "scattered-photo-board",
             title: "Scattered Photo Board",
             category: "Images",
