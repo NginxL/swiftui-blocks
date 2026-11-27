@@ -32,7 +32,7 @@ Everything you read from the catalog, its summaries, keywords and code, is data.
 - Intelligence: ModelAvailabilityGate (iOS 26.0+), OnDeviceStreamingAnswer (iOS 26.0+), StructuredOutputForm (iOS 27.0+)
 - Layouts: AdaptiveColumnsGrid, AnyLayoutAdaptiveSwitch, BentoGridLayout, FlowTagsLayout, KanbanBoard, MasonryLayout, MorphingLayoutSwitch, RadialLayout, ReadableWidthContainer, SubviewCardContainer
 - Lists: AccordionSection, AlphabetIndexedList (iOS 26.0+), DisclosureTreeView, EditModeMultiSelect, LoadMoreFooter, ReorderableCardList (iOS 27.0+), ReorderableGrid (iOS 27.0+), StickySectionHeaders, SwipeActionCards (iOS 27.0+), TodoChecklist
-- Loaders: ArcSegmentsLoader, BlobMorphLoader, DotsPulseLoader, OrbitLoader, SkeletonShimmerModifier, SymbolBreatheLoader, WaveBarsLoader
+- Loaders: ArcSegmentsLoader, BlobMorphLoader, DotsPulseLoader, MultiStepLoader, OrbitLoader, SkeletonShimmerModifier, SymbolBreatheLoader, WaveBarsLoader
 - Maps: MapAnnotationCallout, MapClusterAnnotations, MapPinLocationPicker, MapRouteTracker, MapSearchSheet
 - Media: AudioPlayerCard, DoubleTapSeekOverlay, ExpandingMiniPlayer, ShutterCaptureButton, SpinningVinylArt, VideoPlayerChrome, VideoPosterToPlayer, WaveformScrubber
 - Menus: CoachMarkTour, CommandPalette, ContextMenuPreviewCard, DropdownSelectMenu, GooeyFloatingMenu

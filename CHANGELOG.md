@@ -77,6 +77,10 @@ on `main`.
 - Todo Checklist, a to-do list whose checked tasks are struck through from the
   leading edge and then move to a collapsible Completed section. It has a field
   to add tasks, swipe to delete, and a slim progress bar with a count.
+- Multi Step Loader, a list of named steps that checks each one off with a
+  drawn checkmark while a spinner marks the current one. It advances by itself
+  or through a binding and keeps the current step in view when the list is
+  long.
 
 ### Changed
 

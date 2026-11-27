@@ -1941,6 +1941,15 @@ enum ComponentRegistry {
             demo: { AnyView(DotsPulseLoaderDemo()) }
         ),
         ShowcaseEntry(
+            id: "multi-step-loader",
+            title: "Multi Step Loader",
+            category: "Loaders",
+            summary: "A vertical list of named steps that checks each one off with a drawn checkmark while a spinner marks the current one, advancing by itself or through a binding.",
+            keywords: ["multi step loader", "progress steps", "checklist", "loading steps", "stepper", "order progress", "spinner", "checkmark", "cargador por pasos", "pasos de progreso", "lista de comprobación", "pasos de carga", "progreso del pedido", "indicador de actividad", "marca de verificación"],
+            minIOS: "18.0",
+            demo: { AnyView(MultiStepLoaderDemo()) }
+        ),
+        ShowcaseEntry(
             id: "orbit-loader",
             title: "Orbit Loader",
             category: "Loaders",
