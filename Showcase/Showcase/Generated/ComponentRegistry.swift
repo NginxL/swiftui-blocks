@@ -195,6 +195,15 @@ enum ComponentRegistry {
             demo: { AnyView(ButtonVariantStyleDemo()) }
         ),
         ShowcaseEntry(
+            id: "copy-feedback-button",
+            title: "Copy Feedback Button",
+            category: "Buttons",
+            summary: "A button that copies a string to the pasteboard and confirms it, swapping its copy symbol for a checkmark and its title for Copied before both return.",
+            keywords: ["copy button", "copy to clipboard", "pasteboard", "clipboard", "copied", "checkmark", "invite code", "api key", "botón copiar", "copiar al portapapeles", "portapapeles", "copiado", "marca de verificación", "código de invitación", "clave api", "confirmación"],
+            minIOS: "18.0",
+            demo: { AnyView(CopyFeedbackButtonDemo()) }
+        ),
+        ShowcaseEntry(
             id: "elastic-drag-button",
             title: "Elastic Drag Button",
             category: "Buttons",

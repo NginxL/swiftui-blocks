@@ -12,6 +12,9 @@ on `main`.
 - Treemap Chart, a treemap whose tiles are sized by their values with the
   squarified algorithm: a tap selects a tile into a caption with its value and
   share, and the tiles glide to their new places when the data changes.
+- Copy Feedback Button, a button that copies a text to the pasteboard and
+  confirms it: its symbol becomes a checkmark and its title Copied for a
+  moment, with a haptic and an announcement for VoiceOver.
 
 ### Changed
 

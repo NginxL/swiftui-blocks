@@ -1,5 +1,5 @@
 {
-  "count": 310,
+  "count": 311,
   "components": [
     {
       "id": "breathing-guide-circle",
@@ -868,6 +868,51 @@
       "path": "Components/Buttons/ButtonVariantStyle/ButtonVariantStyle.swift",
       "preview": "Components/Buttons/ButtonVariantStyle/ButtonVariantStyle.webp",
       "rawURL": "https://raw.githubusercontent.com/magnoscg/swiftui-blocks/HEAD/Components/Buttons/ButtonVariantStyle/ButtonVariantStyle.swift"
+    },
+    {
+      "id": "copy-feedback-button",
+      "name": "CopyFeedbackButton",
+      "title": "Copy Feedback Button",
+      "category": "Buttons",
+      "summary": "A button that copies a string to the pasteboard and confirms it, swapping its copy symbol for a checkmark and its title for Copied before both return.",
+      "keywords": {
+        "en": [
+          "copy button",
+          "copy to clipboard",
+          "pasteboard",
+          "clipboard",
+          "copied",
+          "checkmark",
+          "invite code",
+          "api key"
+        ],
+        "es": [
+          "botón copiar",
+          "copiar al portapapeles",
+          "portapapeles",
+          "copiado",
+          "marca de verificación",
+          "código de invitación",
+          "clave api",
+          "confirmación"
+        ]
+      },
+      "difficulty": "beginner",
+      "minIOS": "18.0",
+      "apis": [
+        "UIPasteboard",
+        "contentTransition",
+        "symbolEffect",
+        "sensoryFeedback",
+        "task(id:)",
+        "AccessibilityNotification"
+      ],
+      "origin": {
+        "kind": "original"
+      },
+      "path": "Components/Buttons/CopyFeedbackButton/CopyFeedbackButton.swift",
+      "preview": "Components/Buttons/CopyFeedbackButton/CopyFeedbackButton.webp",
+      "rawURL": "https://raw.githubusercontent.com/magnoscg/swiftui-blocks/HEAD/Components/Buttons/CopyFeedbackButton/CopyFeedbackButton.swift"
     },
     {
       "id": "elastic-drag-button",
