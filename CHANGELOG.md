@@ -36,6 +36,9 @@ on `main`.
 - Split Action Button, a button with a main action and a chevron that opens a
   menu of alternatives. A choice from the menu either runs or becomes the new
   main action, and the button comes filled, tinted or bordered.
+- Countdown Resend Button, a Resend Code button for verification screens that
+  locks itself after each send and counts down to when it works again, with
+  waits that grow with every attempt.
 
 ### Changed
 

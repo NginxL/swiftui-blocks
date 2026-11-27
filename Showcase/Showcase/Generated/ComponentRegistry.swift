@@ -213,6 +213,15 @@ enum ComponentRegistry {
             demo: { AnyView(CopyFeedbackButtonDemo()) }
         ),
         ShowcaseEntry(
+            id: "countdown-resend-button",
+            title: "Countdown Resend Button",
+            category: "Buttons",
+            summary: "A Resend Code button that disables itself after each send and counts down to when it works again, with waits that grow with every attempt.",
+            keywords: ["resend code", "countdown", "verification code", "otp", "cooldown", "timer button", "two-factor", "rate limit", "reenviar código", "cuenta atrás", "código de verificación", "otp", "tiempo de espera", "botón con temporizador", "doble factor", "límite de intentos"],
+            minIOS: "18.0",
+            demo: { AnyView(CountdownResendButtonDemo()) }
+        ),
+        ShowcaseEntry(
             id: "elastic-drag-button",
             title: "Elastic Drag Button",
             category: "Buttons",
