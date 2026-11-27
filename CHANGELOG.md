@@ -65,6 +65,9 @@ on `main`.
 - Rating Breakdown Summary, a store-style review summary with the average in
   half stars and five bars that fill in sequence. A tap on a bar filters by
   that rating through a binding.
+- Poll Voting Card, a poll whose results stay hidden until you vote, then grow
+  in as bars with rolling percentages, a checkmark on your choice and the
+  leader in bold. The vote can be changed or taken back.
 
 ### Changed
 

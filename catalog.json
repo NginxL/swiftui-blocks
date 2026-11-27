@@ -1,5 +1,5 @@
 {
-  "count": 326,
+  "count": 327,
   "components": [
     {
       "id": "analog-clock-face",
@@ -5506,6 +5506,49 @@
       "path": "Components/Feedback/NotificationStack/NotificationStack.swift",
       "preview": "Components/Feedback/NotificationStack/NotificationStack.webp",
       "rawURL": "https://raw.githubusercontent.com/magnoscg/swiftui-blocks/HEAD/Components/Feedback/NotificationStack/NotificationStack.swift"
+    },
+    {
+      "id": "poll-voting-card",
+      "name": "PollVotingCard",
+      "title": "Poll Voting Card",
+      "category": "Feedback",
+      "summary": "A poll card whose options are buttons and whose results stay hidden until you vote, then grow in as bars with rolling percentages, a checkmark on your choice and the leader in bold.",
+      "keywords": {
+        "en": [
+          "poll",
+          "vote",
+          "survey",
+          "voting results",
+          "percentage bar",
+          "social feed",
+          "options",
+          "quiz"
+        ],
+        "es": [
+          "encuesta",
+          "votación",
+          "votar",
+          "resultados",
+          "barra de porcentaje",
+          "red social",
+          "opciones",
+          "sondeo"
+        ]
+      },
+      "difficulty": "beginner",
+      "minIOS": "18.0",
+      "apis": [
+        "contentTransition",
+        "GeometryReader",
+        "accessibilityValue",
+        "ScaledMetric"
+      ],
+      "origin": {
+        "kind": "original"
+      },
+      "path": "Components/Feedback/PollVotingCard/PollVotingCard.swift",
+      "preview": "Components/Feedback/PollVotingCard/PollVotingCard.webp",
+      "rawURL": "https://raw.githubusercontent.com/magnoscg/swiftui-blocks/HEAD/Components/Feedback/PollVotingCard/PollVotingCard.swift"
     },
     {
       "id": "rating-breakdown-summary",

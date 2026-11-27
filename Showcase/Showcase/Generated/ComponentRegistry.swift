@@ -1200,6 +1200,15 @@ enum ComponentRegistry {
             demo: { AnyView(NotificationStackDemo()) }
         ),
         ShowcaseEntry(
+            id: "poll-voting-card",
+            title: "Poll Voting Card",
+            category: "Feedback",
+            summary: "A poll card whose options are buttons and whose results stay hidden until you vote, then grow in as bars with rolling percentages, a checkmark on your choice and the leader in bold.",
+            keywords: ["poll", "vote", "survey", "voting results", "percentage bar", "social feed", "options", "quiz", "encuesta", "votación", "votar", "resultados", "barra de porcentaje", "red social", "opciones", "sondeo"],
+            minIOS: "18.0",
+            demo: { AnyView(PollVotingCardDemo()) }
+        ),
+        ShowcaseEntry(
             id: "rating-breakdown-summary",
             title: "Rating Breakdown Summary",
             category: "Feedback",
