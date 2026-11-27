@@ -58,6 +58,10 @@ on `main`.
 - Storage Usage Bar, a rounded bar split into colored categories with the free
   space left empty and a legend of sizes. Its segments grow in one after
   another, and tapping one highlights it with its share.
+- Alert Dialog Card, a custom alert presented with a binding: a dimmed backdrop
+  and a card with a symbol, a title, a message and one or two buttons, one of
+  them destructive. It springs in, fades out, stacks its buttons with large
+  text and keeps VoiceOver inside.
 
 ### Changed
 

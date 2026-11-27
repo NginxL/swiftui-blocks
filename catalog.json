@@ -1,5 +1,5 @@
 {
-  "count": 324,
+  "count": 325,
   "components": [
     {
       "id": "analog-clock-face",
@@ -5168,6 +5168,50 @@
       "path": "Components/Effects/VoiceOrb/VoiceOrb.swift",
       "preview": "Components/Effects/VoiceOrb/VoiceOrb.webp",
       "rawURL": "https://raw.githubusercontent.com/magnoscg/swiftui-blocks/HEAD/Components/Effects/VoiceOrb/VoiceOrb.swift"
+    },
+    {
+      "id": "alert-dialog-card",
+      "name": "AlertDialogCard",
+      "title": "Alert Dialog Card",
+      "category": "Feedback",
+      "summary": "A custom alert presented with a binding: a dimmed backdrop and a card with a symbol, a title, a message and one or two buttons, one of them destructive.",
+      "keywords": {
+        "en": [
+          "alert",
+          "dialog",
+          "confirmation",
+          "destructive",
+          "modal",
+          "popup",
+          "custom alert",
+          "backdrop"
+        ],
+        "es": [
+          "alerta",
+          "diálogo",
+          "confirmación",
+          "destructivo",
+          "modal",
+          "ventana emergente",
+          "alerta personalizada",
+          "fondo oscurecido"
+        ]
+      },
+      "difficulty": "beginner",
+      "minIOS": "18.0",
+      "apis": [
+        "ViewModifier",
+        "ViewThatFits",
+        "ButtonRole",
+        "AccessibilityFocusState",
+        "transition"
+      ],
+      "origin": {
+        "kind": "original"
+      },
+      "path": "Components/Feedback/AlertDialogCard/AlertDialogCard.swift",
+      "preview": "Components/Feedback/AlertDialogCard/AlertDialogCard.webp",
+      "rawURL": "https://raw.githubusercontent.com/magnoscg/swiftui-blocks/HEAD/Components/Feedback/AlertDialogCard/AlertDialogCard.swift"
     },
     {
       "id": "animated-badge-count",

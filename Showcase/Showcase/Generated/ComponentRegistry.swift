@@ -1128,6 +1128,15 @@ enum ComponentRegistry {
             demo: { AnyView(VoiceOrbDemo()) }
         ),
         ShowcaseEntry(
+            id: "alert-dialog-card",
+            title: "Alert Dialog Card",
+            category: "Feedback",
+            summary: "A custom alert presented with a binding: a dimmed backdrop and a card with a symbol, a title, a message and one or two buttons, one of them destructive.",
+            keywords: ["alert", "dialog", "confirmation", "destructive", "modal", "popup", "custom alert", "backdrop", "alerta", "diálogo", "confirmación", "destructivo", "modal", "ventana emergente", "alerta personalizada", "fondo oscurecido"],
+            minIOS: "18.0",
+            demo: { AnyView(AlertDialogCardDemo()) }
+        ),
+        ShowcaseEntry(
             id: "animated-badge-count",
             title: "Animated Badge Count",
             category: "Feedback",
