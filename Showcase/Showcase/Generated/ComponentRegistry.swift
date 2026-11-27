@@ -2367,6 +2367,15 @@ enum ComponentRegistry {
             demo: { AnyView(TwoPaneSplitLayoutDemo()) }
         ),
         ShowcaseEntry(
+            id: "login-sign-up-card",
+            title: "Login Sign Up Card",
+            category: "Patterns",
+            summary: "One card that switches between logging in and signing up, with autofill, a show-password eye, inline validation after the first attempt and a submit button that waits for an async closure.",
+            keywords: ["login", "sign up", "sign in", "authentication", "register", "password", "email", "form validation", "onboarding", "inicio de sesión", "registro", "iniciar sesión", "autenticación", "contraseña", "correo electrónico", "validación de formulario", "crear cuenta"],
+            minIOS: "18.0",
+            demo: { AnyView(LoginSignUpCardDemo()) }
+        ),
+        ShowcaseEntry(
             id: "permission-primer-screen",
             title: "Permission Primer Screen",
             category: "Patterns",

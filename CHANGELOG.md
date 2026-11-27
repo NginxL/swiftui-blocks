@@ -85,6 +85,11 @@ on `main`.
   profile row and grouped rows that hold switches, values that push a detail,
   pickers, buttons and a destructive action. A search field filters the rows by
   title, ignoring case and accents.
+- Login Sign Up Card, a card that switches between logging in and signing up
+  and grows to show the name and the password confirmation. Its fields autofill
+  and reveal the password, validate inline after the first attempt and move on
+  with Return, and its button waits for your async check and shows why it
+  failed.
 
 ### Changed
 

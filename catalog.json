@@ -1,5 +1,5 @@
 {
-  "count": 332,
+  "count": 333,
   "components": [
     {
       "id": "analog-clock-face",
@@ -10485,6 +10485,51 @@
       "path": "Components/Navigation/TwoPaneSplitLayout/TwoPaneSplitLayout.swift",
       "preview": "Components/Navigation/TwoPaneSplitLayout/TwoPaneSplitLayout.webp",
       "rawURL": "https://raw.githubusercontent.com/magnoscg/swiftui-blocks/HEAD/Components/Navigation/TwoPaneSplitLayout/TwoPaneSplitLayout.swift"
+    },
+    {
+      "id": "login-sign-up-card",
+      "name": "LoginSignUpCard",
+      "title": "Login Sign Up Card",
+      "category": "Patterns",
+      "summary": "One card that switches between logging in and signing up, with autofill, a show-password eye, inline validation after the first attempt and a submit button that waits for an async closure.",
+      "keywords": {
+        "en": [
+          "login",
+          "sign up",
+          "sign in",
+          "authentication",
+          "register",
+          "password",
+          "email",
+          "form validation",
+          "onboarding"
+        ],
+        "es": [
+          "inicio de sesión",
+          "registro",
+          "iniciar sesión",
+          "autenticación",
+          "contraseña",
+          "correo electrónico",
+          "validación de formulario",
+          "crear cuenta"
+        ]
+      },
+      "difficulty": "beginner",
+      "minIOS": "18.0",
+      "apis": [
+        "SecureField",
+        "FocusState",
+        "textContentType",
+        "submitLabel",
+        "AccessibilityNotification"
+      ],
+      "origin": {
+        "kind": "original"
+      },
+      "path": "Components/Patterns/LoginSignUpCard/LoginSignUpCard.swift",
+      "preview": "Components/Patterns/LoginSignUpCard/LoginSignUpCard.webp",
+      "rawURL": "https://raw.githubusercontent.com/magnoscg/swiftui-blocks/HEAD/Components/Patterns/LoginSignUpCard/LoginSignUpCard.swift"
     },
     {
       "id": "permission-primer-screen",
