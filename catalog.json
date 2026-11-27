@@ -1,5 +1,5 @@
 {
-  "count": 315,
+  "count": 316,
   "components": [
     {
       "id": "breathing-guide-circle",
@@ -5023,6 +5023,50 @@
       "path": "Components/Feedback/InlineBannerAlert/InlineBannerAlert.swift",
       "preview": "Components/Feedback/InlineBannerAlert/InlineBannerAlert.webp",
       "rawURL": "https://raw.githubusercontent.com/magnoscg/swiftui-blocks/HEAD/Components/Feedback/InlineBannerAlert/InlineBannerAlert.swift"
+    },
+    {
+      "id": "loading-state-container",
+      "name": "LoadingStateContainer",
+      "title": "Loading State Container",
+      "category": "Feedback",
+      "summary": "A container that crossfades between a shimmering placeholder, the loaded content, an empty state and a failure with Retry, and can run an async load for you.",
+      "keywords": {
+        "en": [
+          "loading state",
+          "empty state",
+          "error state",
+          "retry",
+          "placeholder",
+          "skeleton",
+          "async load",
+          "content unavailable"
+        ],
+        "es": [
+          "estado de carga",
+          "estado vacío",
+          "estado de error",
+          "reintentar",
+          "marcador de posición",
+          "esqueleto",
+          "carga asíncrona",
+          "contenido no disponible"
+        ]
+      },
+      "difficulty": "intermediate",
+      "minIOS": "18.0",
+      "apis": [
+        "ContentUnavailableView",
+        "redacted",
+        "TimelineView",
+        "task(id:)",
+        "AccessibilityNotification"
+      ],
+      "origin": {
+        "kind": "original"
+      },
+      "path": "Components/Feedback/LoadingStateContainer/LoadingStateContainer.swift",
+      "preview": "Components/Feedback/LoadingStateContainer/LoadingStateContainer.webp",
+      "rawURL": "https://raw.githubusercontent.com/magnoscg/swiftui-blocks/HEAD/Components/Feedback/LoadingStateContainer/LoadingStateContainer.swift"
     },
     {
       "id": "notification-stack",

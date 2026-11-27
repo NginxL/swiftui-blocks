@@ -29,6 +29,10 @@ on `main`.
   capsule and splits into circles, with the glass transition of your choice:
   matched geometry, materialize or identity. Its demo switches between the
   three to compare them.
+- Loading State Container, a view that shows a shimmering placeholder, the
+  loaded content, an empty state or a failure with Retry from one phase,
+  crossfading between them. It can also run an async load for you, turning an
+  empty collection into the empty state and a thrown error into the failure.
 
 ### Changed
 

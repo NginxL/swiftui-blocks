@@ -1,0 +1,44 @@
+{
+  "id": "loading-state-container",
+  "name": "LoadingStateContainer",
+  "title": "Loading State Container",
+  "category": "Feedback",
+  "summary": "A container that crossfades between a shimmering placeholder, the loaded content, an empty state and a failure with Retry, and can run an async load for you.",
+  "keywords": {
+    "en": [
+      "loading state",
+      "empty state",
+      "error state",
+      "retry",
+      "placeholder",
+      "skeleton",
+      "async load",
+      "content unavailable"
+    ],
+    "es": [
+      "estado de carga",
+      "estado vacío",
+      "estado de error",
+      "reintentar",
+      "marcador de posición",
+      "esqueleto",
+      "carga asíncrona",
+      "contenido no disponible"
+    ]
+  },
+  "difficulty": "intermediate",
+  "minIOS": "18.0",
+  "apis": [
+    "ContentUnavailableView",
+    "redacted",
+    "TimelineView",
+    "task(id:)",
+    "AccessibilityNotification"
+  ],
+  "origin": {
+    "kind": "original"
+  },
+  "previewSteps": [
+    "sleep 5.6"
+  ]
+}

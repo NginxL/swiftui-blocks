@@ -1101,6 +1101,15 @@ enum ComponentRegistry {
             demo: { AnyView(InlineBannerAlertDemo()) }
         ),
         ShowcaseEntry(
+            id: "loading-state-container",
+            title: "Loading State Container",
+            category: "Feedback",
+            summary: "A container that crossfades between a shimmering placeholder, the loaded content, an empty state and a failure with Retry, and can run an async load for you.",
+            keywords: ["loading state", "empty state", "error state", "retry", "placeholder", "skeleton", "async load", "content unavailable", "estado de carga", "estado vacío", "estado de error", "reintentar", "marcador de posición", "esqueleto", "carga asíncrona", "contenido no disponible"],
+            minIOS: "18.0",
+            demo: { AnyView(LoadingStateContainerDemo()) }
+        ),
+        ShowcaseEntry(
             id: "notification-stack",
             title: "Notification Stack",
             category: "Feedback",
