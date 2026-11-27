@@ -71,6 +71,9 @@ on `main`.
 - QR Code Card, a card that turns any text into a crisp QR code in the color
   you choose, with a quiet zone and an optional symbol badge at the center. It
   shows a placeholder when the text is empty or too long to encode.
+- Username Availability Field, a lowercase username field that checks the local
+  rules and then availability after a pause in typing, with a spinner, a
+  checkmark or the reason a name cannot be used.
 
 ### Changed
 

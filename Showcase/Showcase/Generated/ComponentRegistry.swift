@@ -1668,6 +1668,15 @@ enum ComponentRegistry {
             demo: { AnyView(TagInputFieldDemo()) }
         ),
         ShowcaseEntry(
+            id: "username-availability-field",
+            title: "Username Availability Field",
+            category: "Inputs",
+            summary: "A lowercase username field that checks local rules and then availability after a pause in typing, with a spinner, a checkmark or the reason a name cannot be used.",
+            keywords: ["username", "availability", "sign up", "debounce", "async validation", "handle", "text field", "taken", "nombre de usuario", "disponibilidad", "registro", "debounce", "validación asíncrona", "alias", "campo de texto", "ocupado"],
+            minIOS: "18.0",
+            demo: { AnyView(UsernameAvailabilityFieldDemo()) }
+        ),
+        ShowcaseEntry(
             id: "validated-text-field",
             title: "Validated Text Field",
             category: "Inputs",

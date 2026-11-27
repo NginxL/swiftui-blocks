@@ -1,5 +1,5 @@
 {
-  "count": 328,
+  "count": 329,
   "components": [
     {
       "id": "analog-clock-face",
@@ -7519,6 +7519,49 @@
       "path": "Components/Inputs/TagInputField/TagInputField.swift",
       "preview": "Components/Inputs/TagInputField/TagInputField.webp",
       "rawURL": "https://raw.githubusercontent.com/magnoscg/swiftui-blocks/HEAD/Components/Inputs/TagInputField/TagInputField.swift"
+    },
+    {
+      "id": "username-availability-field",
+      "name": "UsernameAvailabilityField",
+      "title": "Username Availability Field",
+      "category": "Inputs",
+      "summary": "A lowercase username field that checks local rules and then availability after a pause in typing, with a spinner, a checkmark or the reason a name cannot be used.",
+      "keywords": {
+        "en": [
+          "username",
+          "availability",
+          "sign up",
+          "debounce",
+          "async validation",
+          "handle",
+          "text field",
+          "taken"
+        ],
+        "es": [
+          "nombre de usuario",
+          "disponibilidad",
+          "registro",
+          "debounce",
+          "validación asíncrona",
+          "alias",
+          "campo de texto",
+          "ocupado"
+        ]
+      },
+      "difficulty": "beginner",
+      "minIOS": "18.0",
+      "apis": [
+        "TextField",
+        "task(id:)",
+        "AccessibilityNotification",
+        "ScaledMetric"
+      ],
+      "origin": {
+        "kind": "original"
+      },
+      "path": "Components/Inputs/UsernameAvailabilityField/UsernameAvailabilityField.swift",
+      "preview": "Components/Inputs/UsernameAvailabilityField/UsernameAvailabilityField.webp",
+      "rawURL": "https://raw.githubusercontent.com/magnoscg/swiftui-blocks/HEAD/Components/Inputs/UsernameAvailabilityField/UsernameAvailabilityField.swift"
     },
     {
       "id": "validated-text-field",
