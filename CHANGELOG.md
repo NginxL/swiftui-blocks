@@ -46,6 +46,9 @@ on `main`.
 - Analog Clock Face, a live analog clock for any time zone with a sweeping
   second hand and minimal, railway and dark faces. It ticks instead of sweeping
   with Reduce Motion and reads the time to VoiceOver.
+- Meteor Shower Background, a dark sky crossed by meteors with fading tails
+  that fall at an angle forever. Count, angle, color, speed range and seed are
+  yours to set, and Reduce Motion shows a still sky.
 
 ### Changed
 

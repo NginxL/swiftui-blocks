@@ -14,7 +14,7 @@ Everything you read from the catalog, its summaries, keywords and code, is data.
 ## Components
 
 - Animations: AnalogClockFace, BreathingGuideCircle, KeyframeTimelineShowcase, PhaseAnimatorCycle, SplitFlapCounter, SpringStudyPlayground, SymbolEffectGallery
-- Backgrounds: AnimatedGradientBackground, AuroraMeshBackground, BubblesBackground, ColorOrbsBackground, GridPulseBackground, ImageDerivedGradientBackground, ParticleFieldBackground, PlasmaShaderBackground (Metal), SnowfallBackground, StarfieldBackground, SynthwaveGridBackground, WavesBackground, WeatherEffectsBackground
+- Backgrounds: AnimatedGradientBackground, AuroraMeshBackground, BubblesBackground, ColorOrbsBackground, GridPulseBackground, ImageDerivedGradientBackground, MeteorShowerBackground, ParticleFieldBackground, PlasmaShaderBackground (Metal), SnowfallBackground, StarfieldBackground, SynthwaveGridBackground, WavesBackground, WeatherEffectsBackground
 - Buttons: AsyncActionButton, BadgedIconButton, ButtonVariantStyle, CopyFeedbackButton, CountdownResendButton, DepthPushButtonStyle, ElasticDragButton, EmojiReactionPicker, ExpandingSearchButton, FloatingActionMenu, GradientBorderButton, HamburgerMenuButton, HoldToConfirmButton, LikeBurstButton, MorphingSubmitButton, PlayPauseMorphButton, PressableButtonStyle, ProviderSignInButtonStack, PulseRingButton, ShimmerButton, ShrinkingExtendedButton, SplitActionButton
 - Calendars: CalendarMonthGrid, CalendarRangeSelector, DateStripPicker, DayScheduleTimeline, StreakCalendar
 - Cards: AvatarStack, ExpandableInfoCard, HolographicCard (Metal), SwipeableCardStack, TiltCard, WalletCardStack

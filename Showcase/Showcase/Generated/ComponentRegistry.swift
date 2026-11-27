@@ -123,6 +123,15 @@ enum ComponentRegistry {
             demo: { AnyView(ImageDerivedGradientBackgroundDemo()) }
         ),
         ShowcaseEntry(
+            id: "meteor-shower-background",
+            title: "Meteor Shower Background",
+            category: "Backgrounds",
+            summary: "A dark sky crossed by meteors with fading tails, falling at an angle with seeded speeds, lengths and pauses.",
+            keywords: ["background", "meteors", "meteor shower", "shooting stars", "night sky", "space", "streaks", "animated", "fondo", "meteoros", "lluvia de meteoros", "estrellas fugaces", "cielo nocturno", "espacio", "estelas", "animado"],
+            minIOS: "18.0",
+            demo: { AnyView(MeteorShowerBackgroundDemo()) }
+        ),
+        ShowcaseEntry(
             id: "particle-field-background",
             title: "Particle Field Background",
             category: "Backgrounds",

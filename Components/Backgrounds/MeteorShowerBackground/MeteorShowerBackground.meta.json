@@ -1,0 +1,15 @@
+{
+  "id": "meteor-shower-background",
+  "name": "MeteorShowerBackground",
+  "title": "Meteor Shower Background",
+  "category": "Backgrounds",
+  "summary": "A dark sky crossed by meteors with fading tails, falling at an angle with seeded speeds, lengths and pauses.",
+  "keywords": {
+    "en": ["background", "meteors", "meteor shower", "shooting stars", "night sky", "space", "streaks", "animated"],
+    "es": ["fondo", "meteoros", "lluvia de meteoros", "estrellas fugaces", "cielo nocturno", "espacio", "estelas", "animado"]
+  },
+  "difficulty": "beginner",
+  "minIOS": "18.0",
+  "apis": ["Canvas", "TimelineView", "GraphicsContext", "RandomNumberGenerator"],
+  "origin": { "kind": "inspired", "credit": "Magic UI Meteors", "url": "https://magicui.design/docs/components/meteors" }
+}

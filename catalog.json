@@ -1,5 +1,5 @@
 {
-  "count": 320,
+  "count": 321,
   "components": [
     {
       "id": "analog-clock-face",
@@ -524,6 +524,51 @@
       "path": "Components/Backgrounds/ImageDerivedGradientBackground/ImageDerivedGradientBackground.swift",
       "preview": "Components/Backgrounds/ImageDerivedGradientBackground/ImageDerivedGradientBackground.webp",
       "rawURL": "https://raw.githubusercontent.com/magnoscg/swiftui-blocks/HEAD/Components/Backgrounds/ImageDerivedGradientBackground/ImageDerivedGradientBackground.swift"
+    },
+    {
+      "id": "meteor-shower-background",
+      "name": "MeteorShowerBackground",
+      "title": "Meteor Shower Background",
+      "category": "Backgrounds",
+      "summary": "A dark sky crossed by meteors with fading tails, falling at an angle with seeded speeds, lengths and pauses.",
+      "keywords": {
+        "en": [
+          "background",
+          "meteors",
+          "meteor shower",
+          "shooting stars",
+          "night sky",
+          "space",
+          "streaks",
+          "animated"
+        ],
+        "es": [
+          "fondo",
+          "meteoros",
+          "lluvia de meteoros",
+          "estrellas fugaces",
+          "cielo nocturno",
+          "espacio",
+          "estelas",
+          "animado"
+        ]
+      },
+      "difficulty": "beginner",
+      "minIOS": "18.0",
+      "apis": [
+        "Canvas",
+        "TimelineView",
+        "GraphicsContext",
+        "RandomNumberGenerator"
+      ],
+      "origin": {
+        "kind": "inspired",
+        "credit": "Magic UI Meteors",
+        "url": "https://magicui.design/docs/components/meteors"
+      },
+      "path": "Components/Backgrounds/MeteorShowerBackground/MeteorShowerBackground.swift",
+      "preview": "Components/Backgrounds/MeteorShowerBackground/MeteorShowerBackground.webp",
+      "rawURL": "https://raw.githubusercontent.com/magnoscg/swiftui-blocks/HEAD/Components/Backgrounds/MeteorShowerBackground/MeteorShowerBackground.swift"
     },
     {
       "id": "particle-field-background",
