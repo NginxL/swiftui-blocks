@@ -1,5 +1,5 @@
 {
-  "count": 311,
+  "count": 312,
   "components": [
     {
       "id": "breathing-guide-circle",
@@ -521,6 +521,54 @@
       "path": "Components/Backgrounds/ParticleFieldBackground/ParticleFieldBackground.swift",
       "preview": "Components/Backgrounds/ParticleFieldBackground/ParticleFieldBackground.webp",
       "rawURL": "https://raw.githubusercontent.com/magnoscg/swiftui-blocks/HEAD/Components/Backgrounds/ParticleFieldBackground/ParticleFieldBackground.swift"
+    },
+    {
+      "id": "plasma-shader-background",
+      "name": "PlasmaShaderBackground",
+      "title": "Plasma Shader Background",
+      "category": "Backgrounds",
+      "summary": "A full-screen plasma of three colors that flows and curls slowly, drawn by a Metal shader, and crossfades when its palette changes.",
+      "keywords": {
+        "en": [
+          "background",
+          "plasma",
+          "shader",
+          "metal",
+          "animated",
+          "gradient",
+          "fluid",
+          "lava lamp",
+          "palette"
+        ],
+        "es": [
+          "fondo",
+          "plasma",
+          "shader",
+          "metal",
+          "animado",
+          "degradado",
+          "fluido",
+          "lámpara de lava",
+          "paleta"
+        ]
+      },
+      "difficulty": "advanced",
+      "minIOS": "18.0",
+      "apis": [
+        "ShaderLibrary",
+        "colorEffect",
+        "TimelineView",
+        "Animatable",
+        "Color.Resolved"
+      ],
+      "origin": {
+        "kind": "original"
+      },
+      "path": "Components/Backgrounds/PlasmaShaderBackground/PlasmaShaderBackground.swift",
+      "preview": "Components/Backgrounds/PlasmaShaderBackground/PlasmaShaderBackground.webp",
+      "shader": "Components/Backgrounds/PlasmaShaderBackground/PlasmaShaderBackground.metal",
+      "rawURL": "https://raw.githubusercontent.com/magnoscg/swiftui-blocks/HEAD/Components/Backgrounds/PlasmaShaderBackground/PlasmaShaderBackground.swift",
+      "shaderRawURL": "https://raw.githubusercontent.com/magnoscg/swiftui-blocks/HEAD/Components/Backgrounds/PlasmaShaderBackground/PlasmaShaderBackground.metal"
     },
     {
       "id": "snowfall-background",

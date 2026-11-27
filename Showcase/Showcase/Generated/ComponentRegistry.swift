@@ -123,6 +123,15 @@ enum ComponentRegistry {
             demo: { AnyView(ParticleFieldBackgroundDemo()) }
         ),
         ShowcaseEntry(
+            id: "plasma-shader-background",
+            title: "Plasma Shader Background",
+            category: "Backgrounds",
+            summary: "A full-screen plasma of three colors that flows and curls slowly, drawn by a Metal shader, and crossfades when its palette changes.",
+            keywords: ["background", "plasma", "shader", "metal", "animated", "gradient", "fluid", "lava lamp", "palette", "fondo", "plasma", "shader", "metal", "animado", "degradado", "fluido", "lámpara de lava", "paleta"],
+            minIOS: "18.0",
+            demo: { AnyView(PlasmaShaderBackgroundDemo()) }
+        ),
+        ShowcaseEntry(
             id: "snowfall-background",
             title: "Snowfall Background",
             category: "Backgrounds",

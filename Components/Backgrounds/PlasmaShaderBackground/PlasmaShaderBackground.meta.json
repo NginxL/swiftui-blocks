@@ -1,0 +1,15 @@
+{
+  "id": "plasma-shader-background",
+  "name": "PlasmaShaderBackground",
+  "title": "Plasma Shader Background",
+  "category": "Backgrounds",
+  "summary": "A full-screen plasma of three colors that flows and curls slowly, drawn by a Metal shader, and crossfades when its palette changes.",
+  "keywords": {
+    "en": ["background", "plasma", "shader", "metal", "animated", "gradient", "fluid", "lava lamp", "palette"],
+    "es": ["fondo", "plasma", "shader", "metal", "animado", "degradado", "fluido", "lámpara de lava", "paleta"]
+  },
+  "difficulty": "advanced",
+  "minIOS": "18.0",
+  "apis": ["ShaderLibrary", "colorEffect", "TimelineView", "Animatable", "Color.Resolved"],
+  "origin": { "kind": "original" }
+}

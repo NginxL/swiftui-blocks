@@ -15,6 +15,9 @@ on `main`.
 - Copy Feedback Button, a button that copies a text to the pasteboard and
   confirms it: its symbol becomes a checkmark and its title Copied for a
   moment, with a haptic and an announcement for VoiceOver.
+- Plasma Shader Background, a full-screen plasma that flows slowly in three
+  colors you choose, drawn by a Metal shader, with its speed and the scale of
+  its shapes as parameters. It comes with a `.metal` file to copy.
 
 ### Changed
 
