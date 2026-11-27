@@ -33,6 +33,9 @@ on `main`.
   loaded content, an empty state or a failure with Retry from one phase,
   crossfading between them. It can also run an async load for you, turning an
   empty collection into the empty state and a thrown error into the failure.
+- Split Action Button, a button with a main action and a chevron that opens a
+  menu of alternatives. A choice from the menu either runs or becomes the new
+  main action, and the button comes filled, tinted or bordered.
 
 ### Changed
 

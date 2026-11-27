@@ -1,5 +1,5 @@
 {
-  "count": 316,
+  "count": 317,
   "components": [
     {
       "id": "breathing-guide-circle",
@@ -1561,6 +1561,49 @@
       "path": "Components/Buttons/ShrinkingExtendedButton/ShrinkingExtendedButton.swift",
       "preview": "Components/Buttons/ShrinkingExtendedButton/ShrinkingExtendedButton.webp",
       "rawURL": "https://raw.githubusercontent.com/magnoscg/swiftui-blocks/HEAD/Components/Buttons/ShrinkingExtendedButton/ShrinkingExtendedButton.swift"
+    },
+    {
+      "id": "split-action-button",
+      "name": "SplitActionButton",
+      "title": "Split Action Button",
+      "category": "Buttons",
+      "summary": "A split button with a main action and a chevron that opens a menu of alternatives, which either run or become the new main action.",
+      "keywords": {
+        "en": [
+          "split button",
+          "menu button",
+          "dropdown button",
+          "chevron",
+          "primary action",
+          "secondary actions",
+          "send options",
+          "compose"
+        ],
+        "es": [
+          "botón dividido",
+          "botón con menú",
+          "desplegable",
+          "chevron",
+          "acción principal",
+          "acciones alternativas",
+          "opciones de envío",
+          "redactar"
+        ]
+      },
+      "difficulty": "beginner",
+      "minIOS": "18.0",
+      "apis": [
+        "Menu",
+        "ButtonStyle",
+        "ScaledMetric",
+        "LocalizedStringResource"
+      ],
+      "origin": {
+        "kind": "original"
+      },
+      "path": "Components/Buttons/SplitActionButton/SplitActionButton.swift",
+      "preview": "Components/Buttons/SplitActionButton/SplitActionButton.webp",
+      "rawURL": "https://raw.githubusercontent.com/magnoscg/swiftui-blocks/HEAD/Components/Buttons/SplitActionButton/SplitActionButton.swift"
     },
     {
       "id": "calendar-month-grid",

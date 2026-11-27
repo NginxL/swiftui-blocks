@@ -348,6 +348,15 @@ enum ComponentRegistry {
             demo: { AnyView(ShrinkingExtendedButtonDemo()) }
         ),
         ShowcaseEntry(
+            id: "split-action-button",
+            title: "Split Action Button",
+            category: "Buttons",
+            summary: "A split button with a main action and a chevron that opens a menu of alternatives, which either run or become the new main action.",
+            keywords: ["split button", "menu button", "dropdown button", "chevron", "primary action", "secondary actions", "send options", "compose", "botón dividido", "botón con menú", "desplegable", "chevron", "acción principal", "acciones alternativas", "opciones de envío", "redactar"],
+            minIOS: "18.0",
+            demo: { AnyView(SplitActionButtonDemo()) }
+        ),
+        ShowcaseEntry(
             id: "calendar-month-grid",
             title: "Calendar Month Grid",
             category: "Calendars",

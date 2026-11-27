@@ -1,0 +1,26 @@
+{
+  "id": "split-action-button",
+  "name": "SplitActionButton",
+  "title": "Split Action Button",
+  "category": "Buttons",
+  "summary": "A split button with a main action and a chevron that opens a menu of alternatives, which either run or become the new main action.",
+  "keywords": {
+    "en": ["split button", "menu button", "dropdown button", "chevron", "primary action", "secondary actions", "send options", "compose"],
+    "es": ["botón dividido", "botón con menú", "desplegable", "chevron", "acción principal", "acciones alternativas", "opciones de envío", "redactar"]
+  },
+  "difficulty": "beginner",
+  "minIOS": "18.0",
+  "apis": ["Menu", "ButtonStyle", "ScaledMetric", "LocalizedStringResource"],
+  "origin": { "kind": "original" },
+  "previewSteps": [
+    "sleep 0.4",
+    "tap -x 346 -y 465",
+    "sleep 0.8",
+    "tap -x 243 -y 415",
+    "sleep 0.9",
+    "tap -x 168 -y 466",
+    "sleep 0.8",
+    "tap -x 222 -y 457",
+    "sleep 1"
+  ]
+}

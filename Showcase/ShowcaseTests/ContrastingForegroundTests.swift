@@ -36,6 +36,7 @@ struct ContrastingForegroundTests {
         ("SelectAllChecklist", { SelectAllChecklistContrastingForeground(background: $0).resolve(in: EnvironmentValues()) }),
         ("SettingsToggleRow", { SettingsToggleRowContrastingForeground(background: $0).resolve(in: EnvironmentValues()) }),
         ("ShrinkingExtendedButton", { ShrinkingExtendedButtonContrastingForeground(background: $0).resolve(in: EnvironmentValues()) }),
+        ("SplitActionButton", { SplitActionButtonContrastingForeground(background: $0).resolve(in: EnvironmentValues()) }),
         ("StreakCalendar", { StreakCalendarContrastingForeground(background: $0).resolve(in: EnvironmentValues()) }),
         ("SwipeActionRow", { SwipeActionRowContrastingForeground(background: $0).resolve(in: EnvironmentValues()) }),
         ("TooltipPopover", { TooltipPopoverContrastingForeground(background: $0).resolve(in: EnvironmentValues()) }),
