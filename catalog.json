@@ -1,5 +1,5 @@
 {
-  "count": 313,
+  "count": 314,
   "components": [
     {
       "id": "breathing-guide-circle",
@@ -1728,6 +1728,49 @@
       "path": "Components/Calendars/DayScheduleTimeline/DayScheduleTimeline.swift",
       "preview": "Components/Calendars/DayScheduleTimeline/DayScheduleTimeline.webp",
       "rawURL": "https://raw.githubusercontent.com/magnoscg/swiftui-blocks/HEAD/Components/Calendars/DayScheduleTimeline/DayScheduleTimeline.swift"
+    },
+    {
+      "id": "streak-calendar",
+      "name": "StreakCalendar",
+      "title": "Streak Calendar",
+      "category": "Calendars",
+      "summary": "A month grid for a habit where completed days in a row join into a rounded band, with the current and longest streaks.",
+      "keywords": {
+        "en": [
+          "streak",
+          "habit tracker",
+          "calendar",
+          "month",
+          "daily goal",
+          "consecutive days",
+          "check in",
+          "progress"
+        ],
+        "es": [
+          "racha",
+          "seguimiento de hábitos",
+          "calendario",
+          "mes",
+          "objetivo diario",
+          "días seguidos",
+          "registro diario",
+          "progreso"
+        ]
+      },
+      "difficulty": "intermediate",
+      "minIOS": "18.0",
+      "apis": [
+        "Calendar",
+        "GeometryReader",
+        "AnyLayout",
+        "Date.FormatStyle"
+      ],
+      "origin": {
+        "kind": "original"
+      },
+      "path": "Components/Calendars/StreakCalendar/StreakCalendar.swift",
+      "preview": "Components/Calendars/StreakCalendar/StreakCalendar.webp",
+      "rawURL": "https://raw.githubusercontent.com/magnoscg/swiftui-blocks/HEAD/Components/Calendars/StreakCalendar/StreakCalendar.swift"
     },
     {
       "id": "avatar-stack",

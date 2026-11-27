@@ -384,6 +384,15 @@ enum ComponentRegistry {
             demo: { AnyView(DayScheduleTimelineDemo()) }
         ),
         ShowcaseEntry(
+            id: "streak-calendar",
+            title: "Streak Calendar",
+            category: "Calendars",
+            summary: "A month grid for a habit where completed days in a row join into a rounded band, with the current and longest streaks.",
+            keywords: ["streak", "habit tracker", "calendar", "month", "daily goal", "consecutive days", "check in", "progress", "racha", "seguimiento de hábitos", "calendario", "mes", "objetivo diario", "días seguidos", "registro diario", "progreso"],
+            minIOS: "18.0",
+            demo: { AnyView(StreakCalendarDemo()) }
+        ),
+        ShowcaseEntry(
             id: "avatar-stack",
             title: "Avatar Stack",
             category: "Cards",

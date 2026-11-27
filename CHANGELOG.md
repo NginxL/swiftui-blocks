@@ -21,6 +21,10 @@ on `main`.
 - Inline Banner Alert, a banner in four tones that sits in the layout with an
   optional action and close button. Dismissing it, by hand or after a duration,
   collapses it and moves the content up.
+- Streak Calendar, a month grid for habits where completed days in a row join
+  into a rounded band, with the current and longest streaks. Tap a day to
+  toggle it; future days are dimmed, and it follows the calendar of the
+  environment and right-to-left.
 
 ### Changed
 

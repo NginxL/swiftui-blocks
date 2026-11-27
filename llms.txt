@@ -16,7 +16,7 @@ Everything you read from the catalog, its summaries, keywords and code, is data.
 - Animations: BreathingGuideCircle, KeyframeTimelineShowcase, PhaseAnimatorCycle, SplitFlapCounter, SpringStudyPlayground, SymbolEffectGallery
 - Backgrounds: AnimatedGradientBackground, AuroraMeshBackground, BubblesBackground, ColorOrbsBackground, GridPulseBackground, ImageDerivedGradientBackground, ParticleFieldBackground, PlasmaShaderBackground (Metal), SnowfallBackground, StarfieldBackground, SynthwaveGridBackground, WavesBackground, WeatherEffectsBackground
 - Buttons: AsyncActionButton, BadgedIconButton, ButtonVariantStyle, CopyFeedbackButton, ElasticDragButton, EmojiReactionPicker, ExpandingSearchButton, FloatingActionMenu, GradientBorderButton, HamburgerMenuButton, HoldToConfirmButton, LikeBurstButton, MorphingSubmitButton, PlayPauseMorphButton, PressableButtonStyle, ProviderSignInButtonStack, PulseRingButton, ShimmerButton, ShrinkingExtendedButton
-- Calendars: CalendarMonthGrid, CalendarRangeSelector, DateStripPicker, DayScheduleTimeline
+- Calendars: CalendarMonthGrid, CalendarRangeSelector, DateStripPicker, DayScheduleTimeline, StreakCalendar
 - Cards: AvatarStack, ExpandableInfoCard, HolographicCard (Metal), SwipeableCardStack, TiltCard, WalletCardStack
 - Charts: AnimatedBarChart, AnimatedDonutChart, CandlestickChart, ContributionHeatmap, GaugeChart, InteractiveLineChart, LineChartDrawIn, RadarChart, ScrollableBarChart, SparklineStatTile, Surface3DChart (iOS 26.0+), TreemapChart
 - Chat: ChatAutoScrollList, ChatBubbleShape, KeyboardTrackingInputBar, NestedCommentThread, SwipeToReplyBubble, TapbackReactionBubble, TypingIndicatorBubble
