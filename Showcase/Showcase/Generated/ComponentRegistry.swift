@@ -1083,6 +1083,15 @@ enum ComponentRegistry {
             demo: { AnyView(EmptyStatePlaceholderDemo()) }
         ),
         ShowcaseEntry(
+            id: "inline-banner-alert",
+            title: "Inline Banner Alert",
+            category: "Feedback",
+            summary: "An inline banner in four tones, with an optional action and close button, that collapses out of the layout when dismissed.",
+            keywords: ["banner", "alert", "inline alert", "callout", "warning", "error message", "notice", "dismissible", "banner", "alerta", "alerta en línea", "aviso", "advertencia", "mensaje de error", "notificación", "descartable"],
+            minIOS: "18.0",
+            demo: { AnyView(InlineBannerAlertDemo()) }
+        ),
+        ShowcaseEntry(
             id: "notification-stack",
             title: "Notification Stack",
             category: "Feedback",

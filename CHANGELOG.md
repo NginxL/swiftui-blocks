@@ -18,6 +18,9 @@ on `main`.
 - Plasma Shader Background, a full-screen plasma that flows slowly in three
   colors you choose, drawn by a Metal shader, with its speed and the scale of
   its shapes as parameters. It comes with a `.metal` file to copy.
+- Inline Banner Alert, a banner in four tones that sits in the layout with an
+  optional action and close button. Dismissing it, by hand or after a duration,
+  collapses it and moves the content up.
 
 ### Changed
 

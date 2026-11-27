@@ -1,0 +1,24 @@
+{
+  "id": "inline-banner-alert",
+  "name": "InlineBannerAlert",
+  "title": "Inline Banner Alert",
+  "category": "Feedback",
+  "summary": "An inline banner in four tones, with an optional action and close button, that collapses out of the layout when dismissed.",
+  "keywords": {
+    "en": ["banner", "alert", "inline alert", "callout", "warning", "error message", "notice", "dismissible"],
+    "es": ["banner", "alerta", "alerta en línea", "aviso", "advertencia", "mensaje de error", "notificación", "descartable"]
+  },
+  "difficulty": "beginner",
+  "minIOS": "18.0",
+  "apis": ["Transition", "Shape", "ScaledMetric", "withAnimation", "accessibilityElement"],
+  "origin": { "kind": "original" },
+  "previewSteps": [
+    "sleep 0.3",
+    "tap -x 362 -y 190",
+    "sleep 0.8",
+    "tap --label Retry",
+    "sleep 1",
+    "tap --label 'Show Alerts'",
+    "sleep 1"
+  ]
+}

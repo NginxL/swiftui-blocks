@@ -1,5 +1,5 @@
 {
-  "count": 312,
+  "count": 313,
   "components": [
     {
       "id": "breathing-guide-circle",
@@ -4936,6 +4936,50 @@
       "path": "Components/Feedback/EmptyStatePlaceholder/EmptyStatePlaceholder.swift",
       "preview": "Components/Feedback/EmptyStatePlaceholder/EmptyStatePlaceholder.webp",
       "rawURL": "https://raw.githubusercontent.com/magnoscg/swiftui-blocks/HEAD/Components/Feedback/EmptyStatePlaceholder/EmptyStatePlaceholder.swift"
+    },
+    {
+      "id": "inline-banner-alert",
+      "name": "InlineBannerAlert",
+      "title": "Inline Banner Alert",
+      "category": "Feedback",
+      "summary": "An inline banner in four tones, with an optional action and close button, that collapses out of the layout when dismissed.",
+      "keywords": {
+        "en": [
+          "banner",
+          "alert",
+          "inline alert",
+          "callout",
+          "warning",
+          "error message",
+          "notice",
+          "dismissible"
+        ],
+        "es": [
+          "banner",
+          "alerta",
+          "alerta en línea",
+          "aviso",
+          "advertencia",
+          "mensaje de error",
+          "notificación",
+          "descartable"
+        ]
+      },
+      "difficulty": "beginner",
+      "minIOS": "18.0",
+      "apis": [
+        "Transition",
+        "Shape",
+        "ScaledMetric",
+        "withAnimation",
+        "accessibilityElement"
+      ],
+      "origin": {
+        "kind": "original"
+      },
+      "path": "Components/Feedback/InlineBannerAlert/InlineBannerAlert.swift",
+      "preview": "Components/Feedback/InlineBannerAlert/InlineBannerAlert.webp",
+      "rawURL": "https://raw.githubusercontent.com/magnoscg/swiftui-blocks/HEAD/Components/Feedback/InlineBannerAlert/InlineBannerAlert.swift"
     },
     {
       "id": "notification-stack",
