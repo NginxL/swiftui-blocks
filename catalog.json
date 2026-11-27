@@ -1,5 +1,5 @@
 {
-  "count": 318,
+  "count": 319,
   "components": [
     {
       "id": "breathing-guide-circle",
@@ -1004,6 +1004,48 @@
       "path": "Components/Buttons/CountdownResendButton/CountdownResendButton.swift",
       "preview": "Components/Buttons/CountdownResendButton/CountdownResendButton.webp",
       "rawURL": "https://raw.githubusercontent.com/magnoscg/swiftui-blocks/HEAD/Components/Buttons/CountdownResendButton/CountdownResendButton.swift"
+    },
+    {
+      "id": "depth-push-button-style",
+      "name": "DepthPushButtonStyle",
+      "title": "Depth Push Button Style",
+      "category": "Buttons",
+      "summary": "A button style with physical depth: the face sits on a darker edge of its color and travels down onto it when pressed, like a key.",
+      "keywords": {
+        "en": [
+          "button style",
+          "3d button",
+          "depth",
+          "push",
+          "key",
+          "arcade button",
+          "pressed state",
+          "tactile"
+        ],
+        "es": [
+          "estilo de botón",
+          "botón 3d",
+          "profundidad",
+          "pulsar",
+          "tecla",
+          "botón arcade",
+          "estado pulsado",
+          "táctil"
+        ]
+      },
+      "difficulty": "beginner",
+      "minIOS": "18.0",
+      "apis": [
+        "ButtonStyle",
+        "Color.Resolved",
+        "ShapeStyle"
+      ],
+      "origin": {
+        "kind": "original"
+      },
+      "path": "Components/Buttons/DepthPushButtonStyle/DepthPushButtonStyle.swift",
+      "preview": "Components/Buttons/DepthPushButtonStyle/DepthPushButtonStyle.webp",
+      "rawURL": "https://raw.githubusercontent.com/magnoscg/swiftui-blocks/HEAD/Components/Buttons/DepthPushButtonStyle/DepthPushButtonStyle.swift"
     },
     {
       "id": "elastic-drag-button",

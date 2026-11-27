@@ -39,6 +39,10 @@ on `main`.
 - Countdown Resend Button, a Resend Code button for verification screens that
   locks itself after each send and counts down to when it works again, with
   waits that grow with every attempt.
+- Depth Push Button Style, a button style with physical depth: the face sits on
+  a darker edge of its color and presses down onto it like a key. It follows
+  the tint or takes a color, picks a readable label color, and stays flat and
+  dimmed when disabled.
 
 ### Changed
 

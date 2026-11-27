@@ -222,6 +222,15 @@ enum ComponentRegistry {
             demo: { AnyView(CountdownResendButtonDemo()) }
         ),
         ShowcaseEntry(
+            id: "depth-push-button-style",
+            title: "Depth Push Button Style",
+            category: "Buttons",
+            summary: "A button style with physical depth: the face sits on a darker edge of its color and travels down onto it when pressed, like a key.",
+            keywords: ["button style", "3d button", "depth", "push", "key", "arcade button", "pressed state", "tactile", "estilo de botón", "botón 3d", "profundidad", "pulsar", "tecla", "botón arcade", "estado pulsado", "táctil"],
+            minIOS: "18.0",
+            demo: { AnyView(DepthPushButtonStyleDemo()) }
+        ),
+        ShowcaseEntry(
             id: "elastic-drag-button",
             title: "Elastic Drag Button",
             category: "Buttons",
