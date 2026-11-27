@@ -55,6 +55,9 @@ on `main`.
   with Reduce Transparency.
 - Range Bar Chart, a health-style chart of daily ranges with a capsule from low
   to high, an average marker and a callout for the day you tap or drag to.
+- Storage Usage Bar, a rounded bar split into colored categories with the free
+  space left empty and a legend of sizes. Its segments grow in one after
+  another, and tapping one highlights it with its share.
 
 ### Changed
 

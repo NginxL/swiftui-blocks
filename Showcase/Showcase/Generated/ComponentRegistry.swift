@@ -600,6 +600,15 @@ enum ComponentRegistry {
             demo: { AnyView(SparklineStatTileDemo()) }
         ),
         ShowcaseEntry(
+            id: "storage-usage-bar",
+            title: "Storage Usage Bar",
+            category: "Charts",
+            summary: "A segmented storage bar with a legend, whose categories grow in on appear and highlight with their share when tapped.",
+            keywords: ["storage bar", "usage bar", "segmented bar", "stacked bar", "disk space", "storage", "legend", "capacity", "barra de almacenamiento", "barra de uso", "barra segmentada", "barra apilada", "espacio en disco", "almacenamiento", "leyenda", "capacidad"],
+            minIOS: "18.0",
+            demo: { AnyView(StorageUsageBarDemo()) }
+        ),
+        ShowcaseEntry(
             id: "surface-3d-chart",
             title: "Surface 3D Chart",
             category: "Charts",
