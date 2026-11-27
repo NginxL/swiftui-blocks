@@ -885,6 +885,15 @@ enum ComponentRegistry {
             }
         ),
         ShowcaseEntry(
+            id: "vertical-fill-slider",
+            title: "Vertical Fill Slider",
+            category: "Controls",
+            summary: "A tall rounded slider that fills from the bottom like a control center tile, with a symbol that follows the level and a stretch past the ends.",
+            keywords: ["vertical slider", "volume slider", "brightness slider", "control center", "fill slider", "tall slider", "rubber band", "level control", "slider vertical", "control de volumen", "control de brillo", "centro de control", "deslizador vertical", "barra de nivel", "efecto elástico", "nivel"],
+            minIOS: "18.0",
+            demo: { AnyView(VerticalFillSliderDemo()) }
+        ),
+        ShowcaseEntry(
             id: "weekday-segmented-picker",
             title: "Weekday Segmented Picker",
             category: "Controls",

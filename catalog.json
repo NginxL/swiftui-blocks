@@ -1,5 +1,5 @@
 {
-  "count": 333,
+  "count": 334,
   "components": [
     {
       "id": "analog-clock-face",
@@ -4033,6 +4033,51 @@
       "path": "Components/Controls/TickMarkSlider/TickMarkSlider.swift",
       "preview": "Components/Controls/TickMarkSlider/TickMarkSlider.webp",
       "rawURL": "https://raw.githubusercontent.com/magnoscg/swiftui-blocks/HEAD/Components/Controls/TickMarkSlider/TickMarkSlider.swift"
+    },
+    {
+      "id": "vertical-fill-slider",
+      "name": "VerticalFillSlider",
+      "title": "Vertical Fill Slider",
+      "category": "Controls",
+      "summary": "A tall rounded slider that fills from the bottom like a control center tile, with a symbol that follows the level and a stretch past the ends.",
+      "keywords": {
+        "en": [
+          "vertical slider",
+          "volume slider",
+          "brightness slider",
+          "control center",
+          "fill slider",
+          "tall slider",
+          "rubber band",
+          "level control"
+        ],
+        "es": [
+          "slider vertical",
+          "control de volumen",
+          "control de brillo",
+          "centro de control",
+          "deslizador vertical",
+          "barra de nivel",
+          "efecto elástico",
+          "nivel"
+        ]
+      },
+      "difficulty": "beginner",
+      "minIOS": "18.0",
+      "apis": [
+        "DragGesture",
+        "GestureState",
+        "onGeometryChange",
+        "accessibilityAdjustableAction",
+        "symbolEffect",
+        "sensoryFeedback"
+      ],
+      "origin": {
+        "kind": "original"
+      },
+      "path": "Components/Controls/VerticalFillSlider/VerticalFillSlider.swift",
+      "preview": "Components/Controls/VerticalFillSlider/VerticalFillSlider.webp",
+      "rawURL": "https://raw.githubusercontent.com/magnoscg/swiftui-blocks/HEAD/Components/Controls/VerticalFillSlider/VerticalFillSlider.swift"
     },
     {
       "id": "weekday-segmented-picker",

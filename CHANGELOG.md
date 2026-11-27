@@ -90,6 +90,10 @@ on `main`.
   and reveal the password, validate inline after the first attempt and move on
   with Return, and its button waits for your async check and shows why it
   failed.
+- Vertical Fill Slider, a tall rounded control center style slider that fills
+  from the bottom as you drag it from anywhere on it. Its symbol follows the
+  level and changes color as the fill passes under it, and it stretches a
+  little past either end.
 
 ### Changed
 
