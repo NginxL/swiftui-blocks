@@ -25,6 +25,10 @@ on `main`.
   into a rounded band, with the current and longest streaks. Tap a day to
   toggle it; future days are dimmed, and it follows the calendar of the
   environment and right-to-left.
+- Glass Morph Transition, a row of Liquid Glass tools that merges into one
+  capsule and splits into circles, with the glass transition of your choice:
+  matched geometry, materialize or identity. Its demo switches between the
+  three to compare them.
 
 ### Changed
 

@@ -1281,6 +1281,18 @@ enum ComponentRegistry {
             }
         ),
         ShowcaseEntry(
+            id: "glass-morph-transition",
+            title: "Glass Morph Transition",
+            category: "Glass",
+            summary: "A row of Liquid Glass tools that merges into one capsule and splits apart, with a matched geometry, materialize or identity transition to compare.",
+            keywords: ["liquid glass", "glass", "glass effect transition", "morph", "merge", "split", "toolbar", "matched geometry", "cristal líquido", "cristal", "transición", "transformación", "fusionar", "dividir", "barra de herramientas", "materializar"],
+            minIOS: "26.0",
+            demo: {
+                guard #available(iOS 26.0, *) else { return nil }
+                return AnyView(GlassMorphTransitionDemo())
+            }
+        ),
+        ShowcaseEntry(
             id: "glass-segmented-control",
             title: "Glass Segmented Control",
             category: "Glass",

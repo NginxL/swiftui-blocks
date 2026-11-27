@@ -1,5 +1,5 @@
 {
-  "count": 314,
+  "count": 315,
   "components": [
     {
       "id": "breathing-guide-circle",
@@ -5810,6 +5810,49 @@
       "path": "Components/Glass/GlassButtonGallery/GlassButtonGallery.swift",
       "preview": "Components/Glass/GlassButtonGallery/GlassButtonGallery.webp",
       "rawURL": "https://raw.githubusercontent.com/magnoscg/swiftui-blocks/HEAD/Components/Glass/GlassButtonGallery/GlassButtonGallery.swift"
+    },
+    {
+      "id": "glass-morph-transition",
+      "name": "GlassMorphTransition",
+      "title": "Glass Morph Transition",
+      "category": "Glass",
+      "summary": "A row of Liquid Glass tools that merges into one capsule and splits apart, with a matched geometry, materialize or identity transition to compare.",
+      "keywords": {
+        "en": [
+          "liquid glass",
+          "glass",
+          "glass effect transition",
+          "morph",
+          "merge",
+          "split",
+          "toolbar",
+          "matched geometry"
+        ],
+        "es": [
+          "cristal líquido",
+          "cristal",
+          "transición",
+          "transformación",
+          "fusionar",
+          "dividir",
+          "barra de herramientas",
+          "materializar"
+        ]
+      },
+      "difficulty": "intermediate",
+      "minIOS": "26.0",
+      "apis": [
+        "glassEffectTransition",
+        "GlassEffectContainer",
+        "glassEffectID",
+        "glassEffect"
+      ],
+      "origin": {
+        "kind": "original"
+      },
+      "path": "Components/Glass/GlassMorphTransition/GlassMorphTransition.swift",
+      "preview": "Components/Glass/GlassMorphTransition/GlassMorphTransition.webp",
+      "rawURL": "https://raw.githubusercontent.com/magnoscg/swiftui-blocks/HEAD/Components/Glass/GlassMorphTransition/GlassMorphTransition.swift"
     },
     {
       "id": "glass-segmented-control",
