@@ -1,5 +1,5 @@
 {
-  "count": 321,
+  "count": 322,
   "components": [
     {
       "id": "analog-clock-face",
@@ -2069,6 +2069,51 @@
       "path": "Components/Cards/ExpandableInfoCard/ExpandableInfoCard.swift",
       "preview": "Components/Cards/ExpandableInfoCard/ExpandableInfoCard.webp",
       "rawURL": "https://raw.githubusercontent.com/magnoscg/swiftui-blocks/HEAD/Components/Cards/ExpandableInfoCard/ExpandableInfoCard.swift"
+    },
+    {
+      "id": "glassmorphism-card",
+      "name": "GlassmorphismCard",
+      "title": "Glassmorphism Card",
+      "category": "Cards",
+      "summary": "A frosted glass card with a gradient border, an inner highlight and a shadow, that turns opaque with Reduce Transparency.",
+      "keywords": {
+        "en": [
+          "glassmorphism",
+          "glass",
+          "frosted",
+          "blur",
+          "material",
+          "card",
+          "translucent",
+          "container"
+        ],
+        "es": [
+          "glassmorphism",
+          "cristal",
+          "esmerilado",
+          "desenfoque",
+          "material",
+          "tarjeta",
+          "translúcido",
+          "contenedor"
+        ]
+      },
+      "difficulty": "beginner",
+      "minIOS": "18.0",
+      "apis": [
+        "Material",
+        "RoundedRectangle",
+        "LinearGradient",
+        "accessibilityReduceTransparency",
+        "Canvas",
+        "TimelineView"
+      ],
+      "origin": {
+        "kind": "original"
+      },
+      "path": "Components/Cards/GlassmorphismCard/GlassmorphismCard.swift",
+      "preview": "Components/Cards/GlassmorphismCard/GlassmorphismCard.webp",
+      "rawURL": "https://raw.githubusercontent.com/magnoscg/swiftui-blocks/HEAD/Components/Cards/GlassmorphismCard/GlassmorphismCard.swift"
     },
     {
       "id": "holographic-card",

@@ -456,6 +456,15 @@ enum ComponentRegistry {
             demo: { AnyView(ExpandableInfoCardDemo()) }
         ),
         ShowcaseEntry(
+            id: "glassmorphism-card",
+            title: "Glassmorphism Card",
+            category: "Cards",
+            summary: "A frosted glass card with a gradient border, an inner highlight and a shadow, that turns opaque with Reduce Transparency.",
+            keywords: ["glassmorphism", "glass", "frosted", "blur", "material", "card", "translucent", "container", "glassmorphism", "cristal", "esmerilado", "desenfoque", "material", "tarjeta", "translúcido", "contenedor"],
+            minIOS: "18.0",
+            demo: { AnyView(GlassmorphismCardDemo()) }
+        ),
+        ShowcaseEntry(
             id: "holographic-card",
             title: "Holographic Card",
             category: "Cards",

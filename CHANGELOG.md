@@ -49,6 +49,10 @@ on `main`.
 - Meteor Shower Background, a dark sky crossed by meteors with fading tails
   that fall at an angle forever. Count, angle, color, speed range and seed are
   yours to set, and Reduce Motion shows a still sky.
+- Glassmorphism Card, a frosted glass container with a gradient border, a soft
+  inner highlight and a shadow, for iOS 18 without Liquid Glass. It takes any
+  content, a corner radius, a material and an optional tint, and turns opaque
+  with Reduce Transparency.
 
 ### Changed
 
