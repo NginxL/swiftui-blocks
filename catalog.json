@@ -1,6 +1,49 @@
 {
-  "count": 319,
+  "count": 320,
   "components": [
+    {
+      "id": "analog-clock-face",
+      "name": "AnalogClockFace",
+      "title": "Analog Clock Face",
+      "category": "Animations",
+      "summary": "A live analog clock for any time zone, with a sweeping second hand and minimal, railway and dark faces.",
+      "keywords": {
+        "en": [
+          "clock",
+          "analog clock",
+          "watch face",
+          "time",
+          "time zone",
+          "world clock",
+          "second hand",
+          "railway clock"
+        ],
+        "es": [
+          "reloj",
+          "reloj analógico",
+          "esfera",
+          "hora",
+          "zona horaria",
+          "reloj mundial",
+          "segundero",
+          "reloj de estación"
+        ]
+      },
+      "difficulty": "beginner",
+      "minIOS": "18.0",
+      "apis": [
+        "TimelineView",
+        "Canvas",
+        "GraphicsContext",
+        "TimeZone"
+      ],
+      "origin": {
+        "kind": "original"
+      },
+      "path": "Components/Animations/AnalogClockFace/AnalogClockFace.swift",
+      "preview": "Components/Animations/AnalogClockFace/AnalogClockFace.webp",
+      "rawURL": "https://raw.githubusercontent.com/magnoscg/swiftui-blocks/HEAD/Components/Animations/AnalogClockFace/AnalogClockFace.swift"
+    },
     {
       "id": "breathing-guide-circle",
       "name": "BreathingGuideCircle",

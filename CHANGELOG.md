@@ -43,6 +43,9 @@ on `main`.
   a darker edge of its color and presses down onto it like a key. It follows
   the tint or takes a color, picks a readable label color, and stays flat and
   dimmed when disabled.
+- Analog Clock Face, a live analog clock for any time zone with a sweeping
+  second hand and minimal, railway and dark faces. It ticks instead of sweeping
+  with Reduce Motion and reads the time to VoiceOver.
 
 ### Changed
 

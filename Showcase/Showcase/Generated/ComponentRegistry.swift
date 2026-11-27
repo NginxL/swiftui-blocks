@@ -6,6 +6,15 @@ import SwiftUI
 enum ComponentRegistry {
     static let entries: [ShowcaseEntry] = [
         ShowcaseEntry(
+            id: "analog-clock-face",
+            title: "Analog Clock Face",
+            category: "Animations",
+            summary: "A live analog clock for any time zone, with a sweeping second hand and minimal, railway and dark faces.",
+            keywords: ["clock", "analog clock", "watch face", "time", "time zone", "world clock", "second hand", "railway clock", "reloj", "reloj analógico", "esfera", "hora", "zona horaria", "reloj mundial", "segundero", "reloj de estación"],
+            minIOS: "18.0",
+            demo: { AnyView(AnalogClockFaceDemo()) }
+        ),
+        ShowcaseEntry(
             id: "breathing-guide-circle",
             title: "Breathing Guide Circle",
             category: "Animations",

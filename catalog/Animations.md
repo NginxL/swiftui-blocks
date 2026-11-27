@@ -4,6 +4,7 @@
 
 | Preview | Component | What it does | iOS | Level |
 |---|---|---|---|---|
+| <img src="../Components/Animations/AnalogClockFace/AnalogClockFace.webp" width="120" alt="Analog Clock Face preview"> | [Analog Clock Face](../Components/Animations/AnalogClockFace/AnalogClockFace.swift) | A live analog clock for any time zone, with a sweeping second hand and minimal, railway and dark faces. | 18.0+ | beginner |
 | <img src="../Components/Animations/BreathingGuideCircle/BreathingGuideCircle.webp" width="120" alt="Breathing Guide Circle preview"> | [Breathing Guide Circle](../Components/Animations/BreathingGuideCircle/BreathingGuideCircle.swift) | A circle that expands and contracts through breathe in, hold and breathe out phases, with a label and a countdown. | 18.0+ | beginner |
 | <img src="../Components/Animations/KeyframeTimelineShowcase/KeyframeTimelineShowcase.webp" width="120" alt="Keyframe Timeline Showcase preview"> | [Keyframe Timeline Showcase](../Components/Animations/KeyframeTimelineShowcase/KeyframeTimelineShowcase.swift) | A view animated by keyframe tracks for scale, offset and color, with the tracks and a playhead drawn on one shared timeline. | 18.0+ | intermediate |
 | <img src="../Components/Animations/PhaseAnimatorCycle/PhaseAnimatorCycle.webp" width="120" alt="Phase Animator Cycle preview"> | [Phase Animator Cycle](../Components/Animations/PhaseAnimatorCycle/PhaseAnimatorCycle.swift) | A card that loops through several phases of scale, rotation and color. | 18.0+ | beginner |
