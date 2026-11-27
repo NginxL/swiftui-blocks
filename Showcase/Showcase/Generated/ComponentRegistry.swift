@@ -1200,6 +1200,15 @@ enum ComponentRegistry {
             demo: { AnyView(NotificationStackDemo()) }
         ),
         ShowcaseEntry(
+            id: "rating-breakdown-summary",
+            title: "Rating Breakdown Summary",
+            category: "Feedback",
+            summary: "A store-style review summary with the average, half stars and five bars that fill in sequence and filter by rating on a tap.",
+            keywords: ["rating summary", "review breakdown", "star distribution", "average rating", "histogram", "reviews filter", "half stars", "store reviews", "resumen de valoraciones", "desglose de reseñas", "distribución de estrellas", "valoración media", "histograma", "filtro de reseñas", "medias estrellas", "reseñas de tienda"],
+            minIOS: "18.0",
+            demo: { AnyView(RatingBreakdownSummaryDemo()) }
+        ),
+        ShowcaseEntry(
             id: "rating-stars",
             title: "Rating Stars",
             category: "Feedback",

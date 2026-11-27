@@ -1,5 +1,5 @@
 {
-  "count": 325,
+  "count": 326,
   "components": [
     {
       "id": "analog-clock-face",
@@ -5506,6 +5506,50 @@
       "path": "Components/Feedback/NotificationStack/NotificationStack.swift",
       "preview": "Components/Feedback/NotificationStack/NotificationStack.webp",
       "rawURL": "https://raw.githubusercontent.com/magnoscg/swiftui-blocks/HEAD/Components/Feedback/NotificationStack/NotificationStack.swift"
+    },
+    {
+      "id": "rating-breakdown-summary",
+      "name": "RatingBreakdownSummary",
+      "title": "Rating Breakdown Summary",
+      "category": "Feedback",
+      "summary": "A store-style review summary with the average, half stars and five bars that fill in sequence and filter by rating on a tap.",
+      "keywords": {
+        "en": [
+          "rating summary",
+          "review breakdown",
+          "star distribution",
+          "average rating",
+          "histogram",
+          "reviews filter",
+          "half stars",
+          "store reviews"
+        ],
+        "es": [
+          "resumen de valoraciones",
+          "desglose de reseñas",
+          "distribución de estrellas",
+          "valoración media",
+          "histograma",
+          "filtro de reseñas",
+          "medias estrellas",
+          "reseñas de tienda"
+        ]
+      },
+      "difficulty": "beginner",
+      "minIOS": "18.0",
+      "apis": [
+        "AnyLayout",
+        "GeometryReader",
+        "ScaledMetric",
+        "Animation.delay",
+        "accessibilityValue"
+      ],
+      "origin": {
+        "kind": "original"
+      },
+      "path": "Components/Feedback/RatingBreakdownSummary/RatingBreakdownSummary.swift",
+      "preview": "Components/Feedback/RatingBreakdownSummary/RatingBreakdownSummary.webp",
+      "rawURL": "https://raw.githubusercontent.com/magnoscg/swiftui-blocks/HEAD/Components/Feedback/RatingBreakdownSummary/RatingBreakdownSummary.swift"
     },
     {
       "id": "rating-stars",

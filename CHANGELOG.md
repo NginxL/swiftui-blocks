@@ -62,6 +62,9 @@ on `main`.
   and a card with a symbol, a title, a message and one or two buttons, one of
   them destructive. It springs in, fades out, stacks its buttons with large
   text and keeps VoiceOver inside.
+- Rating Breakdown Summary, a store-style review summary with the average in
+  half stars and five bars that fill in sequence. A tap on a bar filters by
+  that rating through a binding.
 
 ### Changed
 
