@@ -1,5 +1,5 @@
 {
-  "count": 309,
+  "count": 310,
   "components": [
     {
       "id": "breathing-guide-circle",
@@ -2343,6 +2343,49 @@
       "path": "Components/Charts/Surface3DChart/Surface3DChart.swift",
       "preview": "Components/Charts/Surface3DChart/Surface3DChart.webp",
       "rawURL": "https://raw.githubusercontent.com/magnoscg/swiftui-blocks/HEAD/Components/Charts/Surface3DChart/Surface3DChart.swift"
+    },
+    {
+      "id": "treemap-chart",
+      "name": "TreemapChart",
+      "title": "Treemap Chart",
+      "category": "Charts",
+      "summary": "A squarified treemap whose tiles are sized by value, show their labels when they fit, select with a tap and glide to new places when the data changes.",
+      "keywords": {
+        "en": [
+          "treemap",
+          "treemap chart",
+          "squarified",
+          "storage chart",
+          "budget chart",
+          "proportional area",
+          "tiles",
+          "selection"
+        ],
+        "es": [
+          "mapa de árbol",
+          "diagrama de árbol",
+          "treemap",
+          "gráfico de almacenamiento",
+          "gráfico de presupuesto",
+          "área proporcional",
+          "mosaico",
+          "selección"
+        ]
+      },
+      "difficulty": "advanced",
+      "minIOS": "18.0",
+      "apis": [
+        "Layout",
+        "LayoutValueKey",
+        "ViewThatFits",
+        "ShapeStyle"
+      ],
+      "origin": {
+        "kind": "original"
+      },
+      "path": "Components/Charts/TreemapChart/TreemapChart.swift",
+      "preview": "Components/Charts/TreemapChart/TreemapChart.webp",
+      "rawURL": "https://raw.githubusercontent.com/magnoscg/swiftui-blocks/HEAD/Components/Charts/TreemapChart/TreemapChart.swift"
     },
     {
       "id": "chat-auto-scroll-list",

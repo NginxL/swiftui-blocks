@@ -522,6 +522,15 @@ enum ComponentRegistry {
             }
         ),
         ShowcaseEntry(
+            id: "treemap-chart",
+            title: "Treemap Chart",
+            category: "Charts",
+            summary: "A squarified treemap whose tiles are sized by value, show their labels when they fit, select with a tap and glide to new places when the data changes.",
+            keywords: ["treemap", "treemap chart", "squarified", "storage chart", "budget chart", "proportional area", "tiles", "selection", "mapa de árbol", "diagrama de árbol", "treemap", "gráfico de almacenamiento", "gráfico de presupuesto", "área proporcional", "mosaico", "selección"],
+            minIOS: "18.0",
+            demo: { AnyView(TreemapChartDemo()) }
+        ),
+        ShowcaseEntry(
             id: "chat-auto-scroll-list",
             title: "Chat Auto Scroll List",
             category: "Chat",

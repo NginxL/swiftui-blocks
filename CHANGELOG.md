@@ -7,6 +7,12 @@ on `main`.
 
 ## Unreleased
 
+### Added
+
+- Treemap Chart, a treemap whose tiles are sized by their values with the
+  squarified algorithm: a tap selects a tile into a caption with its value and
+  share, and the tiles glide to their new places when the data changes.
+
 ### Changed
 
 - Previews are recorded in English with the United States region, whatever
