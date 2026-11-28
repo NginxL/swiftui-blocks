@@ -20,6 +20,7 @@ struct ContrastingForegroundTests {
         ("DownloadPillProgress", { DownloadPillProgressContrastingForeground(background: $0).resolve(in: EnvironmentValues()) }),
         ("ElasticDragButton", { ElasticDragButtonContrastingForeground(background: $0).resolve(in: EnvironmentValues()) }),
         ("ExpandableInfoCard", { ExpandableInfoCardContrastingForeground(background: $0).resolve(in: EnvironmentValues()) }),
+        ("FeatureComparisonTable", { FeatureComparisonTableContrastingForeground(background: $0).resolve(in: EnvironmentValues()) }),
         ("FilterChipGroup", { FilterChipGroupContrastingForeground(background: $0).resolve(in: EnvironmentValues()) }),
         ("FloatingActionMenu", { FloatingActionMenuContrastingForeground(background: $0).resolve(in: EnvironmentValues()) }),
         ("FolderOpenCard", { FolderOpenCardContrastingForeground(background: $0).resolve(in: EnvironmentValues()) }),

@@ -129,6 +129,9 @@ on `main`.
 - Prompt Composer Bar, the composer of an assistant chat with removable
   attachment chips, a mode menu and a button that turns from a microphone into
   send and then stop while the answer streams.
+- Feature Comparison Table, a paywall table that compares plans feature by
+  feature, with a pinned header, a highlight that slides to the chosen plan and
+  a price and button for each plan.
 
 ### Changed
 

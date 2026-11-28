@@ -1,5 +1,5 @@
 {
-  "count": 345,
+  "count": 346,
   "components": [
     {
       "id": "analog-clock-face",
@@ -3727,6 +3727,51 @@
       "path": "Components/Commerce/BillingPeriodToggle/BillingPeriodToggle.swift",
       "preview": "Components/Commerce/BillingPeriodToggle/BillingPeriodToggle.webp",
       "rawURL": "https://raw.githubusercontent.com/magnoscg/swiftui-blocks/HEAD/Components/Commerce/BillingPeriodToggle/BillingPeriodToggle.swift"
+    },
+    {
+      "id": "feature-comparison-table",
+      "name": "FeatureComparisonTable",
+      "title": "Feature Comparison Table",
+      "category": "Commerce",
+      "summary": "A paywall table that compares plans feature by feature, with a pinned header, a sliding highlight on the chosen plan and a price and button per column.",
+      "keywords": {
+        "en": [
+          "comparison table",
+          "compare plans",
+          "feature matrix",
+          "pricing table",
+          "paywall",
+          "subscription",
+          "plans",
+          "checkmarks"
+        ],
+        "es": [
+          "tabla comparativa",
+          "comparar planes",
+          "matriz de funciones",
+          "tabla de precios",
+          "paywall",
+          "suscripción",
+          "planes",
+          "muro de pago"
+        ]
+      },
+      "difficulty": "beginner",
+      "minIOS": "18.0",
+      "apis": [
+        "LazyVStack",
+        "pinnedViews",
+        "ScaledMetric",
+        "ViewThatFits",
+        "onGeometryChange",
+        "ExpressibleByBooleanLiteral"
+      ],
+      "origin": {
+        "kind": "original"
+      },
+      "path": "Components/Commerce/FeatureComparisonTable/FeatureComparisonTable.swift",
+      "preview": "Components/Commerce/FeatureComparisonTable/FeatureComparisonTable.webp",
+      "rawURL": "https://raw.githubusercontent.com/magnoscg/swiftui-blocks/HEAD/Components/Commerce/FeatureComparisonTable/FeatureComparisonTable.swift"
     },
     {
       "id": "pricing-tier-cards",

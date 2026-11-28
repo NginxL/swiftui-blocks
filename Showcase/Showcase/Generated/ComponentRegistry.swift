@@ -810,6 +810,15 @@ enum ComponentRegistry {
             demo: { AnyView(BillingPeriodToggleDemo()) }
         ),
         ShowcaseEntry(
+            id: "feature-comparison-table",
+            title: "Feature Comparison Table",
+            category: "Commerce",
+            summary: "A paywall table that compares plans feature by feature, with a pinned header, a sliding highlight on the chosen plan and a price and button per column.",
+            keywords: ["comparison table", "compare plans", "feature matrix", "pricing table", "paywall", "subscription", "plans", "checkmarks", "tabla comparativa", "comparar planes", "matriz de funciones", "tabla de precios", "paywall", "suscripción", "planes", "muro de pago"],
+            minIOS: "18.0",
+            demo: { AnyView(FeatureComparisonTableDemo()) }
+        ),
+        ShowcaseEntry(
             id: "pricing-tier-cards",
             title: "Pricing Tier Cards",
             category: "Commerce",
