@@ -4,6 +4,7 @@
 
 | Preview | Component | What it does | iOS | Level |
 |---|---|---|---|---|
+| <img src="../Components/Pickers/ColorWheelPicker/ColorWheelPicker.webp" width="120" alt="Color Wheel Picker preview"> | [Color Wheel Picker](../Components/Pickers/ColorWheelPicker/ColorWheelPicker.swift) | A color wheel for hue and saturation with a brightness slider, the previous and new color side by side, and a hex code you can copy. | 18.0+ | intermediate |
 | <img src="../Components/Pickers/CountryPicker/CountryPicker.webp" width="120" alt="Country Picker preview"> | [Country Picker](../Components/Pickers/CountryPicker/CountryPicker.swift) | A searchable list of countries with flags and dial codes that opens on the current region. | 18.0+ | intermediate |
 | <img src="../Components/Pickers/EmojiPicker/EmojiPicker.webp" width="120" alt="Emoji Picker preview"> | [Emoji Picker](../Components/Pickers/EmojiPicker/EmojiPicker.swift) | A grid of emoji grouped by category, with tabs that jump between sections and a row of recent picks. | 18.0+ | intermediate |
 | <img src="../Components/Pickers/FloatingBubblePicker/FloatingBubblePicker.webp" width="120" alt="Floating Bubble Picker preview"> | [Floating Bubble Picker](../Components/Pickers/FloatingBubblePicker/FloatingBubblePicker.swift) | A multi-select picker of floating bubbles that drift without overlapping, grow and fill with color when chosen, and enable Continue past a minimum. | 18.0+ | advanced |

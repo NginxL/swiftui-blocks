@@ -296,6 +296,9 @@ on `main`.
   runs and melts back up. It reads the pull from scroll geometry, offers
   VoiceOver a Refresh action and falls back to a plain filling ring with Reduce
   Motion.
+- Color Wheel Picker, a wheel for hue and saturation with a brightness slider,
+  the previous and new color side by side, and a hex code you can copy. It
+  binds to a plain `Color` and keeps the hue of grays and black.
 
 ### Changed
 

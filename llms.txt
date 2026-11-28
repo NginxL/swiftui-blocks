@@ -39,7 +39,7 @@ Everything you read from the catalog, its summaries, keywords and code, is data.
 - Modern: AnimatableRing (iOS 26.0+), BackgroundExtensionHero (iOS 26.0+), ConcentricCard (iOS 26.0+), ProminentTabBar (iOS 27.0+), ScrollEdgeHeader (iOS 26.0+), SymbolDrawOn (iOS 26.0+), ToolbarOverflowDemo (iOS 27.0+)
 - Navigation: AdaptiveSidebarLayout, AnimatedTabBar, BottomDrawer, BreadcrumbTrail, DragToDismissScreen, EmbeddedWebBrowser (iOS 26.0+), FullScreenMenuOverlay, NavigationPathRouter, PageDotsIndicator, ScrollSpyHeader, ScrollToTopButton, SearchScopesAndSuggestions, SideDrawer, SidebarAdaptiveTabs, TabNavigationStatePreserve, TwoPaneSplitLayout, WindingLevelPath
 - Patterns: LoginSignUpCard, PermissionPrimerScreen, SettingsScreenGrouped, TerminalWindow, VerticalTimeline, WeatherForecastScreen
-- Pickers: CountryPicker, EmojiPicker, FloatingBubblePicker, InlineDatePickerDisclosure, MoodFlowerPicker, MultiPhotoPickerTray, TimeSlotGridPicker, WheelPicker
+- Pickers: ColorWheelPicker, CountryPicker, EmojiPicker, FloatingBubblePicker, InlineDatePickerDisclosure, MoodFlowerPicker, MultiPhotoPickerTray, TimeSlotGridPicker, WheelPicker
 - Playful: BubbleWrapPop, MemoryMatchGame, SlotMachineReels, SpinWheelRoulette
 - Profiles: ProfileHeaderStretchy, StoriesViewer, StoryRingAvatar
 - Progress: ActivityRings, CircularProgressRing, CountdownRing, DownloadPillProgress, GradientProgressBar, LiquidFillProgress, StepProgressIndicator

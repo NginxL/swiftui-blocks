@@ -2910,6 +2910,15 @@ enum ComponentRegistry {
             demo: { AnyView(WeatherForecastScreenDemo()) }
         ),
         ShowcaseEntry(
+            id: "color-wheel-picker",
+            title: "Color Wheel Picker",
+            category: "Pickers",
+            summary: "A color wheel for hue and saturation with a brightness slider, the previous and new color side by side, and a hex code you can copy.",
+            keywords: ["color wheel", "color picker", "hue saturation brightness", "hsb", "hex color", "brightness slider", "swatch", "colour picker", "rueda de color", "selector de color", "tono saturación brillo", "hsb", "color hexadecimal", "control de brillo", "muestra de color", "paleta"],
+            minIOS: "18.0",
+            demo: { AnyView(ColorWheelPickerDemo()) }
+        ),
+        ShowcaseEntry(
             id: "country-picker",
             title: "Country Picker",
             category: "Pickers",
