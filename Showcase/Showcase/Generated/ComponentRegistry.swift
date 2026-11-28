@@ -465,6 +465,15 @@ enum ComponentRegistry {
             demo: { AnyView(StreakCalendarDemo()) }
         ),
         ShowcaseEntry(
+            id: "week-schedule-grid",
+            title: "Week Schedule Grid",
+            category: "Calendars",
+            summary: "A week of a calendar with seven day columns, hour rows and events placed by their times, overlapping ones side by side, and a line at the current time.",
+            keywords: ["week view", "weekly calendar", "schedule", "timetable", "calendar events", "overlapping events", "current time", "agenda", "vista semanal", "calendario semanal", "horario", "planificación semanal", "eventos del calendario", "eventos solapados", "hora actual", "agenda"],
+            minIOS: "18.0",
+            demo: { AnyView(WeekScheduleGridDemo()) }
+        ),
+        ShowcaseEntry(
             id: "year-overview-calendar",
             title: "Year Overview Calendar",
             category: "Calendars",

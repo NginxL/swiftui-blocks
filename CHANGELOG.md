@@ -158,6 +158,10 @@ on `main`.
   tiles in a mosaic chosen by their count and shows a plus-N label for the ones
   it leaves out. It reports the tapped tile and reads each tile's position to
   VoiceOver.
+- Week Schedule Grid, a week of a calendar with seven day columns and hour
+  rows, where events sit by their times, overlapping ones side by side, and a
+  line marks the current time. It follows the calendar and the locale for the
+  first weekday and the hour format, and reports the tapped event.
 
 ### Changed
 

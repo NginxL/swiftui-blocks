@@ -1,5 +1,5 @@
 {
-  "count": 353,
+  "count": 354,
   "components": [
     {
       "id": "analog-clock-face",
@@ -2118,6 +2118,50 @@
       "path": "Components/Calendars/StreakCalendar/StreakCalendar.swift",
       "preview": "Components/Calendars/StreakCalendar/StreakCalendar.webp",
       "rawURL": "https://raw.githubusercontent.com/magnoscg/swiftui-blocks/HEAD/Components/Calendars/StreakCalendar/StreakCalendar.swift"
+    },
+    {
+      "id": "week-schedule-grid",
+      "name": "WeekScheduleGrid",
+      "title": "Week Schedule Grid",
+      "category": "Calendars",
+      "summary": "A week of a calendar with seven day columns, hour rows and events placed by their times, overlapping ones side by side, and a line at the current time.",
+      "keywords": {
+        "en": [
+          "week view",
+          "weekly calendar",
+          "schedule",
+          "timetable",
+          "calendar events",
+          "overlapping events",
+          "current time",
+          "agenda"
+        ],
+        "es": [
+          "vista semanal",
+          "calendario semanal",
+          "horario",
+          "planificación semanal",
+          "eventos del calendario",
+          "eventos solapados",
+          "hora actual",
+          "agenda"
+        ]
+      },
+      "difficulty": "advanced",
+      "minIOS": "18.0",
+      "apis": [
+        "ScrollPosition",
+        "TimelineView",
+        "GeometryReader",
+        "Date.IntervalFormatStyle",
+        "ScaledMetric"
+      ],
+      "origin": {
+        "kind": "original"
+      },
+      "path": "Components/Calendars/WeekScheduleGrid/WeekScheduleGrid.swift",
+      "preview": "Components/Calendars/WeekScheduleGrid/WeekScheduleGrid.webp",
+      "rawURL": "https://raw.githubusercontent.com/magnoscg/swiftui-blocks/HEAD/Components/Calendars/WeekScheduleGrid/WeekScheduleGrid.swift"
     },
     {
       "id": "year-overview-calendar",
