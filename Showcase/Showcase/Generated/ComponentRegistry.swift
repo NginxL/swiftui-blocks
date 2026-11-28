@@ -2946,6 +2946,15 @@ enum ComponentRegistry {
             demo: { AnyView(InlineDatePickerDisclosureDemo()) }
         ),
         ShowcaseEntry(
+            id: "mood-flower-picker",
+            title: "Mood Flower Picker",
+            category: "Pickers",
+            summary: "A seven-step mood slider that morphs a breathing flower from a tight violet star into an open orange blossom and names the feeling.",
+            keywords: ["mood picker", "state of mind", "feeling slider", "emotion tracker", "morphing shape", "flower", "journal", "wellbeing", "selector de ánimo", "estado de ánimo", "slider de emociones", "registro de emociones", "forma que cambia", "flor", "diario", "bienestar"],
+            minIOS: "18.0",
+            demo: { AnyView(MoodFlowerPickerDemo()) }
+        ),
+        ShowcaseEntry(
             id: "multi-photo-picker-tray",
             title: "Multi Photo Picker Tray",
             category: "Pickers",

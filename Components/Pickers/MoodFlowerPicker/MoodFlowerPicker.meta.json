@@ -1,0 +1,15 @@
+{
+  "id": "mood-flower-picker",
+  "name": "MoodFlowerPicker",
+  "title": "Mood Flower Picker",
+  "category": "Pickers",
+  "summary": "A seven-step mood slider that morphs a breathing flower from a tight violet star into an open orange blossom and names the feeling.",
+  "keywords": {
+    "en": ["mood picker", "state of mind", "feeling slider", "emotion tracker", "morphing shape", "flower", "journal", "wellbeing"],
+    "es": ["selector de ánimo", "estado de ánimo", "slider de emociones", "registro de emociones", "forma que cambia", "flor", "diario", "bienestar"]
+  },
+  "difficulty": "advanced",
+  "minIOS": "18.0",
+  "apis": ["Shape", "Animatable", "TimelineView", "EllipticalGradient", "DragGesture", "accessibilityAdjustableAction", "sensoryFeedback"],
+  "origin": { "kind": "inspired", "credit": "State of Mind in Apple's Health app", "url": "https://www.apple.com/health/" }
+}

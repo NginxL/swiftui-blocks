@@ -288,6 +288,9 @@ on `main`.
   without overlapping, grow and fill with their color when chosen, and enable
   Continue once enough are picked. Reduce Motion arranges them once and keeps
   them still.
+- Mood Flower Picker, a how-do-you-feel slider of seven steps whose breathing
+  flower morphs from a tight violet star into an open orange blossom as the
+  name of the feeling changes.
 
 ### Changed
 
