@@ -1,0 +1,15 @@
+{
+  "id": "animated-beam-connector",
+  "name": "AnimatedBeamConnector",
+  "title": "Animated Beam Connector",
+  "category": "Effects",
+  "summary": "Curved lines that join any views by id, with a bright pulse of gradient travelling along each one, like a diagram of services connected to a hub.",
+  "keywords": {
+    "en": ["beam", "connector", "animated line", "hub diagram", "integrations", "node graph", "curved path", "pulse"],
+    "es": ["haz", "conector", "línea animada", "diagrama de nodos", "integraciones", "grafo", "curva", "pulso"]
+  },
+  "difficulty": "intermediate",
+  "minIOS": "18.0",
+  "apis": ["anchorPreference", "backgroundPreferenceValue", "Canvas", "TimelineView", "trimmedPath", "Color.mix"],
+  "origin": { "kind": "inspired", "credit": "Magic UI Animated Beam", "url": "https://magicui.design/docs/components/animated-beam" }
+}

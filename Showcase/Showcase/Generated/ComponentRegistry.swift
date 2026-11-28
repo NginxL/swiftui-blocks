@@ -1083,6 +1083,15 @@ enum ComponentRegistry {
             demo: { AnyView(SignaturePadDemo()) }
         ),
         ShowcaseEntry(
+            id: "animated-beam-connector",
+            title: "Animated Beam Connector",
+            category: "Effects",
+            summary: "Curved lines that join any views by id, with a bright pulse of gradient travelling along each one, like a diagram of services connected to a hub.",
+            keywords: ["beam", "connector", "animated line", "hub diagram", "integrations", "node graph", "curved path", "pulse", "haz", "conector", "línea animada", "diagrama de nodos", "integraciones", "grafo", "curva", "pulso"],
+            minIOS: "18.0",
+            demo: { AnyView(AnimatedBeamConnectorDemo()) }
+        ),
+        ShowcaseEntry(
             id: "blurred-image-backdrop",
             title: "Blurred Image Backdrop",
             category: "Effects",

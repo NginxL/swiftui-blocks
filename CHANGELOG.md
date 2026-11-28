@@ -145,6 +145,10 @@ on `main`.
 - Pixel Art Canvas, a pixel art editor with a palette, an eraser, a paint
   bucket, undo, clear and a live thumbnail. Its grid is a Codable value of
   color indices, ready to save.
+- Animated Beam Connector, curved lines that join any views by id with a bright
+  pulse of gradient travelling along each one, for diagrams of services
+  connected to a hub. Each connection has its own delay, direction and bend,
+  and the lines stay still under Reduce Motion.
 
 ### Changed
 
