@@ -1,5 +1,5 @@
 {
-  "count": 370,
+  "count": 371,
   "components": [
     {
       "id": "analog-clock-face",
@@ -7284,6 +7284,51 @@
       "path": "Components/Gestures/CompletionSwipeRow/CompletionSwipeRow.swift",
       "preview": "Components/Gestures/CompletionSwipeRow/CompletionSwipeRow.webp",
       "rawURL": "https://raw.githubusercontent.com/magnoscg/swiftui-blocks/HEAD/Components/Gestures/CompletionSwipeRow/CompletionSwipeRow.swift"
+    },
+    {
+      "id": "corner-peel-reveal",
+      "name": "CornerPeelReveal",
+      "title": "Corner Peel Reveal",
+      "category": "Gestures",
+      "summary": "A card whose corner peels back like a sticker, folding over with a shaded paper back to reveal what lies beneath it.",
+      "keywords": {
+        "en": [
+          "peel",
+          "sticker",
+          "page curl",
+          "fold",
+          "reveal",
+          "coupon",
+          "drag",
+          "corner"
+        ],
+        "es": [
+          "despegar",
+          "pegatina",
+          "doblar página",
+          "pliegue",
+          "revelar",
+          "cupón",
+          "arrastrar",
+          "esquina"
+        ]
+      },
+      "difficulty": "advanced",
+      "minIOS": "18.0",
+      "apis": [
+        "DragGesture",
+        "Animatable",
+        "Path",
+        "CGAffineTransform",
+        "mask",
+        "LinearGradient"
+      ],
+      "origin": {
+        "kind": "original"
+      },
+      "path": "Components/Gestures/CornerPeelReveal/CornerPeelReveal.swift",
+      "preview": "Components/Gestures/CornerPeelReveal/CornerPeelReveal.webp",
+      "rawURL": "https://raw.githubusercontent.com/magnoscg/swiftui-blocks/HEAD/Components/Gestures/CornerPeelReveal/CornerPeelReveal.swift"
     },
     {
       "id": "double-tap-heart-overlay",

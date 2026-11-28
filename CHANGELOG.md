@@ -223,6 +223,10 @@ on `main`.
 - Magnifier Loupe Shader, a round magnifying glass that floats above the finger
   and enlarges whatever is under it, with a lens bulge, a glass rim and a soft
   shadow, drawn by a Metal shader.
+- Corner Peel Reveal, a card whose corner peels back like a sticker as you drag
+  it, with a shaded paper curl and a shadow, to reveal what lies beneath. It
+  peels off past a threshold, springs back before it, and fades instead with
+  Reduce Motion.
 
 ### Changed
 

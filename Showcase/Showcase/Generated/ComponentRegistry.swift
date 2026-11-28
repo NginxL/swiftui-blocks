@@ -1560,6 +1560,15 @@ enum ComponentRegistry {
             demo: { AnyView(CompletionSwipeRowDemo()) }
         ),
         ShowcaseEntry(
+            id: "corner-peel-reveal",
+            title: "Corner Peel Reveal",
+            category: "Gestures",
+            summary: "A card whose corner peels back like a sticker, folding over with a shaded paper back to reveal what lies beneath it.",
+            keywords: ["peel", "sticker", "page curl", "fold", "reveal", "coupon", "drag", "corner", "despegar", "pegatina", "doblar página", "pliegue", "revelar", "cupón", "arrastrar", "esquina"],
+            minIOS: "18.0",
+            demo: { AnyView(CornerPeelRevealDemo()) }
+        ),
+        ShowcaseEntry(
             id: "double-tap-heart-overlay",
             title: "Double Tap Heart Overlay",
             category: "Gestures",
