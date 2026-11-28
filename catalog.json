@@ -1,5 +1,5 @@
 {
-  "count": 364,
+  "count": 365,
   "components": [
     {
       "id": "analog-clock-face",
@@ -6431,6 +6431,51 @@
       "path": "Components/Effects/VoiceOrb/VoiceOrb.swift",
       "preview": "Components/Effects/VoiceOrb/VoiceOrb.webp",
       "rawURL": "https://raw.githubusercontent.com/magnoscg/swiftui-blocks/HEAD/Components/Effects/VoiceOrb/VoiceOrb.swift"
+    },
+    {
+      "id": "achievement-badge-unlock",
+      "name": "AchievementBadgeUnlock",
+      "title": "Achievement Badge Unlock",
+      "category": "Feedback",
+      "summary": "A scalloped medal on a ribbon that flips from grey to color when an achievement unlocks, with a shine, a burst of sparks and a ring of progress.",
+      "keywords": {
+        "en": [
+          "achievement",
+          "badge",
+          "medal",
+          "unlock",
+          "gamification",
+          "reward",
+          "progress ring",
+          "flip"
+        ],
+        "es": [
+          "logro",
+          "insignia",
+          "medalla",
+          "desbloquear",
+          "gamificación",
+          "recompensa",
+          "anillo de progreso",
+          "giro"
+        ]
+      },
+      "difficulty": "intermediate",
+      "minIOS": "18.0",
+      "apis": [
+        "Shape",
+        "Animatable",
+        "rotation3DEffect",
+        "Color.mix",
+        "sensoryFeedback",
+        "AccessibilityNotification"
+      ],
+      "origin": {
+        "kind": "original"
+      },
+      "path": "Components/Feedback/AchievementBadgeUnlock/AchievementBadgeUnlock.swift",
+      "preview": "Components/Feedback/AchievementBadgeUnlock/AchievementBadgeUnlock.webp",
+      "rawURL": "https://raw.githubusercontent.com/magnoscg/swiftui-blocks/HEAD/Components/Feedback/AchievementBadgeUnlock/AchievementBadgeUnlock.swift"
     },
     {
       "id": "alert-dialog-card",

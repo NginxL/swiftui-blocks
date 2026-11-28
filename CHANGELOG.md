@@ -199,6 +199,10 @@ on `main`.
 - Icon Cloud Sphere, a cloud of symbols on a slowly turning 3D sphere drawn
   with perspective in one Canvas. Drag it in any direction and it coasts; tap a
   symbol and the sphere turns it to the front.
+- Achievement Badge Unlock, a scalloped medal on a ribbon that flips from grey
+  to color when an achievement unlocks, with a sweep of shine and a burst of
+  sparks. It shows a ring of progress on the way there, announces the unlock to
+  VoiceOver and crossfades under Reduce Motion.
 
 ### Changed
 

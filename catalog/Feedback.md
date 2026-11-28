@@ -4,6 +4,7 @@
 
 | Preview | Component | What it does | iOS | Level |
 |---|---|---|---|---|
+| <img src="../Components/Feedback/AchievementBadgeUnlock/AchievementBadgeUnlock.webp" width="120" alt="Achievement Badge Unlock preview"> | [Achievement Badge Unlock](../Components/Feedback/AchievementBadgeUnlock/AchievementBadgeUnlock.swift) | A scalloped medal on a ribbon that flips from grey to color when an achievement unlocks, with a shine, a burst of sparks and a ring of progress. | 18.0+ | intermediate |
 | <img src="../Components/Feedback/AlertDialogCard/AlertDialogCard.webp" width="120" alt="Alert Dialog Card preview"> | [Alert Dialog Card](../Components/Feedback/AlertDialogCard/AlertDialogCard.swift) | A custom alert presented with a binding: a dimmed backdrop and a card with a symbol, a title, a message and one or two buttons, one of them destructive. | 18.0+ | beginner |
 | <img src="../Components/Feedback/AnimatedBadgeCount/AnimatedBadgeCount.webp" width="120" alt="Animated Badge Count preview"> | [Animated Badge Count](../Components/Feedback/AnimatedBadgeCount/AnimatedBadgeCount.swift) | A count badge whose number rolls to its new value and whose capsule springs to fit it. | 18.0+ | beginner |
 | <img src="../Components/Feedback/AnimatedCheckmarkBadge/AnimatedCheckmarkBadge.webp" width="120" alt="Animated Checkmark Badge preview"> | [Animated Checkmark Badge](../Components/Feedback/AnimatedCheckmarkBadge/AnimatedCheckmarkBadge.swift) | A success badge where a circle springs in and the checkmark draws itself inside it. | 18.0+ | beginner |

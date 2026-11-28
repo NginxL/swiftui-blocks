@@ -1380,6 +1380,15 @@ enum ComponentRegistry {
             demo: { AnyView(VoiceOrbDemo()) }
         ),
         ShowcaseEntry(
+            id: "achievement-badge-unlock",
+            title: "Achievement Badge Unlock",
+            category: "Feedback",
+            summary: "A scalloped medal on a ribbon that flips from grey to color when an achievement unlocks, with a shine, a burst of sparks and a ring of progress.",
+            keywords: ["achievement", "badge", "medal", "unlock", "gamification", "reward", "progress ring", "flip", "logro", "insignia", "medalla", "desbloquear", "gamificación", "recompensa", "anillo de progreso", "giro"],
+            minIOS: "18.0",
+            demo: { AnyView(AchievementBadgeUnlockDemo()) }
+        ),
+        ShowcaseEntry(
             id: "alert-dialog-card",
             title: "Alert Dialog Card",
             category: "Feedback",

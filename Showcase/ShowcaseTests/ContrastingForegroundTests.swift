@@ -9,6 +9,7 @@ import Testing
 /// the style, because a component is one file. This runs the same cases on each.
 struct ContrastingForegroundTests {
     private static let styles: [(String, @Sendable (Color) -> Color)] = [
+        ("AchievementBadgeUnlock", { AchievementBadgeUnlockContrastingForeground(background: $0).resolve(in: EnvironmentValues()) }),
         ("AddToCartStepper", { AddToCartStepperContrastingForeground(background: $0).resolve(in: EnvironmentValues()) }),
         ("AnimatedBadgeCount", { AnimatedBadgeCountContrastingForeground(background: $0).resolve(in: EnvironmentValues()) }),
         ("BadgedIconButton", { BadgedIconButtonContrastingForeground(background: $0).resolve(in: EnvironmentValues()) }),
