@@ -98,6 +98,9 @@ on `main`.
   groups itself as it is typed and is checked with Luhn, the expiry is checked
   against the current month, and the card turns over while the security code is
   entered.
+- Pendulum Wave, a row of pendulums of increasing length that drift in and out
+  of step, drawing travelling waves and splits before they line up again after
+  each cycle. Tap to restart, and with Reduce Motion it shows one still wave.
 
 ### Changed
 

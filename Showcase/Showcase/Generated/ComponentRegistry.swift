@@ -33,6 +33,15 @@ enum ComponentRegistry {
             demo: { AnyView(KeyframeTimelineShowcaseDemo()) }
         ),
         ShowcaseEntry(
+            id: "pendulum-wave",
+            title: "Pendulum Wave",
+            category: "Animations",
+            summary: "A row of pendulums of increasing length that drift in and out of step, drawing travelling waves before lining up again after a full cycle.",
+            keywords: ["pendulum", "wave", "physics", "oscillation", "harmonic", "swing", "hypnotic", "animated", "péndulo", "onda", "física", "oscilación", "armónico", "balanceo", "hipnótico", "animado"],
+            minIOS: "18.0",
+            demo: { AnyView(PendulumWaveDemo()) }
+        ),
+        ShowcaseEntry(
             id: "phase-animator-cycle",
             title: "Phase Animator Cycle",
             category: "Animations",
