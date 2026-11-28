@@ -1,5 +1,5 @@
 {
-  "count": 343,
+  "count": 344,
   "components": [
     {
       "id": "analog-clock-face",
@@ -3229,6 +3229,51 @@
       "path": "Components/Charts/TreemapChart/TreemapChart.swift",
       "preview": "Components/Charts/TreemapChart/TreemapChart.webp",
       "rawURL": "https://raw.githubusercontent.com/magnoscg/swiftui-blocks/HEAD/Components/Charts/TreemapChart/TreemapChart.swift"
+    },
+    {
+      "id": "waterfall-chart",
+      "name": "WaterfallChart",
+      "title": "Waterfall Chart",
+      "category": "Charts",
+      "summary": "A waterfall, or bridge, chart that walks from a starting total to a closing one with floating green and red bars, connector lines and the running total of the bar you tap.",
+      "keywords": {
+        "en": [
+          "waterfall chart",
+          "bridge chart",
+          "profit and loss",
+          "running total",
+          "floating bars",
+          "swift charts",
+          "finance",
+          "revenue to profit"
+        ],
+        "es": [
+          "gráfico de cascada",
+          "gráfico puente",
+          "pérdidas y ganancias",
+          "total acumulado",
+          "barras flotantes",
+          "swift charts",
+          "finanzas",
+          "de ingresos a beneficio"
+        ]
+      },
+      "difficulty": "intermediate",
+      "minIOS": "18.0",
+      "apis": [
+        "Chart",
+        "RectangleMark",
+        "RuleMark",
+        "chartOverlay",
+        "ChartProxy",
+        "sensoryFeedback"
+      ],
+      "origin": {
+        "kind": "original"
+      },
+      "path": "Components/Charts/WaterfallChart/WaterfallChart.swift",
+      "preview": "Components/Charts/WaterfallChart/WaterfallChart.webp",
+      "rawURL": "https://raw.githubusercontent.com/magnoscg/swiftui-blocks/HEAD/Components/Charts/WaterfallChart/WaterfallChart.swift"
     },
     {
       "id": "chat-auto-scroll-list",

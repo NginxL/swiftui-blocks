@@ -123,6 +123,9 @@ on `main`.
   values and show their count, their share of the first stage and the drop from
   the one before. Tapping a stage highlights it, and the stages reshape
   smoothly when the data changes.
+- Waterfall Chart, a bridge chart from a starting total to a closing one, with
+  floating green and red bars for each change, connector lines, signed labels
+  and the running total of the bar you tap.
 
 ### Changed
 

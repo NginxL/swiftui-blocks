@@ -702,6 +702,15 @@ enum ComponentRegistry {
             demo: { AnyView(TreemapChartDemo()) }
         ),
         ShowcaseEntry(
+            id: "waterfall-chart",
+            title: "Waterfall Chart",
+            category: "Charts",
+            summary: "A waterfall, or bridge, chart that walks from a starting total to a closing one with floating green and red bars, connector lines and the running total of the bar you tap.",
+            keywords: ["waterfall chart", "bridge chart", "profit and loss", "running total", "floating bars", "swift charts", "finance", "revenue to profit", "gráfico de cascada", "gráfico puente", "pérdidas y ganancias", "total acumulado", "barras flotantes", "swift charts", "finanzas", "de ingresos a beneficio"],
+            minIOS: "18.0",
+            demo: { AnyView(WaterfallChartDemo()) }
+        ),
+        ShowcaseEntry(
             id: "chat-auto-scroll-list",
             title: "Chat Auto Scroll List",
             category: "Chat",
