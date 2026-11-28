@@ -104,6 +104,9 @@ on `main`.
 - Sorting Visualizer, bars that bubble, insertion, selection or quick sort put
   in order one step at a time, with the compared pair highlighted, sliding
   swaps, and controls to play, step, shuffle and change the speed.
+- Interactive Dot Grid Background, a grid of dots that parts around the finger
+  like a lens, glows in an accent color and springs back on release. A tap
+  sends a ripple across it, and at rest a slow wave of light keeps it alive.
 
 ### Changed
 

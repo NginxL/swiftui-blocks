@@ -141,6 +141,15 @@ enum ComponentRegistry {
             demo: { AnyView(ImageDerivedGradientBackgroundDemo()) }
         ),
         ShowcaseEntry(
+            id: "interactive-dot-grid-background",
+            title: "Interactive Dot Grid Background",
+            category: "Backgrounds",
+            summary: "A grid of dots that parts around the finger, glows in an accent color, springs back on release and ripples outward from a tap.",
+            keywords: ["background", "dot grid", "dots", "interactive", "touch", "ripple", "spring", "canvas", "fondo", "cuadrícula de puntos", "puntos", "interactivo", "táctil", "onda", "muelle", "animado"],
+            minIOS: "18.0",
+            demo: { AnyView(InteractiveDotGridBackgroundDemo()) }
+        ),
+        ShowcaseEntry(
             id: "meteor-shower-background",
             title: "Meteor Shower Background",
             category: "Backgrounds",
