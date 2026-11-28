@@ -1989,6 +1989,15 @@ enum ComponentRegistry {
             demo: { AnyView(PatternLockGridDemo()) }
         ),
         ShowcaseEntry(
+            id: "phone-number-field",
+            title: "Phone Number Field",
+            category: "Inputs",
+            summary: "A phone number field with a searchable country picker that formats the number as it is typed and reports it in international form with a validity flag.",
+            keywords: ["phone number", "telephone", "country code", "dial code", "country picker", "flag", "sign up", "international", "número de teléfono", "teléfono", "prefijo", "código de país", "selector de país", "bandera", "registro", "internacional"],
+            minIOS: "18.0",
+            demo: { AnyView(PhoneNumberFieldDemo()) }
+        ),
+        ShowcaseEntry(
             id: "rich-text-editor",
             title: "Rich Text Editor",
             category: "Inputs",

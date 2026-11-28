@@ -1,5 +1,5 @@
 {
-  "count": 385,
+  "count": 386,
   "components": [
     {
       "id": "analog-clock-face",
@@ -9156,6 +9156,50 @@
       "path": "Components/Inputs/PatternLockGrid/PatternLockGrid.swift",
       "preview": "Components/Inputs/PatternLockGrid/PatternLockGrid.webp",
       "rawURL": "https://raw.githubusercontent.com/magnoscg/swiftui-blocks/HEAD/Components/Inputs/PatternLockGrid/PatternLockGrid.swift"
+    },
+    {
+      "id": "phone-number-field",
+      "name": "PhoneNumberField",
+      "title": "Phone Number Field",
+      "category": "Inputs",
+      "summary": "A phone number field with a searchable country picker that formats the number as it is typed and reports it in international form with a validity flag.",
+      "keywords": {
+        "en": [
+          "phone number",
+          "telephone",
+          "country code",
+          "dial code",
+          "country picker",
+          "flag",
+          "sign up",
+          "international"
+        ],
+        "es": [
+          "número de teléfono",
+          "teléfono",
+          "prefijo",
+          "código de país",
+          "selector de país",
+          "bandera",
+          "registro",
+          "internacional"
+        ]
+      },
+      "difficulty": "intermediate",
+      "minIOS": "18.0",
+      "apis": [
+        "TextField",
+        "searchable",
+        "Locale",
+        "AnyLayout",
+        "FocusState"
+      ],
+      "origin": {
+        "kind": "original"
+      },
+      "path": "Components/Inputs/PhoneNumberField/PhoneNumberField.swift",
+      "preview": "Components/Inputs/PhoneNumberField/PhoneNumberField.webp",
+      "rawURL": "https://raw.githubusercontent.com/magnoscg/swiftui-blocks/HEAD/Components/Inputs/PhoneNumberField/PhoneNumberField.swift"
     },
     {
       "id": "rich-text-editor",

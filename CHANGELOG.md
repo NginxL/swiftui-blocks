@@ -273,6 +273,10 @@ on `main`.
 - Terminal Window, a dark terminal that plays a script of commands typed behind
   a blinking cursor and their output, with checkmarks, auto scroll, looping and
   tap to replay.
+- Phone Number Field, a phone field with a flag and dial code button that opens
+  a searchable list of countries. It formats the number as it is typed, picks
+  the country of a pasted +number and reports the number in international form
+  with a validity flag.
 
 ### Changed
 
