@@ -1,0 +1,15 @@
+{
+  "id": "magnifier-loupe-shader",
+  "name": "MagnifierLoupeShader",
+  "title": "Magnifier Loupe Shader",
+  "category": "Effects",
+  "summary": "A view modifier that shows a round magnifying loupe above the finger, with a lens bulge, a glass rim and a soft shadow, drawn by a Metal shader.",
+  "keywords": {
+    "en": ["magnifier", "loupe", "magnifying glass", "zoom", "lens", "shader", "metal", "layer effect", "fisheye"],
+    "es": ["lupa", "aumento", "zoom", "lente", "ampliar", "shader", "metal", "efecto de capa", "ojo de pez"]
+  },
+  "difficulty": "advanced",
+  "minIOS": "18.0",
+  "apis": ["ShaderLibrary", "layerEffect", "visualEffect", "Animatable", "DragGesture", "ViewModifier"],
+  "origin": { "kind": "original" }
+}

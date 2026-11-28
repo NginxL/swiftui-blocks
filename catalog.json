@@ -1,5 +1,5 @@
 {
-  "count": 369,
+  "count": 370,
   "components": [
     {
       "id": "analog-clock-face",
@@ -6047,6 +6047,55 @@
       "path": "Components/Effects/JiggleEditModifier/JiggleEditModifier.swift",
       "preview": "Components/Effects/JiggleEditModifier/JiggleEditModifier.webp",
       "rawURL": "https://raw.githubusercontent.com/magnoscg/swiftui-blocks/HEAD/Components/Effects/JiggleEditModifier/JiggleEditModifier.swift"
+    },
+    {
+      "id": "magnifier-loupe-shader",
+      "name": "MagnifierLoupeShader",
+      "title": "Magnifier Loupe Shader",
+      "category": "Effects",
+      "summary": "A view modifier that shows a round magnifying loupe above the finger, with a lens bulge, a glass rim and a soft shadow, drawn by a Metal shader.",
+      "keywords": {
+        "en": [
+          "magnifier",
+          "loupe",
+          "magnifying glass",
+          "zoom",
+          "lens",
+          "shader",
+          "metal",
+          "layer effect",
+          "fisheye"
+        ],
+        "es": [
+          "lupa",
+          "aumento",
+          "zoom",
+          "lente",
+          "ampliar",
+          "shader",
+          "metal",
+          "efecto de capa",
+          "ojo de pez"
+        ]
+      },
+      "difficulty": "advanced",
+      "minIOS": "18.0",
+      "apis": [
+        "ShaderLibrary",
+        "layerEffect",
+        "visualEffect",
+        "Animatable",
+        "DragGesture",
+        "ViewModifier"
+      ],
+      "origin": {
+        "kind": "original"
+      },
+      "path": "Components/Effects/MagnifierLoupeShader/MagnifierLoupeShader.swift",
+      "preview": "Components/Effects/MagnifierLoupeShader/MagnifierLoupeShader.webp",
+      "shader": "Components/Effects/MagnifierLoupeShader/MagnifierLoupeShader.metal",
+      "rawURL": "https://raw.githubusercontent.com/magnoscg/swiftui-blocks/HEAD/Components/Effects/MagnifierLoupeShader/MagnifierLoupeShader.swift",
+      "shaderRawURL": "https://raw.githubusercontent.com/magnoscg/swiftui-blocks/HEAD/Components/Effects/MagnifierLoupeShader/MagnifierLoupeShader.metal"
     },
     {
       "id": "metaball-lava-lamp",

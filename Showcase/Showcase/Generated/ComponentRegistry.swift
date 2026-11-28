@@ -1299,6 +1299,15 @@ enum ComponentRegistry {
             demo: { AnyView(JiggleEditModifierDemo()) }
         ),
         ShowcaseEntry(
+            id: "magnifier-loupe-shader",
+            title: "Magnifier Loupe Shader",
+            category: "Effects",
+            summary: "A view modifier that shows a round magnifying loupe above the finger, with a lens bulge, a glass rim and a soft shadow, drawn by a Metal shader.",
+            keywords: ["magnifier", "loupe", "magnifying glass", "zoom", "lens", "shader", "metal", "layer effect", "fisheye", "lupa", "aumento", "zoom", "lente", "ampliar", "shader", "metal", "efecto de capa", "ojo de pez"],
+            minIOS: "18.0",
+            demo: { AnyView(MagnifierLoupeShaderDemo()) }
+        ),
+        ShowcaseEntry(
             id: "metaball-lava-lamp",
             title: "Metaball Lava Lamp",
             category: "Effects",

@@ -220,6 +220,9 @@ on `main`.
   down with an arrow, keeping missing values last. The header and the first
   column stay pinned while the rows scroll down and the other columns scroll
   sideways.
+- Magnifier Loupe Shader, a round magnifying glass that floats above the finger
+  and enlarges whatever is under it, with a lens bulge, a glass rim and a soft
+  shadow, drawn by a Metal shader.
 
 ### Changed
 
