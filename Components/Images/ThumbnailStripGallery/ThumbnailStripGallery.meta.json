@@ -1,0 +1,42 @@
+{
+  "id": "thumbnail-strip-gallery",
+  "name": "ThumbnailStripGallery",
+  "title": "Thumbnail Strip Gallery",
+  "category": "Images",
+  "summary": "A paged picture gallery with a strip of thumbnails under it, kept in sync both ways by a sliding ring and a counter.",
+  "keywords": {
+    "en": [
+      "gallery",
+      "thumbnails",
+      "product photos",
+      "image pager",
+      "carousel",
+      "photo strip",
+      "paging",
+      "scroll position"
+    ],
+    "es": [
+      "galería",
+      "miniaturas",
+      "fotos de producto",
+      "paginador de imágenes",
+      "carrusel",
+      "tira de fotos",
+      "paginación",
+      "posición de desplazamiento"
+    ]
+  },
+  "difficulty": "intermediate",
+  "minIOS": "18.0",
+  "apis": [
+    "ScrollPosition",
+    "scrollTargetBehavior",
+    "onScrollGeometryChange",
+    "onScrollPhaseChange",
+    "containerRelativeFrame",
+    "ScaledMetric"
+  ],
+  "origin": {
+    "kind": "original"
+  }
+}

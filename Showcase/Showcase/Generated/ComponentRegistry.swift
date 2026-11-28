@@ -1845,6 +1845,15 @@ enum ComponentRegistry {
             demo: { AnyView(ScatteredPhotoBoardDemo()) }
         ),
         ShowcaseEntry(
+            id: "thumbnail-strip-gallery",
+            title: "Thumbnail Strip Gallery",
+            category: "Images",
+            summary: "A paged picture gallery with a strip of thumbnails under it, kept in sync both ways by a sliding ring and a counter.",
+            keywords: ["gallery", "thumbnails", "product photos", "image pager", "carousel", "photo strip", "paging", "scroll position", "galería", "miniaturas", "fotos de producto", "paginador de imágenes", "carrusel", "tira de fotos", "paginación", "posición de desplazamiento"],
+            minIOS: "18.0",
+            demo: { AnyView(ThumbnailStripGalleryDemo()) }
+        ),
+        ShowcaseEntry(
             id: "character-count-text-editor",
             title: "Character Count Text Editor",
             category: "Inputs",

@@ -208,6 +208,9 @@ on `main`.
   a sticker or resize and rotate it with a single finger, and a tray that adds
   more. Stickers are any view, and VoiceOver can resize, rotate, raise and
   delete them.
+- Thumbnail Strip Gallery, a paged picture gallery with a strip of thumbnails
+  under it. Swiping slides a ring along the strip and keeps it centered,
+  tapping a thumbnail jumps to its picture, and a counter reads "3 of 8".
 
 ### Changed
 

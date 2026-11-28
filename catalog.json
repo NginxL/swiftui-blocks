@@ -1,5 +1,5 @@
 {
-  "count": 366,
+  "count": 367,
   "components": [
     {
       "id": "analog-clock-face",
@@ -8465,6 +8465,51 @@
       "path": "Components/Images/ScatteredPhotoBoard/ScatteredPhotoBoard.swift",
       "preview": "Components/Images/ScatteredPhotoBoard/ScatteredPhotoBoard.webp",
       "rawURL": "https://raw.githubusercontent.com/magnoscg/swiftui-blocks/HEAD/Components/Images/ScatteredPhotoBoard/ScatteredPhotoBoard.swift"
+    },
+    {
+      "id": "thumbnail-strip-gallery",
+      "name": "ThumbnailStripGallery",
+      "title": "Thumbnail Strip Gallery",
+      "category": "Images",
+      "summary": "A paged picture gallery with a strip of thumbnails under it, kept in sync both ways by a sliding ring and a counter.",
+      "keywords": {
+        "en": [
+          "gallery",
+          "thumbnails",
+          "product photos",
+          "image pager",
+          "carousel",
+          "photo strip",
+          "paging",
+          "scroll position"
+        ],
+        "es": [
+          "galería",
+          "miniaturas",
+          "fotos de producto",
+          "paginador de imágenes",
+          "carrusel",
+          "tira de fotos",
+          "paginación",
+          "posición de desplazamiento"
+        ]
+      },
+      "difficulty": "intermediate",
+      "minIOS": "18.0",
+      "apis": [
+        "ScrollPosition",
+        "scrollTargetBehavior",
+        "onScrollGeometryChange",
+        "onScrollPhaseChange",
+        "containerRelativeFrame",
+        "ScaledMetric"
+      ],
+      "origin": {
+        "kind": "original"
+      },
+      "path": "Components/Images/ThumbnailStripGallery/ThumbnailStripGallery.swift",
+      "preview": "Components/Images/ThumbnailStripGallery/ThumbnailStripGallery.webp",
+      "rawURL": "https://raw.githubusercontent.com/magnoscg/swiftui-blocks/HEAD/Components/Images/ThumbnailStripGallery/ThumbnailStripGallery.swift"
     },
     {
       "id": "character-count-text-editor",
