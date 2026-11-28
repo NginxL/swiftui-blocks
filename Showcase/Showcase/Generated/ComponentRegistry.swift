@@ -2928,6 +2928,15 @@ enum ComponentRegistry {
             demo: { AnyView(EmojiPickerDemo()) }
         ),
         ShowcaseEntry(
+            id: "floating-bubble-picker",
+            title: "Floating Bubble Picker",
+            category: "Pickers",
+            summary: "A multi-select picker of floating bubbles that drift without overlapping, grow and fill with color when chosen, and enable Continue past a minimum.",
+            keywords: ["bubble picker", "interests", "multi select", "onboarding", "topics", "genres", "physics", "floating circles", "selector de burbujas", "intereses", "selección múltiple", "onboarding", "temas", "géneros", "física", "círculos flotantes"],
+            minIOS: "18.0",
+            demo: { AnyView(FloatingBubblePickerDemo()) }
+        ),
+        ShowcaseEntry(
             id: "inline-date-picker-disclosure",
             title: "Inline Date Picker Disclosure",
             category: "Pickers",

@@ -284,6 +284,10 @@ on `main`.
   crown for the first, while the rest follow as ranked rows. When scores
   change, places swap with a spring, scores roll and the current player's row
   stays highlighted.
+- Floating Bubble Picker, a multi-select picker of floating bubbles that drift
+  without overlapping, grow and fill with their color when chosen, and enable
+  Continue once enough are picked. Reduce Motion arranges them once and keeps
+  them still.
 
 ### Changed
 
