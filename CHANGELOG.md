@@ -196,6 +196,9 @@ on `main`.
 - Thermostat Dial, a round thermostat with a blue-to-orange arc, a thumb you
   drag in half-degree steps and plus and minus buttons. It shows the room
   temperature and whether it is heating or cooling, in the locale's unit.
+- Icon Cloud Sphere, a cloud of symbols on a slowly turning 3D sphere drawn
+  with perspective in one Canvas. Drag it in any direction and it coasts; tap a
+  symbol and the sphere turns it to the front.
 
 ### Changed
 

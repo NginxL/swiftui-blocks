@@ -1272,6 +1272,15 @@ enum ComponentRegistry {
             demo: { AnyView(Globe3DWireframeDemo()) }
         ),
         ShowcaseEntry(
+            id: "icon-cloud-sphere",
+            title: "Icon Cloud Sphere",
+            category: "Effects",
+            summary: "A cloud of symbols on a slowly turning 3D sphere, drawn with perspective in one Canvas, that spins with a drag and turns a tapped symbol to the front.",
+            keywords: ["icon cloud", "tag cloud", "sphere", "3d", "globe", "perspective", "rotate", "fibonacci", "inertia", "canvas", "nube de iconos", "nube de etiquetas", "esfera", "3d", "globo", "perspectiva", "girar", "fibonacci", "inercia", "canvas"],
+            minIOS: "18.0",
+            demo: { AnyView(IconCloudSphereDemo()) }
+        ),
+        ShowcaseEntry(
             id: "intelligence-glow-border",
             title: "Intelligence Glow Border",
             category: "Effects",

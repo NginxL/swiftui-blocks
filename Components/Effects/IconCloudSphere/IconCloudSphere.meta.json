@@ -1,0 +1,19 @@
+{
+  "id": "icon-cloud-sphere",
+  "name": "IconCloudSphere",
+  "title": "Icon Cloud Sphere",
+  "category": "Effects",
+  "summary": "A cloud of symbols on a slowly turning 3D sphere, drawn with perspective in one Canvas, that spins with a drag and turns a tapped symbol to the front.",
+  "keywords": {
+    "en": ["icon cloud", "tag cloud", "sphere", "3d", "globe", "perspective", "rotate", "fibonacci", "inertia", "canvas"],
+    "es": ["nube de iconos", "nube de etiquetas", "esfera", "3d", "globo", "perspectiva", "girar", "fibonacci", "inercia", "canvas"]
+  },
+  "difficulty": "intermediate",
+  "minIOS": "18.0",
+  "apis": ["Canvas", "TimelineView", "DragGesture", "simd_quatd", "accessibilityChildren"],
+  "origin": {
+    "kind": "inspired",
+    "credit": "Magic UI Icon Cloud",
+    "url": "https://magicui.design/docs/components/icon-cloud"
+  }
+}
