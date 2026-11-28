@@ -1,5 +1,5 @@
 {
-  "count": 425,
+  "count": 426,
   "components": [
     {
       "id": "analog-clock-face",
@@ -15267,6 +15267,51 @@
       "path": "Components/Scrolling/ScrollProgressBar/ScrollProgressBar.swift",
       "preview": "Components/Scrolling/ScrollProgressBar/ScrollProgressBar.webp",
       "rawURL": "https://raw.githubusercontent.com/magnoscg/swiftui-blocks/HEAD/Components/Scrolling/ScrollProgressBar/ScrollProgressBar.swift"
+    },
+    {
+      "id": "scroll-tilt-hero",
+      "name": "ScrollTiltHero",
+      "title": "Scroll Tilt Hero",
+      "category": "Scrolling",
+      "summary": "A landing hero whose device-like card starts tilted back in 3D and turns flat, grows and softens its shadow as the page scrolls.",
+      "keywords": {
+        "en": [
+          "scroll animation",
+          "3d tilt",
+          "hero",
+          "landing page",
+          "device mockup",
+          "perspective",
+          "scroll effect",
+          "onboarding"
+        ],
+        "es": [
+          "animación de scroll",
+          "inclinación 3d",
+          "portada",
+          "página de inicio",
+          "maqueta de dispositivo",
+          "perspectiva",
+          "efecto de desplazamiento",
+          "bienvenida"
+        ]
+      },
+      "difficulty": "intermediate",
+      "minIOS": "18.0",
+      "apis": [
+        "visualEffect",
+        "rotation3DEffect",
+        "GeometryProxy",
+        "coordinateSpace"
+      ],
+      "origin": {
+        "kind": "inspired",
+        "credit": "Aceternity UI Container Scroll Animation",
+        "url": "https://ui.aceternity.com/components/container-scroll-animation"
+      },
+      "path": "Components/Scrolling/ScrollTiltHero/ScrollTiltHero.swift",
+      "preview": "Components/Scrolling/ScrollTiltHero/ScrollTiltHero.webp",
+      "rawURL": "https://raw.githubusercontent.com/magnoscg/swiftui-blocks/HEAD/Components/Scrolling/ScrollTiltHero/ScrollTiltHero.swift"
     },
     {
       "id": "scroll-visibility-reveal",

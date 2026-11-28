@@ -416,6 +416,9 @@ on `main`.
   and then grows into a window onto the first screen of the app. Any shape or
   symbol works as the window, growing from a point inside it, and Reduce Motion
   turns it into a fade.
+- Scroll Tilt Hero, a landing hero whose device-like card starts tilted back in
+  3D and turns to face the viewer as the page scrolls. It follows the scroll
+  both ways, and with Reduce Motion the card stays flat.
 
 ### Changed
 

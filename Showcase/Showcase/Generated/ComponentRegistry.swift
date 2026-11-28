@@ -3360,6 +3360,15 @@ enum ComponentRegistry {
             demo: { AnyView(ScrollProgressBarDemo()) }
         ),
         ShowcaseEntry(
+            id: "scroll-tilt-hero",
+            title: "Scroll Tilt Hero",
+            category: "Scrolling",
+            summary: "A landing hero whose device-like card starts tilted back in 3D and turns flat, grows and softens its shadow as the page scrolls.",
+            keywords: ["scroll animation", "3d tilt", "hero", "landing page", "device mockup", "perspective", "scroll effect", "onboarding", "animación de scroll", "inclinación 3d", "portada", "página de inicio", "maqueta de dispositivo", "perspectiva", "efecto de desplazamiento", "bienvenida"],
+            minIOS: "18.0",
+            demo: { AnyView(ScrollTiltHeroDemo()) }
+        ),
+        ShowcaseEntry(
             id: "scroll-visibility-reveal",
             title: "Scroll Visibility Reveal",
             category: "Scrolling",
