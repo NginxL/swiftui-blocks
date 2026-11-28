@@ -1,5 +1,5 @@
 {
-  "count": 380,
+  "count": 381,
   "components": [
     {
       "id": "analog-clock-face",
@@ -10922,6 +10922,52 @@
       "path": "Components/Maps/MapAnnotationCallout/MapAnnotationCallout.swift",
       "preview": "Components/Maps/MapAnnotationCallout/MapAnnotationCallout.webp",
       "rawURL": "https://raw.githubusercontent.com/magnoscg/swiftui-blocks/HEAD/Components/Maps/MapAnnotationCallout/MapAnnotationCallout.swift"
+    },
+    {
+      "id": "map-cards-carousel",
+      "name": "MapCardsCarousel",
+      "title": "Map Cards Carousel",
+      "category": "Maps",
+      "summary": "A map with a carousel of place cards at the bottom, in sync both ways: swiping to a card flies the camera to its marker, and tapping a marker scrolls to its card.",
+      "keywords": {
+        "en": [
+          "map carousel",
+          "place cards",
+          "map cards",
+          "mapkit",
+          "markers",
+          "snap scrolling",
+          "points of interest",
+          "store locator"
+        ],
+        "es": [
+          "carrusel en el mapa",
+          "tarjetas de lugares",
+          "tarjetas sobre el mapa",
+          "mapkit",
+          "marcadores",
+          "desplazamiento con imán",
+          "puntos de interés",
+          "buscador de tiendas"
+        ]
+      },
+      "difficulty": "intermediate",
+      "minIOS": "18.0",
+      "apis": [
+        "Map",
+        "Annotation",
+        "MapCamera",
+        "ScrollPosition",
+        "scrollTargetBehavior",
+        "onScrollGeometryChange",
+        "onScrollPhaseChange"
+      ],
+      "origin": {
+        "kind": "original"
+      },
+      "path": "Components/Maps/MapCardsCarousel/MapCardsCarousel.swift",
+      "preview": "Components/Maps/MapCardsCarousel/MapCardsCarousel.webp",
+      "rawURL": "https://raw.githubusercontent.com/magnoscg/swiftui-blocks/HEAD/Components/Maps/MapCardsCarousel/MapCardsCarousel.swift"
     },
     {
       "id": "map-cluster-annotations",

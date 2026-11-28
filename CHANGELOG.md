@@ -257,6 +257,9 @@ on `main`.
 - Hourglass Loader, an hourglass drawn in code whose sand drains into a growing
   mound and turns over with a spring. It can also show real progress, and
   VoiceOver reads it as a progress indicator.
+- Map Cards Carousel, a map with a snapping carousel of place cards that stays
+  in sync both ways: swiping to a card flies the camera to its enlarged marker,
+  and tapping a marker scrolls to its card.
 
 ### Changed
 

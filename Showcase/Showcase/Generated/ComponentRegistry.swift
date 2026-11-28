@@ -2400,6 +2400,15 @@ enum ComponentRegistry {
             demo: { AnyView(MapAnnotationCalloutDemo()) }
         ),
         ShowcaseEntry(
+            id: "map-cards-carousel",
+            title: "Map Cards Carousel",
+            category: "Maps",
+            summary: "A map with a carousel of place cards at the bottom, in sync both ways: swiping to a card flies the camera to its marker, and tapping a marker scrolls to its card.",
+            keywords: ["map carousel", "place cards", "map cards", "mapkit", "markers", "snap scrolling", "points of interest", "store locator", "carrusel en el mapa", "tarjetas de lugares", "tarjetas sobre el mapa", "mapkit", "marcadores", "desplazamiento con imán", "puntos de interés", "buscador de tiendas"],
+            minIOS: "18.0",
+            demo: { AnyView(MapCardsCarouselDemo()) }
+        ),
+        ShowcaseEntry(
             id: "map-cluster-annotations",
             title: "Map Cluster Annotations",
             category: "Maps",
