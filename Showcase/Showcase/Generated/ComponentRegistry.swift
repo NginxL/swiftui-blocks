@@ -2601,6 +2601,18 @@ enum ComponentRegistry {
             }
         ),
         ShowcaseEntry(
+            id: "background-extension-hero",
+            title: "Background Extension Hero",
+            category: "Modern",
+            summary: "A hero header whose artwork continues under the navigation bar, mirrored and blurred by the background extension effect instead of stretched or cropped.",
+            keywords: ["background extension effect", "hero header", "artwork", "detail header", "under navigation bar", "safe area", "mirror blur", "album detail", "efecto de extensión de fondo", "cabecera destacada", "portada", "cabecera de detalle", "bajo la barra de navegación", "área segura", "espejo desenfocado", "detalle de álbum"],
+            minIOS: "26.0",
+            demo: {
+                guard #available(iOS 26.0, *) else { return nil }
+                return AnyView(BackgroundExtensionHeroDemo())
+            }
+        ),
+        ShowcaseEntry(
             id: "concentric-card",
             title: "Concentric Card",
             category: "Modern",

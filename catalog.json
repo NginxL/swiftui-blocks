@@ -1,5 +1,5 @@
 {
-  "count": 383,
+  "count": 384,
   "components": [
     {
       "id": "analog-clock-face",
@@ -11846,6 +11846,49 @@
       "path": "Components/Modern/AnimatableRing/AnimatableRing.swift",
       "preview": "Components/Modern/AnimatableRing/AnimatableRing.webp",
       "rawURL": "https://raw.githubusercontent.com/magnoscg/swiftui-blocks/HEAD/Components/Modern/AnimatableRing/AnimatableRing.swift"
+    },
+    {
+      "id": "background-extension-hero",
+      "name": "BackgroundExtensionHero",
+      "title": "Background Extension Hero",
+      "category": "Modern",
+      "summary": "A hero header whose artwork continues under the navigation bar, mirrored and blurred by the background extension effect instead of stretched or cropped.",
+      "keywords": {
+        "en": [
+          "background extension effect",
+          "hero header",
+          "artwork",
+          "detail header",
+          "under navigation bar",
+          "safe area",
+          "mirror blur",
+          "album detail"
+        ],
+        "es": [
+          "efecto de extensión de fondo",
+          "cabecera destacada",
+          "portada",
+          "cabecera de detalle",
+          "bajo la barra de navegación",
+          "área segura",
+          "espejo desenfocado",
+          "detalle de álbum"
+        ]
+      },
+      "difficulty": "intermediate",
+      "minIOS": "26.0",
+      "apis": [
+        "backgroundExtensionEffect",
+        "safeAreaPadding",
+        "onGeometryChange",
+        "ScrollView"
+      ],
+      "origin": {
+        "kind": "original"
+      },
+      "path": "Components/Modern/BackgroundExtensionHero/BackgroundExtensionHero.swift",
+      "preview": "Components/Modern/BackgroundExtensionHero/BackgroundExtensionHero.webp",
+      "rawURL": "https://raw.githubusercontent.com/magnoscg/swiftui-blocks/HEAD/Components/Modern/BackgroundExtensionHero/BackgroundExtensionHero.swift"
     },
     {
       "id": "concentric-card",

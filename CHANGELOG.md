@@ -266,6 +266,10 @@ on `main`.
 - Now Playing Bars, a small equalizer mark for the track that is playing. Its
   bars bounce out of step, settle when paused, follow the font like a symbol
   and take the tint.
+- Background Extension Hero, a detail screen whose artwork continues under the
+  navigation bar as a mirrored, blurred reflection instead of being stretched
+  or cropped. It takes any artwork, a title and the content that scrolls below,
+  and the effect can be turned off.
 
 ### Changed
 
