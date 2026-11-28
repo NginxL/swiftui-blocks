@@ -175,6 +175,10 @@ on `main`.
   amber terminal, or a few levels per channel. It has chunky dots, an amount
   that animates in and out, and an optional slow shimmer that stands still
   under Reduce Motion.
+- Realtime Line Chart, a live line chart for streaming values like heart rate
+  or processor load. It slides smoothly between samples, marks the newest value
+  with a pulsing dot and a readout, rescales to the visible window and can be
+  paused.
 
 ### Changed
 

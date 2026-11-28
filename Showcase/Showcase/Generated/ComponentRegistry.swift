@@ -654,6 +654,15 @@ enum ComponentRegistry {
             demo: { AnyView(RangeBarChartDemo()) }
         ),
         ShowcaseEntry(
+            id: "realtime-line-chart",
+            title: "Realtime Line Chart",
+            category: "Charts",
+            summary: "A live line chart that scrolls smoothly as samples arrive, with a pulsing dot and a readout at the newest value and a scale that follows the window.",
+            keywords: ["realtime chart", "live chart", "streaming data", "heart rate", "monitor", "scrolling line chart", "ring buffer", "sensor", "gráfico en tiempo real", "gráfico en directo", "datos en streaming", "frecuencia cardiaca", "monitor", "gráfico de líneas", "búfer circular", "sensor"],
+            minIOS: "18.0",
+            demo: { AnyView(RealtimeLineChartDemo()) }
+        ),
+        ShowcaseEntry(
             id: "scrollable-bar-chart",
             title: "Scrollable Bar Chart",
             category: "Charts",
