@@ -1,5 +1,5 @@
 {
-  "count": 374,
+  "count": 375,
   "components": [
     {
       "id": "analog-clock-face",
@@ -9111,6 +9111,51 @@
       "path": "Components/Inputs/PasswordStrengthField/PasswordStrengthField.swift",
       "preview": "Components/Inputs/PasswordStrengthField/PasswordStrengthField.webp",
       "rawURL": "https://raw.githubusercontent.com/magnoscg/swiftui-blocks/HEAD/Components/Inputs/PasswordStrengthField/PasswordStrengthField.swift"
+    },
+    {
+      "id": "pattern-lock-grid",
+      "name": "PatternLockGrid",
+      "title": "Pattern Lock Grid",
+      "category": "Inputs",
+      "summary": "A three by three grid of dots joined with a drag to unlock, which turns green when the pattern is right and red, shaking, when it is wrong.",
+      "keywords": {
+        "en": [
+          "pattern lock",
+          "unlock pattern",
+          "lock screen",
+          "dot grid",
+          "gesture password",
+          "connect the dots",
+          "drag gesture",
+          "app lock"
+        ],
+        "es": [
+          "patrón de desbloqueo",
+          "desbloquear",
+          "pantalla de bloqueo",
+          "cuadrícula de puntos",
+          "contraseña con gesto",
+          "unir puntos",
+          "gesto de arrastre",
+          "bloqueo de app"
+        ]
+      },
+      "difficulty": "intermediate",
+      "minIOS": "18.0",
+      "apis": [
+        "DragGesture",
+        "GeometryReader",
+        "Path",
+        "keyframeAnimator",
+        "sensoryFeedback",
+        "accessibilityAction"
+      ],
+      "origin": {
+        "kind": "original"
+      },
+      "path": "Components/Inputs/PatternLockGrid/PatternLockGrid.swift",
+      "preview": "Components/Inputs/PatternLockGrid/PatternLockGrid.webp",
+      "rawURL": "https://raw.githubusercontent.com/magnoscg/swiftui-blocks/HEAD/Components/Inputs/PatternLockGrid/PatternLockGrid.swift"
     },
     {
       "id": "rich-text-editor",

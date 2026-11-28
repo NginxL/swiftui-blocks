@@ -1980,6 +1980,15 @@ enum ComponentRegistry {
             demo: { AnyView(PasswordStrengthFieldDemo()) }
         ),
         ShowcaseEntry(
+            id: "pattern-lock-grid",
+            title: "Pattern Lock Grid",
+            category: "Inputs",
+            summary: "A three by three grid of dots joined with a drag to unlock, which turns green when the pattern is right and red, shaking, when it is wrong.",
+            keywords: ["pattern lock", "unlock pattern", "lock screen", "dot grid", "gesture password", "connect the dots", "drag gesture", "app lock", "patrón de desbloqueo", "desbloquear", "pantalla de bloqueo", "cuadrícula de puntos", "contraseña con gesto", "unir puntos", "gesto de arrastre", "bloqueo de app"],
+            minIOS: "18.0",
+            demo: { AnyView(PatternLockGridDemo()) }
+        ),
+        ShowcaseEntry(
             id: "rich-text-editor",
             title: "Rich Text Editor",
             category: "Inputs",

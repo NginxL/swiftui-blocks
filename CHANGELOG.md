@@ -237,6 +237,10 @@ on `main`.
 - CRT Screen Shader, a view modifier that turns any view into an old tube
   screen with curved glass, scanlines, an RGB grille, dark corners and a faint
   flicker, switched on and off with a power-on sweep, drawn by a Metal shader.
+- Pattern Lock Grid, a three by three grid of dots joined with a drag to
+  unlock. The line follows the finger, fills in skipped dots, turns green on
+  the right pattern and red with a shake on a wrong one, and VoiceOver can
+  enter it dot by dot.
 
 ### Changed
 
