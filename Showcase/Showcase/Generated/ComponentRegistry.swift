@@ -3144,6 +3144,15 @@ enum ComponentRegistry {
             demo: { AnyView(InfiniteMarqueeRowDemo()) }
         ),
         ShowcaseEntry(
+            id: "liquid-pull-to-refresh",
+            title: "Liquid Pull To Refresh",
+            category: "Scrolling",
+            summary: "A pull to refresh whose liquid drop stretches from the top edge, snaps off past a threshold, spins as a ring while the refresh runs and melts back up.",
+            keywords: ["pull to refresh", "liquid", "drop", "blob", "refresh", "gooey", "spinner", "scroll", "reload", "deslizar para actualizar", "líquido", "gota", "actualizar", "recargar", "indicador de carga", "desplazamiento", "tirar para refrescar"],
+            minIOS: "18.0",
+            demo: { AnyView(LiquidPullToRefreshDemo()) }
+        ),
+        ShowcaseEntry(
             id: "netflix-rows-scroller",
             title: "Netflix Rows Scroller",
             category: "Scrolling",

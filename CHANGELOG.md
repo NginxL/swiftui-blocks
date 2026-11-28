@@ -291,6 +291,11 @@ on `main`.
 - Mood Flower Picker, a how-do-you-feel slider of seven steps whose breathing
   flower morphs from a tight violet star into an open orange blossom as the
   name of the feeling changes.
+- Liquid Pull To Refresh, a pull to refresh whose drop stretches from the top
+  edge, snaps off past the threshold, spins as a ring while your async refresh
+  runs and melts back up. It reads the pull from scroll geometry, offers
+  VoiceOver a Refresh action and falls back to a plain filling ring with Reduce
+  Motion.
 
 ### Changed
 

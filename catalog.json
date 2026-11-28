@@ -1,5 +1,5 @@
 {
-  "count": 390,
+  "count": 391,
   "components": [
     {
       "id": "analog-clock-face",
@@ -14236,6 +14236,52 @@
       "path": "Components/Scrolling/InfiniteMarqueeRow/InfiniteMarqueeRow.swift",
       "preview": "Components/Scrolling/InfiniteMarqueeRow/InfiniteMarqueeRow.webp",
       "rawURL": "https://raw.githubusercontent.com/magnoscg/swiftui-blocks/HEAD/Components/Scrolling/InfiniteMarqueeRow/InfiniteMarqueeRow.swift"
+    },
+    {
+      "id": "liquid-pull-to-refresh",
+      "name": "LiquidPullToRefresh",
+      "title": "Liquid Pull To Refresh",
+      "category": "Scrolling",
+      "summary": "A pull to refresh whose liquid drop stretches from the top edge, snaps off past a threshold, spins as a ring while the refresh runs and melts back up.",
+      "keywords": {
+        "en": [
+          "pull to refresh",
+          "liquid",
+          "drop",
+          "blob",
+          "refresh",
+          "gooey",
+          "spinner",
+          "scroll",
+          "reload"
+        ],
+        "es": [
+          "deslizar para actualizar",
+          "líquido",
+          "gota",
+          "actualizar",
+          "recargar",
+          "indicador de carga",
+          "desplazamiento",
+          "tirar para refrescar"
+        ]
+      },
+      "difficulty": "advanced",
+      "minIOS": "18.0",
+      "apis": [
+        "Shape",
+        "animatableData",
+        "onScrollGeometryChange",
+        "onScrollPhaseChange",
+        "TimelineView",
+        "sensoryFeedback"
+      ],
+      "origin": {
+        "kind": "original"
+      },
+      "path": "Components/Scrolling/LiquidPullToRefresh/LiquidPullToRefresh.swift",
+      "preview": "Components/Scrolling/LiquidPullToRefresh/LiquidPullToRefresh.webp",
+      "rawURL": "https://raw.githubusercontent.com/magnoscg/swiftui-blocks/HEAD/Components/Scrolling/LiquidPullToRefresh/LiquidPullToRefresh.swift"
     },
     {
       "id": "netflix-rows-scroller",
