@@ -3660,6 +3660,18 @@ enum ComponentRegistry {
             }
         ),
         ShowcaseEntry(
+            id: "toolbar-spacer-groups",
+            title: "Toolbar Spacer Groups",
+            category: "Toolbars",
+            summary: "An editor screen whose toolbar actions come in groups, split into separate pieces of Liquid Glass by fixed and flexible toolbar spacers.",
+            keywords: ["toolbar", "toolbar spacer", "toolbar groups", "liquid glass", "bottom bar", "navigation bar", "editor toolbar", "primary action", "barra de herramientas", "espaciador de barra", "grupos de acciones", "cristal líquido", "barra inferior", "barra de navegación", "barra de editor", "acción principal"],
+            minIOS: "26.0",
+            demo: {
+                guard #available(iOS 26.0, *) else { return nil }
+                return AnyView(ToolbarSpacerGroupsDemo())
+            }
+        ),
+        ShowcaseEntry(
             id: "blur-fade-transition",
             title: "Blur Fade Transition",
             category: "Transitions",

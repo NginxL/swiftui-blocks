@@ -1,5 +1,5 @@
 {
-  "count": 411,
+  "count": 412,
   "components": [
     {
       "id": "analog-clock-face",
@@ -16554,6 +16554,49 @@
       "path": "Components/Toolbars/MinimizingNavigationBar/MinimizingNavigationBar.swift",
       "preview": "Components/Toolbars/MinimizingNavigationBar/MinimizingNavigationBar.webp",
       "rawURL": "https://raw.githubusercontent.com/magnoscg/swiftui-blocks/HEAD/Components/Toolbars/MinimizingNavigationBar/MinimizingNavigationBar.swift"
+    },
+    {
+      "id": "toolbar-spacer-groups",
+      "name": "ToolbarSpacerGroups",
+      "title": "Toolbar Spacer Groups",
+      "category": "Toolbars",
+      "summary": "An editor screen whose toolbar actions come in groups, split into separate pieces of Liquid Glass by fixed and flexible toolbar spacers.",
+      "keywords": {
+        "en": [
+          "toolbar",
+          "toolbar spacer",
+          "toolbar groups",
+          "liquid glass",
+          "bottom bar",
+          "navigation bar",
+          "editor toolbar",
+          "primary action"
+        ],
+        "es": [
+          "barra de herramientas",
+          "espaciador de barra",
+          "grupos de acciones",
+          "cristal líquido",
+          "barra inferior",
+          "barra de navegación",
+          "barra de editor",
+          "acción principal"
+        ]
+      },
+      "difficulty": "beginner",
+      "minIOS": "26.0",
+      "apis": [
+        "ToolbarSpacer",
+        "SpacerSizing",
+        "ToolbarItem",
+        "ButtonRole"
+      ],
+      "origin": {
+        "kind": "original"
+      },
+      "path": "Components/Toolbars/ToolbarSpacerGroups/ToolbarSpacerGroups.swift",
+      "preview": "Components/Toolbars/ToolbarSpacerGroups/ToolbarSpacerGroups.webp",
+      "rawURL": "https://raw.githubusercontent.com/magnoscg/swiftui-blocks/HEAD/Components/Toolbars/ToolbarSpacerGroups/ToolbarSpacerGroups.swift"
     },
     {
       "id": "blur-fade-transition",

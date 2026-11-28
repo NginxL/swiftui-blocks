@@ -365,6 +365,10 @@ on `main`.
 - Search Tab Screen, a tab view with the system's search tab that filters a
   list ignoring case and accents and remembers recent searches. Its tabs are
   data and a picked result pushes its own detail.
+- Toolbar Spacer Groups, an editor screen whose toolbar actions are groups of
+  data, split into separate pieces of Liquid Glass by fixed toolbar spacers,
+  with a flexible spacer that keeps the primary action at the end of the bottom
+  bar.
 
 ### Changed
 
