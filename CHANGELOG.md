@@ -405,6 +405,9 @@ on `main`.
   insertions for the focused field and a Done button above the keyboard. The
   arrows follow the order of the form, skip disabled fields and stop at the
   ends.
+- Clock Wipe Transition, a custom transition that reveals or hides a view with
+  a radial sweep like the hand of a clock, from any start angle and in either
+  direction. It works with any `if` or `switch` and fades with Reduce Motion.
 
 ### Changed
 

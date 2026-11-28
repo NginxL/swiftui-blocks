@@ -3780,6 +3780,15 @@ enum ComponentRegistry {
             demo: { AnyView(CircleRevealTransitionDemo()) }
         ),
         ShowcaseEntry(
+            id: "clock-wipe-transition",
+            title: "Clock Wipe Transition",
+            category: "Transitions",
+            summary: "A custom transition that reveals or hides a view with a radial sweep, like the hand of a clock, from any start angle and in either direction.",
+            keywords: ["clock wipe", "radial wipe", "pie mask", "sweep transition", "transition", "reveal", "clock hand", "image switch", "barrido de reloj", "barrido radial", "máscara circular", "transición", "revelar", "manecilla", "cambio de imagen"],
+            minIOS: "18.0",
+            demo: { AnyView(ClockWipeTransitionDemo()) }
+        ),
+        ShowcaseEntry(
             id: "content-swap-transition",
             title: "Content Swap Transition",
             category: "Transitions",

@@ -1,0 +1,15 @@
+{
+  "id": "clock-wipe-transition",
+  "name": "ClockWipeTransition",
+  "title": "Clock Wipe Transition",
+  "category": "Transitions",
+  "summary": "A custom transition that reveals or hides a view with a radial sweep, like the hand of a clock, from any start angle and in either direction.",
+  "keywords": {
+    "en": ["clock wipe", "radial wipe", "pie mask", "sweep transition", "transition", "reveal", "clock hand", "image switch"],
+    "es": ["barrido de reloj", "barrido radial", "máscara circular", "transición", "revelar", "manecilla", "cambio de imagen"]
+  },
+  "difficulty": "beginner",
+  "minIOS": "18.0",
+  "apis": ["Transition", "Shape", "clipShape", "Animatable"],
+  "origin": { "kind": "original" }
+}
