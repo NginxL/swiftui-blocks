@@ -312,6 +312,9 @@ on `main`.
   four. Tap a tile in line with the gap to slide the whole row or column, with
   moves, a clock, a shuffle that is always solvable and a small wave when it is
   solved.
+- Dice Roller, one to four dice drawn as 3D cubes that tumble, bounce and land
+  on random values, with a total that rolls up, the last rolls and a seedable
+  generator for repeatable results.
 
 ### Changed
 

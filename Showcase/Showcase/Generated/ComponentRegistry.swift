@@ -3018,6 +3018,15 @@ enum ComponentRegistry {
             demo: { AnyView(BubbleWrapPopDemo()) }
         ),
         ShowcaseEntry(
+            id: "dice-roller",
+            title: "Dice Roller",
+            category: "Playful",
+            summary: "One to four dice drawn as 3D cubes that tumble, bounce and land on random values, with the total, the last rolls and a seedable generator.",
+            keywords: ["dice", "roll dice", "random number", "board game", "3d cube", "tumble", "seeded random", "game night", "dados", "tirar dados", "número aleatorio", "juego de mesa", "cubo 3d", "rodar", "aleatorio con semilla", "noche de juegos"],
+            minIOS: "18.0",
+            demo: { AnyView(DiceRollerDemo()) }
+        ),
+        ShowcaseEntry(
             id: "memory-match-game",
             title: "Memory Match Game",
             category: "Playful",

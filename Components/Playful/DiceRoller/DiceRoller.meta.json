@@ -1,0 +1,15 @@
+{
+  "id": "dice-roller",
+  "name": "DiceRoller",
+  "title": "Dice Roller",
+  "category": "Playful",
+  "summary": "One to four dice drawn as 3D cubes that tumble, bounce and land on random values, with the total, the last rolls and a seedable generator.",
+  "keywords": {
+    "en": ["dice", "roll dice", "random number", "board game", "3d cube", "tumble", "seeded random", "game night"],
+    "es": ["dados", "tirar dados", "número aleatorio", "juego de mesa", "cubo 3d", "rodar", "aleatorio con semilla", "noche de juegos"]
+  },
+  "difficulty": "intermediate",
+  "minIOS": "18.0",
+  "apis": ["ProjectionTransform", "Animatable", "keyframeAnimator", "RandomNumberGenerator", "sensoryFeedback", "AccessibilityNotification"],
+  "origin": { "kind": "original" }
+}
