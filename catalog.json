@@ -1,5 +1,5 @@
 {
-  "count": 402,
+  "count": 403,
   "components": [
     {
       "id": "analog-clock-face",
@@ -14564,6 +14564,49 @@
       "path": "Components/Progress/StepProgressIndicator/StepProgressIndicator.swift",
       "preview": "Components/Progress/StepProgressIndicator/StepProgressIndicator.webp",
       "rawURL": "https://raw.githubusercontent.com/magnoscg/swiftui-blocks/HEAD/Components/Progress/StepProgressIndicator/StepProgressIndicator.swift"
+    },
+    {
+      "id": "stopwatch-with-laps",
+      "name": "StopwatchWithLaps",
+      "title": "Stopwatch With Laps",
+      "category": "Progress",
+      "summary": "A stopwatch with hundredths that runs from a start date, Start, Stop, Lap and Reset buttons, and a list of laps with the fastest in green and the slowest in red.",
+      "keywords": {
+        "en": [
+          "stopwatch",
+          "lap timer",
+          "laps",
+          "split times",
+          "chronometer",
+          "elapsed time",
+          "workout timer",
+          "running"
+        ],
+        "es": [
+          "cronómetro",
+          "vueltas",
+          "tiempos parciales",
+          "temporizador de vueltas",
+          "tiempo transcurrido",
+          "entrenamiento",
+          "carrera",
+          "parciales"
+        ]
+      },
+      "difficulty": "beginner",
+      "minIOS": "18.0",
+      "apis": [
+        "TimelineView",
+        "Duration.TimeFormatStyle",
+        "monospacedDigit",
+        "AnyLayout"
+      ],
+      "origin": {
+        "kind": "original"
+      },
+      "path": "Components/Progress/StopwatchWithLaps/StopwatchWithLaps.swift",
+      "preview": "Components/Progress/StopwatchWithLaps/StopwatchWithLaps.webp",
+      "rawURL": "https://raw.githubusercontent.com/magnoscg/swiftui-blocks/HEAD/Components/Progress/StopwatchWithLaps/StopwatchWithLaps.swift"
     },
     {
       "id": "auto-advance-carousel",

@@ -333,6 +333,10 @@ on `main`.
 - Presence Status Avatar, an avatar of any view with a presence dot cut out of
   its corner that shows online, away, busy or offline by shape as well as by
   color, on a circle or a rounded square.
+- Stopwatch With Laps, a stopwatch with hundredths, Start, Stop, Lap and Reset
+  buttons, and a list of laps where the fastest is green and the slowest red.
+  Its state is a small `Codable` value built from dates, so it stays exact
+  while the app is away.
 
 ### Changed
 

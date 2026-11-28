@@ -3207,6 +3207,15 @@ enum ComponentRegistry {
             demo: { AnyView(StepProgressIndicatorDemo()) }
         ),
         ShowcaseEntry(
+            id: "stopwatch-with-laps",
+            title: "Stopwatch With Laps",
+            category: "Progress",
+            summary: "A stopwatch with hundredths that runs from a start date, Start, Stop, Lap and Reset buttons, and a list of laps with the fastest in green and the slowest in red.",
+            keywords: ["stopwatch", "lap timer", "laps", "split times", "chronometer", "elapsed time", "workout timer", "running", "cronómetro", "vueltas", "tiempos parciales", "temporizador de vueltas", "tiempo transcurrido", "entrenamiento", "carrera", "parciales"],
+            minIOS: "18.0",
+            demo: { AnyView(StopwatchWithLapsDemo()) }
+        ),
+        ShowcaseEntry(
             id: "auto-advance-carousel",
             title: "Auto Advance Carousel",
             category: "Scrolling",
