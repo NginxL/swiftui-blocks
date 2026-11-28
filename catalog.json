@@ -1,5 +1,5 @@
 {
-  "count": 372,
+  "count": 373,
   "components": [
     {
       "id": "analog-clock-face",
@@ -12245,6 +12245,50 @@
       "path": "Components/Navigation/TwoPaneSplitLayout/TwoPaneSplitLayout.swift",
       "preview": "Components/Navigation/TwoPaneSplitLayout/TwoPaneSplitLayout.webp",
       "rawURL": "https://raw.githubusercontent.com/magnoscg/swiftui-blocks/HEAD/Components/Navigation/TwoPaneSplitLayout/TwoPaneSplitLayout.swift"
+    },
+    {
+      "id": "winding-level-path",
+      "name": "WindingLevelPath",
+      "title": "Winding Level Path",
+      "category": "Navigation",
+      "summary": "A level map that scrolls up a path winding from side to side, with finished, current and locked levels grouped in units.",
+      "keywords": {
+        "en": [
+          "level map",
+          "level select",
+          "learning path",
+          "game map",
+          "progress path",
+          "course map",
+          "units",
+          "gamification"
+        ],
+        "es": [
+          "mapa de niveles",
+          "selector de niveles",
+          "ruta de aprendizaje",
+          "mapa de juego",
+          "camino de progreso",
+          "mapa del curso",
+          "unidades",
+          "gamificación"
+        ]
+      },
+      "difficulty": "advanced",
+      "minIOS": "18.0",
+      "apis": [
+        "ScrollPosition",
+        "onGeometryChange",
+        "phaseAnimator",
+        "keyframeAnimator",
+        "Shape"
+      ],
+      "origin": {
+        "kind": "original"
+      },
+      "path": "Components/Navigation/WindingLevelPath/WindingLevelPath.swift",
+      "preview": "Components/Navigation/WindingLevelPath/WindingLevelPath.webp",
+      "rawURL": "https://raw.githubusercontent.com/magnoscg/swiftui-blocks/HEAD/Components/Navigation/WindingLevelPath/WindingLevelPath.swift"
     },
     {
       "id": "login-sign-up-card",

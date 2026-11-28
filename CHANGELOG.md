@@ -230,6 +230,10 @@ on `main`.
 - Camera Zoom Dial, a camera zoom control whose lens buttons jump to a factor
   and whose curved dial opens on drag, turning on a logarithmic scale with a
   snap and a haptic at each lens.
+- Winding Level Path, a level map that scrolls up a path winding from side to
+  side, with finished, current and locked levels grouped in units. The current
+  level bounces under a Start bubble, locked ones shake, and a floating button
+  brings the current level back.
 
 ### Changed
 

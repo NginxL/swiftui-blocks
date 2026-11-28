@@ -2718,6 +2718,15 @@ enum ComponentRegistry {
             demo: { AnyView(TwoPaneSplitLayoutDemo()) }
         ),
         ShowcaseEntry(
+            id: "winding-level-path",
+            title: "Winding Level Path",
+            category: "Navigation",
+            summary: "A level map that scrolls up a path winding from side to side, with finished, current and locked levels grouped in units.",
+            keywords: ["level map", "level select", "learning path", "game map", "progress path", "course map", "units", "gamification", "mapa de niveles", "selector de niveles", "ruta de aprendizaje", "mapa de juego", "camino de progreso", "mapa del curso", "unidades", "gamificación"],
+            minIOS: "18.0",
+            demo: { AnyView(WindingLevelPathDemo()) }
+        ),
+        ShowcaseEntry(
             id: "login-sign-up-card",
             title: "Login Sign Up Card",
             category: "Patterns",

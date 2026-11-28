@@ -57,6 +57,7 @@ struct ContrastingForegroundTests {
         ("VoiceMessageRecorder", { VoiceMessageRecorderContrastingForeground(background: $0).resolve(in: EnvironmentValues()) }),
         ("WeekScheduleGrid", { WeekScheduleGridContrastingForeground(background: $0).resolve(in: EnvironmentValues()) }),
         ("WeekdaySegmentedPicker", { WeekdaySegmentedPickerContrastingForeground(background: $0).resolve(in: EnvironmentValues()) }),
+        ("WindingLevelPath", { WindingLevelPathContrastingForeground(background: $0).resolve(in: EnvironmentValues()) }),
         ("YearOverviewCalendar", { YearOverviewCalendarContrastingForeground(background: $0).resolve(in: EnvironmentValues()) }),
     ]
 
