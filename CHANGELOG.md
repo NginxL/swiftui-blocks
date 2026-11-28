@@ -182,6 +182,10 @@ on `main`.
 - Sun Arc Tracker, a sunrise to sunset arc with a glowing sun at the current
   time, the daylight left and the length of the day. Drag along the arc to
   explore the day; below the horizon the sun carries on through the night.
+- Delivery Tracker Card, an order tracking card whose line of stages fills as
+  the order advances, with a vehicle riding to the current stage and an arrival
+  time that counts down. It turns vertical with large text and reads as one
+  summary in VoiceOver.
 
 ### Changed
 

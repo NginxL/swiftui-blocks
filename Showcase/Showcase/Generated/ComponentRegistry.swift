@@ -846,6 +846,15 @@ enum ComponentRegistry {
             demo: { AnyView(BillingPeriodToggleDemo()) }
         ),
         ShowcaseEntry(
+            id: "delivery-tracker-card",
+            title: "Delivery Tracker Card",
+            category: "Commerce",
+            summary: "An order tracking card whose line of stages fills as the order advances, with a vehicle riding to the current stage, a pulsing node and an arrival time that counts down.",
+            keywords: ["order tracking", "delivery status", "shipment progress", "stepper", "eta countdown", "courier", "progress track", "timeline", "seguimiento de pedido", "estado de entrega", "progreso del envío", "pasos", "cuenta atrás de llegada", "repartidor", "barra de progreso", "línea de tiempo"],
+            minIOS: "18.0",
+            demo: { AnyView(DeliveryTrackerCardDemo()) }
+        ),
+        ShowcaseEntry(
             id: "feature-comparison-table",
             title: "Feature Comparison Table",
             category: "Commerce",
