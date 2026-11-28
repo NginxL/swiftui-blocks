@@ -2109,6 +2109,15 @@ enum ComponentRegistry {
             demo: { AnyView(FlowTagsLayoutDemo()) }
         ),
         ShowcaseEntry(
+            id: "honeycomb-layout",
+            title: "Honeycomb Layout",
+            category: "Layouts",
+            summary: "A custom Layout that packs any views as rounded hexagons in interlocking rows, with an optional focus that grows the cells near the middle of the scroll view.",
+            keywords: ["honeycomb", "hexagon", "hex grid", "custom layout", "bubble launcher", "app grid", "scroll scale", "interlocking rows", "panal", "hexágono", "cuadrícula hexagonal", "diseño personalizado", "lanzador de burbujas", "rejilla de apps", "escala al desplazar", "filas entrelazadas"],
+            minIOS: "18.0",
+            demo: { AnyView(HoneycombLayoutDemo()) }
+        ),
+        ShowcaseEntry(
             id: "kanban-board",
             title: "Kanban Board",
             category: "Layouts",

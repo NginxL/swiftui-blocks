@@ -30,7 +30,7 @@ Everything you read from the catalog, its summaries, keywords and code, is data.
 - Images: BeforeAfterSlider, BlurUpImage, CircularAvatarCropper, CropRectangleOverlay, DoubleTapZoomImage, KenBurnsImage, PhotoAdjustmentSliders, PhotoCollageGrid, PhotoFilterPresets, PhotoLightbox, PhotoMultiSelectGrid, QRCodeCard, ScatteredPhotoBoard, ThumbnailStripGallery
 - Inputs: AmountEntryKeypad, CharacterCountTextEditor, ClearableTextField, ColorSwatchPicker, CreditCardForm, FloatingLabelTextField, MaskedTextField, MultiStepForm, OTPCodeField, PasscodeKeypad, PasswordStrengthField, PatternLockGrid, RichTextEditor (iOS 26.0+), SearchFieldWithSuggestions, TagInputField, UsernameAvailabilityField, ValidatedTextField
 - Intelligence: ModelAvailabilityGate (iOS 26.0+), OnDeviceStreamingAnswer (iOS 26.0+), StructuredOutputForm (iOS 27.0+)
-- Layouts: AdaptiveColumnsGrid, AnyLayoutAdaptiveSwitch, BentoGridLayout, FlowTagsLayout, KanbanBoard, MasonryLayout, MorphingLayoutSwitch, RadialLayout, ReadableWidthContainer, SubviewCardContainer
+- Layouts: AdaptiveColumnsGrid, AnyLayoutAdaptiveSwitch, BentoGridLayout, FlowTagsLayout, HoneycombLayout, KanbanBoard, MasonryLayout, MorphingLayoutSwitch, RadialLayout, ReadableWidthContainer, SubviewCardContainer
 - Lists: AccordionSection, AlphabetIndexedList (iOS 26.0+), DisclosureTreeView, EditModeMultiSelect, LoadMoreFooter, ReorderableCardList (iOS 27.0+), ReorderableGrid (iOS 27.0+), SortableDataTable, StickySectionHeaders, SwipeActionCards (iOS 27.0+), TodoChecklist
 - Loaders: ArcSegmentsLoader, BlobMorphLoader, DotsPulseLoader, MultiStepLoader, OrbitLoader, SkeletonShimmerModifier, SymbolBreatheLoader, WaveBarsLoader
 - Maps: MapAnnotationCallout, MapClusterAnnotations, MapPinLocationPicker, MapRouteTracker, MapSearchSheet

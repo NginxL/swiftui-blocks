@@ -1,5 +1,5 @@
 {
-  "count": 375,
+  "count": 376,
   "components": [
     {
       "id": "analog-clock-face",
@@ -9642,6 +9642,50 @@
       "path": "Components/Layouts/FlowTagsLayout/FlowTagsLayout.swift",
       "preview": "Components/Layouts/FlowTagsLayout/FlowTagsLayout.webp",
       "rawURL": "https://raw.githubusercontent.com/magnoscg/swiftui-blocks/HEAD/Components/Layouts/FlowTagsLayout/FlowTagsLayout.swift"
+    },
+    {
+      "id": "honeycomb-layout",
+      "name": "HoneycombLayout",
+      "title": "Honeycomb Layout",
+      "category": "Layouts",
+      "summary": "A custom Layout that packs any views as rounded hexagons in interlocking rows, with an optional focus that grows the cells near the middle of the scroll view.",
+      "keywords": {
+        "en": [
+          "honeycomb",
+          "hexagon",
+          "hex grid",
+          "custom layout",
+          "bubble launcher",
+          "app grid",
+          "scroll scale",
+          "interlocking rows"
+        ],
+        "es": [
+          "panal",
+          "hexágono",
+          "cuadrícula hexagonal",
+          "diseño personalizado",
+          "lanzador de burbujas",
+          "rejilla de apps",
+          "escala al desplazar",
+          "filas entrelazadas"
+        ]
+      },
+      "difficulty": "intermediate",
+      "minIOS": "18.0",
+      "apis": [
+        "Layout",
+        "Shape",
+        "visualEffect",
+        "GeometryProxy",
+        "scaleEffect"
+      ],
+      "origin": {
+        "kind": "original"
+      },
+      "path": "Components/Layouts/HoneycombLayout/HoneycombLayout.swift",
+      "preview": "Components/Layouts/HoneycombLayout/HoneycombLayout.webp",
+      "rawURL": "https://raw.githubusercontent.com/magnoscg/swiftui-blocks/HEAD/Components/Layouts/HoneycombLayout/HoneycombLayout.swift"
     },
     {
       "id": "kanban-board",

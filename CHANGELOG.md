@@ -241,6 +241,9 @@ on `main`.
   unlock. The line follows the finger, fills in skipped dots, turns green on
   the right pattern and red with a shake on a wrong one, and VoiceOver can
   enter it dot by dot.
+- Honeycomb Layout, a custom layout that packs any views as rounded hexagons in
+  interlocking rows, with an optional focus that grows the cells near the
+  middle of a scroll view, like a launcher of bubbles.
 
 ### Changed
 
