@@ -1,0 +1,16 @@
+{
+  "id": "streak-flame-counter",
+  "name": "StreakFlameCounter",
+  "title": "Streak Flame Counter",
+  "category": "Feedback",
+  "summary": "A streak counter with a swaying flame drawn in code that swells and throws sparks when the count goes up, dims when at risk and greys out when lost, over a row of the last seven days.",
+  "keywords": {
+    "en": ["streak", "flame", "fire", "habit", "daily goal", "counter", "gamification", "week"],
+    "es": ["racha", "llama", "fuego", "hábito", "objetivo diario", "contador", "gamificación", "semana"]
+  },
+  "difficulty": "intermediate",
+  "minIOS": "18.0",
+  "apis": ["TimelineView", "Shape", "keyframeAnimator", "contentTransition", "Color.mix"],
+  "origin": { "kind": "original" },
+  "previewSteps": ["sleep 5.6"]
+}

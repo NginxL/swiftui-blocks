@@ -1389,6 +1389,15 @@ enum ComponentRegistry {
             demo: { AnyView(ShakeErrorModifierDemo()) }
         ),
         ShowcaseEntry(
+            id: "streak-flame-counter",
+            title: "Streak Flame Counter",
+            category: "Feedback",
+            summary: "A streak counter with a swaying flame drawn in code that swells and throws sparks when the count goes up, dims when at risk and greys out when lost, over a row of the last seven days.",
+            keywords: ["streak", "flame", "fire", "habit", "daily goal", "counter", "gamification", "week", "racha", "llama", "fuego", "hábito", "objetivo diario", "contador", "gamificación", "semana"],
+            minIOS: "18.0",
+            demo: { AnyView(StreakFlameCounterDemo()) }
+        ),
+        ShowcaseEntry(
             id: "toast-banner",
             title: "Toast Banner",
             category: "Feedback",

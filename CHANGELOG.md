@@ -149,6 +149,11 @@ on `main`.
   pulse of gradient travelling along each one, for diagrams of services
   connected to a hub. Each connection has its own delay, direction and bend,
   and the lines stay still under Reduce Motion.
+- Streak Flame Counter, a daily streak counter with a flame drawn in code that
+  sways, swells and throws sparks when the count goes up, pales and flickers
+  when the streak is at risk and turns grey when it is lost, over a row of the
+  last seven days. Its logic works out the state, the count and the week from
+  the days completed.
 
 ### Changed
 
