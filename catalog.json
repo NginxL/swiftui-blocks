@@ -1,5 +1,5 @@
 {
-  "count": 346,
+  "count": 347,
   "components": [
     {
       "id": "analog-clock-face",
@@ -3815,6 +3815,49 @@
       "path": "Components/Commerce/PricingTierCards/PricingTierCards.swift",
       "preview": "Components/Commerce/PricingTierCards/PricingTierCards.webp",
       "rawURL": "https://raw.githubusercontent.com/magnoscg/swiftui-blocks/HEAD/Components/Commerce/PricingTierCards/PricingTierCards.swift"
+    },
+    {
+      "id": "product-variant-picker",
+      "name": "ProductVariantPicker",
+      "title": "Product Variant Picker",
+      "category": "Commerce",
+      "summary": "Color dots and size chips for a product page, where sizes out of stock for the chosen color are struck through and a line shows how many are left.",
+      "keywords": {
+        "en": [
+          "variant picker",
+          "color swatch",
+          "size selector",
+          "product options",
+          "out of stock",
+          "low stock",
+          "shop",
+          "ecommerce"
+        ],
+        "es": [
+          "selector de variantes",
+          "muestra de color",
+          "selector de talla",
+          "opciones de producto",
+          "agotado",
+          "pocas unidades",
+          "tienda",
+          "comercio electrónico"
+        ]
+      },
+      "difficulty": "beginner",
+      "minIOS": "18.0",
+      "apis": [
+        "LazyVGrid",
+        "ScaledMetric",
+        "sensoryFeedback",
+        "accessibilityAddTraits"
+      ],
+      "origin": {
+        "kind": "original"
+      },
+      "path": "Components/Commerce/ProductVariantPicker/ProductVariantPicker.swift",
+      "preview": "Components/Commerce/ProductVariantPicker/ProductVariantPicker.webp",
+      "rawURL": "https://raw.githubusercontent.com/magnoscg/swiftui-blocks/HEAD/Components/Commerce/ProductVariantPicker/ProductVariantPicker.swift"
     },
     {
       "id": "promo-code-field",

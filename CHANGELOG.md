@@ -132,6 +132,9 @@ on `main`.
 - Feature Comparison Table, a paywall table that compares plans feature by
   feature, with a pinned header, a highlight that slides to the chosen plan and
   a price and button for each plan.
+- Product Variant Picker, color dots and size chips for a product page. Sizes
+  that are out of stock for the chosen color are struck through and cannot be
+  picked, and a line shows the selection and how many are left.
 
 ### Changed
 

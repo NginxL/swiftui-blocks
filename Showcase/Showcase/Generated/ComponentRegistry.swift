@@ -828,6 +828,15 @@ enum ComponentRegistry {
             demo: { AnyView(PricingTierCardsDemo()) }
         ),
         ShowcaseEntry(
+            id: "product-variant-picker",
+            title: "Product Variant Picker",
+            category: "Commerce",
+            summary: "Color dots and size chips for a product page, where sizes out of stock for the chosen color are struck through and a line shows how many are left.",
+            keywords: ["variant picker", "color swatch", "size selector", "product options", "out of stock", "low stock", "shop", "ecommerce", "selector de variantes", "muestra de color", "selector de talla", "opciones de producto", "agotado", "pocas unidades", "tienda", "comercio electrónico"],
+            minIOS: "18.0",
+            demo: { AnyView(ProductVariantPickerDemo()) }
+        ),
+        ShowcaseEntry(
             id: "promo-code-field",
             title: "Promo Code Field",
             category: "Commerce",
