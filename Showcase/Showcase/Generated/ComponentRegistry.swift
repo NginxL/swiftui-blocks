@@ -2616,6 +2616,15 @@ enum ComponentRegistry {
             demo: { AnyView(GooeyFloatingMenuDemo()) }
         ),
         ShowcaseEntry(
+            id: "morphing-dock-panel",
+            title: "Morphing Dock Panel",
+            category: "Menus",
+            summary: "A floating pill at the bottom of the screen that springs open into a panel with a text field and morphs back into the pill with a checkmark once sent.",
+            keywords: ["morph", "floating pill", "dock", "feedback box", "quick note", "expanding panel", "spring", "bottom bar", "transformación", "píldora flotante", "dock", "caja de comentarios", "nota rápida", "panel expandible", "muelle", "barra inferior"],
+            minIOS: "18.0",
+            demo: { AnyView(MorphingDockPanelDemo()) }
+        ),
+        ShowcaseEntry(
             id: "animatable-ring",
             title: "Animatable Ring",
             category: "Modern",

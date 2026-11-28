@@ -1,5 +1,5 @@
 {
-  "count": 403,
+  "count": 404,
   "components": [
     {
       "id": "analog-clock-face",
@@ -11936,6 +11936,52 @@
       "path": "Components/Menus/GooeyFloatingMenu/GooeyFloatingMenu.swift",
       "preview": "Components/Menus/GooeyFloatingMenu/GooeyFloatingMenu.webp",
       "rawURL": "https://raw.githubusercontent.com/magnoscg/swiftui-blocks/HEAD/Components/Menus/GooeyFloatingMenu/GooeyFloatingMenu.swift"
+    },
+    {
+      "id": "morphing-dock-panel",
+      "name": "MorphingDockPanel",
+      "title": "Morphing Dock Panel",
+      "category": "Menus",
+      "summary": "A floating pill at the bottom of the screen that springs open into a panel with a text field and morphs back into the pill with a checkmark once sent.",
+      "keywords": {
+        "en": [
+          "morph",
+          "floating pill",
+          "dock",
+          "feedback box",
+          "quick note",
+          "expanding panel",
+          "spring",
+          "bottom bar"
+        ],
+        "es": [
+          "transformación",
+          "píldora flotante",
+          "dock",
+          "caja de comentarios",
+          "nota rápida",
+          "panel expandible",
+          "muelle",
+          "barra inferior"
+        ]
+      },
+      "difficulty": "intermediate",
+      "minIOS": "18.0",
+      "apis": [
+        "ViewModifier",
+        "RoundedRectangle",
+        "DragGesture",
+        "AccessibilityFocusState",
+        "sensoryFeedback"
+      ],
+      "origin": {
+        "kind": "inspired",
+        "credit": "Cult UI Morph Surface",
+        "url": "https://www.cult-ui.com/docs/components/morph-surface"
+      },
+      "path": "Components/Menus/MorphingDockPanel/MorphingDockPanel.swift",
+      "preview": "Components/Menus/MorphingDockPanel/MorphingDockPanel.webp",
+      "rawURL": "https://raw.githubusercontent.com/magnoscg/swiftui-blocks/HEAD/Components/Menus/MorphingDockPanel/MorphingDockPanel.swift"
     },
     {
       "id": "animatable-ring",

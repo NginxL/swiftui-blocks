@@ -337,6 +337,9 @@ on `main`.
   buttons, and a list of laps where the fastest is green and the slowest red.
   Its state is a small `Codable` value built from dates, so it stays exact
   while the app is away.
+- Morphing Dock Panel, a floating pill at the bottom of the screen that springs
+  open into a panel for a quick note or feedback, and shrinks back with a
+  checkmark once sent. Tap outside or pull its handle down to close it.
 
 ### Changed
 
