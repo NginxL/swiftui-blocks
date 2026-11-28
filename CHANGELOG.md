@@ -393,6 +393,10 @@ on `main`.
 - Linkified Text, a text that finds the mentions, hashtags and web addresses in
   a string, colors each kind and tells a closure which one was tapped instead
   of opening the browser.
+- Markdown Blocks View, a renderer for headings, lists with nesting, quotes,
+  task items, rules and scrolling fenced code, with bold, italic, code and
+  links inline. A small parser in the file turns chat answers or release notes
+  into ordinary views that scale, mirror and read well with VoiceOver.
 
 ### Changed
 

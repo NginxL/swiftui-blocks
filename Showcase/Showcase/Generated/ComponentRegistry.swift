@@ -3612,6 +3612,15 @@ enum ComponentRegistry {
             demo: { AnyView(LinkifiedTextDemo()) }
         ),
         ShowcaseEntry(
+            id: "markdown-blocks-view",
+            title: "Markdown Blocks View",
+            category: "Text",
+            summary: "A renderer for headings, lists, quotes, task items, rules and fenced code in Markdown, with inline styles, for chat answers and release notes.",
+            keywords: ["markdown", "markdown renderer", "rich text", "release notes", "chat answer", "code block", "task list", "attributed string", "markdown", "renderizar markdown", "texto enriquecido", "notas de versión", "respuesta de chat", "bloque de código", "lista de tareas", "texto con atributos"],
+            minIOS: "18.0",
+            demo: { AnyView(MarkdownBlocksViewDemo()) }
+        ),
+        ShowcaseEntry(
             id: "marquee-text",
             title: "Marquee Text",
             category: "Text",
