@@ -36,6 +36,7 @@ struct ContrastingForegroundTests {
         ("MapCardsCarousel", { MapCardsCarouselContrastingForeground(background: $0).resolve(in: EnvironmentValues()) }),
         ("MapClusterAnnotations", { MapClusterAnnotationsContrastingForeground(background: $0).resolve(in: EnvironmentValues()) }),
         ("MapPinLocationPicker", { MapPinLocationPickerContrastingForeground(background: $0).resolve(in: EnvironmentValues()) }),
+        ("MonthYearPicker", { MonthYearPickerContrastingForeground(background: $0).resolve(in: EnvironmentValues()) }),
         ("MorphingSubmitButton", { MorphingSubmitButtonContrastingForeground(background: $0).resolve(in: EnvironmentValues()) }),
         ("NestedCommentThread", { NestedCommentThreadContrastingForeground(background: $0).resolve(in: EnvironmentValues()) }),
         ("NeumorphicControls", { NeumorphicControlsContrastingForeground(background: $0).resolve(in: EnvironmentValues()) }),

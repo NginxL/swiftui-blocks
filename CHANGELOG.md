@@ -302,6 +302,9 @@ on `main`.
 - Analog Clock Time Picker, a clock face for picking a time: drag the hand to
   the hour and then to the minute, with an AM and PM switch, or an inner ring
   for 13 to 23 when the locale uses twenty-four hours.
+- Month Year Picker, a year header with arrows over a grid of months for a card
+  expiry or a report, with the current month outlined and the months outside a
+  range dimmed. It follows the calendar and locale of the environment.
 
 ### Changed
 

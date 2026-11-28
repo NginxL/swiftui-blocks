@@ -2964,6 +2964,15 @@ enum ComponentRegistry {
             demo: { AnyView(InlineDatePickerDisclosureDemo()) }
         ),
         ShowcaseEntry(
+            id: "month-year-picker",
+            title: "Month Year Picker",
+            category: "Pickers",
+            summary: "A month and year picker with a year header and arrows over a grid of months, where months outside an allowed range are dimmed, for card expiry dates and reports.",
+            keywords: ["month picker", "year picker", "month and year", "card expiry", "expiration date", "billing period", "date picker", "month grid", "selector de mes", "selector de año", "mes y año", "caducidad de tarjeta", "fecha de vencimiento", "periodo de facturación", "selector de fecha", "cuadrícula de meses"],
+            minIOS: "18.0",
+            demo: { AnyView(MonthYearPickerDemo()) }
+        ),
+        ShowcaseEntry(
             id: "mood-flower-picker",
             title: "Mood Flower Picker",
             category: "Pickers",

@@ -1,5 +1,5 @@
 {
-  "count": 393,
+  "count": 394,
   "components": [
     {
       "id": "analog-clock-face",
@@ -13434,6 +13434,50 @@
       "path": "Components/Pickers/InlineDatePickerDisclosure/InlineDatePickerDisclosure.swift",
       "preview": "Components/Pickers/InlineDatePickerDisclosure/InlineDatePickerDisclosure.webp",
       "rawURL": "https://raw.githubusercontent.com/magnoscg/swiftui-blocks/HEAD/Components/Pickers/InlineDatePickerDisclosure/InlineDatePickerDisclosure.swift"
+    },
+    {
+      "id": "month-year-picker",
+      "name": "MonthYearPicker",
+      "title": "Month Year Picker",
+      "category": "Pickers",
+      "summary": "A month and year picker with a year header and arrows over a grid of months, where months outside an allowed range are dimmed, for card expiry dates and reports.",
+      "keywords": {
+        "en": [
+          "month picker",
+          "year picker",
+          "month and year",
+          "card expiry",
+          "expiration date",
+          "billing period",
+          "date picker",
+          "month grid"
+        ],
+        "es": [
+          "selector de mes",
+          "selector de año",
+          "mes y año",
+          "caducidad de tarjeta",
+          "fecha de vencimiento",
+          "periodo de facturación",
+          "selector de fecha",
+          "cuadrícula de meses"
+        ]
+      },
+      "difficulty": "beginner",
+      "minIOS": "18.0",
+      "apis": [
+        "LazyVGrid",
+        "Date.FormatStyle",
+        "Calendar",
+        "push(from:)",
+        "sensoryFeedback"
+      ],
+      "origin": {
+        "kind": "original"
+      },
+      "path": "Components/Pickers/MonthYearPicker/MonthYearPicker.swift",
+      "preview": "Components/Pickers/MonthYearPicker/MonthYearPicker.webp",
+      "rawURL": "https://raw.githubusercontent.com/magnoscg/swiftui-blocks/HEAD/Components/Pickers/MonthYearPicker/MonthYearPicker.swift"
     },
     {
       "id": "mood-flower-picker",
