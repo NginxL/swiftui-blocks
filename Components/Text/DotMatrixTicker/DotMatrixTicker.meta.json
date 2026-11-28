@@ -1,0 +1,15 @@
+{
+  "id": "dot-matrix-ticker",
+  "name": "DotMatrixTicker",
+  "title": "Dot Matrix Ticker",
+  "category": "Text",
+  "summary": "An LED dot-matrix sign that scrolls a message across glowing round dots, with a built-in five by seven font, like a departures board.",
+  "keywords": {
+    "en": ["led sign", "dot matrix", "ticker", "departures board", "scrolling text", "pixel font", "marquee", "transit"],
+    "es": ["letrero led", "matriz de puntos", "texto desplazable", "panel de salidas", "fuente de píxeles", "marquesina", "transporte", "cartel luminoso"]
+  },
+  "difficulty": "intermediate",
+  "minIOS": "18.0",
+  "apis": ["Canvas", "TimelineView", "GraphicsContext", "ScaledMetric"],
+  "origin": { "kind": "original" }
+}

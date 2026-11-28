@@ -386,6 +386,10 @@ on `main`.
 - Hand Drawn Highlight Text, a paragraph whose marked phrases get a marker
   highlight, underline, wavy line or circle that draws itself by hand, one
   after another, following the words as they wrap.
+- Dot Matrix Ticker, an LED sign that scrolls a message across glowing round
+  dots like a departures board, with its own five by seven font. It can also
+  stand still and centered, and with Reduce Motion it shows still pages that
+  fade.
 
 ### Changed
 

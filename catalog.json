@@ -1,5 +1,5 @@
 {
-  "count": 417,
+  "count": 418,
   "components": [
     {
       "id": "analog-clock-face",
@@ -16097,6 +16097,49 @@
       "path": "Components/Text/CountingNumberText/CountingNumberText.swift",
       "preview": "Components/Text/CountingNumberText/CountingNumberText.webp",
       "rawURL": "https://raw.githubusercontent.com/magnoscg/swiftui-blocks/HEAD/Components/Text/CountingNumberText/CountingNumberText.swift"
+    },
+    {
+      "id": "dot-matrix-ticker",
+      "name": "DotMatrixTicker",
+      "title": "Dot Matrix Ticker",
+      "category": "Text",
+      "summary": "An LED dot-matrix sign that scrolls a message across glowing round dots, with a built-in five by seven font, like a departures board.",
+      "keywords": {
+        "en": [
+          "led sign",
+          "dot matrix",
+          "ticker",
+          "departures board",
+          "scrolling text",
+          "pixel font",
+          "marquee",
+          "transit"
+        ],
+        "es": [
+          "letrero led",
+          "matriz de puntos",
+          "texto desplazable",
+          "panel de salidas",
+          "fuente de píxeles",
+          "marquesina",
+          "transporte",
+          "cartel luminoso"
+        ]
+      },
+      "difficulty": "intermediate",
+      "minIOS": "18.0",
+      "apis": [
+        "Canvas",
+        "TimelineView",
+        "GraphicsContext",
+        "ScaledMetric"
+      ],
+      "origin": {
+        "kind": "original"
+      },
+      "path": "Components/Text/DotMatrixTicker/DotMatrixTicker.swift",
+      "preview": "Components/Text/DotMatrixTicker/DotMatrixTicker.webp",
+      "rawURL": "https://raw.githubusercontent.com/magnoscg/swiftui-blocks/HEAD/Components/Text/DotMatrixTicker/DotMatrixTicker.swift"
     },
     {
       "id": "glitch-text",

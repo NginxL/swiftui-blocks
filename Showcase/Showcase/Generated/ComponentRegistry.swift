@@ -3549,6 +3549,15 @@ enum ComponentRegistry {
             demo: { AnyView(CountingNumberTextDemo()) }
         ),
         ShowcaseEntry(
+            id: "dot-matrix-ticker",
+            title: "Dot Matrix Ticker",
+            category: "Text",
+            summary: "An LED dot-matrix sign that scrolls a message across glowing round dots, with a built-in five by seven font, like a departures board.",
+            keywords: ["led sign", "dot matrix", "ticker", "departures board", "scrolling text", "pixel font", "marquee", "transit", "letrero led", "matriz de puntos", "texto desplazable", "panel de salidas", "fuente de píxeles", "marquesina", "transporte", "cartel luminoso"],
+            minIOS: "18.0",
+            demo: { AnyView(DotMatrixTickerDemo()) }
+        ),
+        ShowcaseEntry(
             id: "glitch-text",
             title: "Glitch Text",
             category: "Text",
