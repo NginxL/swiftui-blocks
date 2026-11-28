@@ -401,6 +401,10 @@ on `main`.
   copy button that confirms with a checkmark, and line numbers that stay put
   while long lines scroll sideways. It colors Swift-like code with a small
   built-in tokenizer and can highlight chosen lines.
+- Keyboard Accessory Bar, a modifier that adds Previous and Next arrows, quick
+  insertions for the focused field and a Done button above the keyboard. The
+  arrows follow the order of the form, skip disabled fields and stop at the
+  ends.
 
 ### Changed
 

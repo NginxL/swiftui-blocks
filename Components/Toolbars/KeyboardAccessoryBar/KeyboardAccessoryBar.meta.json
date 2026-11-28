@@ -1,0 +1,51 @@
+{
+  "id": "keyboard-accessory-bar",
+  "name": "KeyboardAccessoryBar",
+  "title": "Keyboard Accessory Bar",
+  "category": "Toolbars",
+  "summary": "A bar above the keyboard with Previous and Next arrows that move the focus through a form, a Done button, and quick insertions for the focused field.",
+  "keywords": {
+    "en": [
+      "keyboard toolbar",
+      "input accessory",
+      "previous next",
+      "done button",
+      "focus state",
+      "form navigation",
+      "dismiss keyboard",
+      "email suffix"
+    ],
+    "es": [
+      "barra del teclado",
+      "accesorio de teclado",
+      "anterior siguiente",
+      "botón hecho",
+      "foco",
+      "navegar formulario",
+      "ocultar teclado",
+      "sufijo de correo"
+    ]
+  },
+  "difficulty": "beginner",
+  "minIOS": "18.0",
+  "apis": [
+    "ToolbarItemGroup",
+    "FocusState",
+    "toolbar",
+    "Label"
+  ],
+  "origin": {
+    "kind": "original"
+  },
+  "previewSteps": [
+    "sleep 0.3",
+    "tap -x 100 -y 195",
+    "sleep 0.6",
+    "tap -x 93 -y 522",
+    "sleep 0.6",
+    "tap -x 93 -y 549",
+    "sleep 0.6",
+    "tap --label Done",
+    "sleep 0.4"
+  ]
+}

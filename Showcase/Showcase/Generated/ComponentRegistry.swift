@@ -3729,6 +3729,15 @@ enum ComponentRegistry {
             demo: { AnyView(FloatingDockBarDemo()) }
         ),
         ShowcaseEntry(
+            id: "keyboard-accessory-bar",
+            title: "Keyboard Accessory Bar",
+            category: "Toolbars",
+            summary: "A bar above the keyboard with Previous and Next arrows that move the focus through a form, a Done button, and quick insertions for the focused field.",
+            keywords: ["keyboard toolbar", "input accessory", "previous next", "done button", "focus state", "form navigation", "dismiss keyboard", "email suffix", "barra del teclado", "accesorio de teclado", "anterior siguiente", "botón hecho", "foco", "navegar formulario", "ocultar teclado", "sufijo de correo"],
+            minIOS: "18.0",
+            demo: { AnyView(KeyboardAccessoryBarDemo()) }
+        ),
+        ShowcaseEntry(
             id: "minimizing-navigation-bar",
             title: "Minimizing Navigation Bar",
             category: "Toolbars",

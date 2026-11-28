@@ -1,5 +1,5 @@
 {
-  "count": 421,
+  "count": 422,
   "components": [
     {
       "id": "analog-clock-face",
@@ -16912,6 +16912,49 @@
       "path": "Components/Toolbars/FloatingDockBar/FloatingDockBar.swift",
       "preview": "Components/Toolbars/FloatingDockBar/FloatingDockBar.webp",
       "rawURL": "https://raw.githubusercontent.com/magnoscg/swiftui-blocks/HEAD/Components/Toolbars/FloatingDockBar/FloatingDockBar.swift"
+    },
+    {
+      "id": "keyboard-accessory-bar",
+      "name": "KeyboardAccessoryBar",
+      "title": "Keyboard Accessory Bar",
+      "category": "Toolbars",
+      "summary": "A bar above the keyboard with Previous and Next arrows that move the focus through a form, a Done button, and quick insertions for the focused field.",
+      "keywords": {
+        "en": [
+          "keyboard toolbar",
+          "input accessory",
+          "previous next",
+          "done button",
+          "focus state",
+          "form navigation",
+          "dismiss keyboard",
+          "email suffix"
+        ],
+        "es": [
+          "barra del teclado",
+          "accesorio de teclado",
+          "anterior siguiente",
+          "botón hecho",
+          "foco",
+          "navegar formulario",
+          "ocultar teclado",
+          "sufijo de correo"
+        ]
+      },
+      "difficulty": "beginner",
+      "minIOS": "18.0",
+      "apis": [
+        "ToolbarItemGroup",
+        "FocusState",
+        "toolbar",
+        "Label"
+      ],
+      "origin": {
+        "kind": "original"
+      },
+      "path": "Components/Toolbars/KeyboardAccessoryBar/KeyboardAccessoryBar.swift",
+      "preview": "Components/Toolbars/KeyboardAccessoryBar/KeyboardAccessoryBar.webp",
+      "rawURL": "https://raw.githubusercontent.com/magnoscg/swiftui-blocks/HEAD/Components/Toolbars/KeyboardAccessoryBar/KeyboardAccessoryBar.swift"
     },
     {
       "id": "minimizing-navigation-bar",
