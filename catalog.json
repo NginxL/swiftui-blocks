@@ -1,5 +1,5 @@
 {
-  "count": 386,
+  "count": 387,
   "components": [
     {
       "id": "analog-clock-face",
@@ -9646,6 +9646,50 @@
       "path": "Components/Layouts/BentoGridLayout/BentoGridLayout.swift",
       "preview": "Components/Layouts/BentoGridLayout/BentoGridLayout.webp",
       "rawURL": "https://raw.githubusercontent.com/magnoscg/swiftui-blocks/HEAD/Components/Layouts/BentoGridLayout/BentoGridLayout.swift"
+    },
+    {
+      "id": "card-fan-hand",
+      "name": "CardFanHand",
+      "title": "Card Fan Hand",
+      "category": "Layouts",
+      "summary": "A hand of cards fanned along an arc by a custom Layout, where touching a card lifts it and dragging it up plays it.",
+      "keywords": {
+        "en": [
+          "card fan",
+          "hand of cards",
+          "card game",
+          "arc layout",
+          "custom layout",
+          "drag to play",
+          "fanned cards",
+          "deck"
+        ],
+        "es": [
+          "abanico de cartas",
+          "mano de cartas",
+          "juego de cartas",
+          "diseño en arco",
+          "diseño personalizado",
+          "arrastrar para jugar",
+          "cartas en abanico",
+          "baraja"
+        ]
+      },
+      "difficulty": "intermediate",
+      "minIOS": "18.0",
+      "apis": [
+        "Layout",
+        "DragGesture",
+        "rotationEffect",
+        "sensoryFeedback",
+        "accessibilityAction"
+      ],
+      "origin": {
+        "kind": "original"
+      },
+      "path": "Components/Layouts/CardFanHand/CardFanHand.swift",
+      "preview": "Components/Layouts/CardFanHand/CardFanHand.webp",
+      "rawURL": "https://raw.githubusercontent.com/magnoscg/swiftui-blocks/HEAD/Components/Layouts/CardFanHand/CardFanHand.swift"
     },
     {
       "id": "flow-tags-layout",

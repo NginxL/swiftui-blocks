@@ -2109,6 +2109,15 @@ enum ComponentRegistry {
             demo: { AnyView(BentoGridLayoutDemo()) }
         ),
         ShowcaseEntry(
+            id: "card-fan-hand",
+            title: "Card Fan Hand",
+            category: "Layouts",
+            summary: "A hand of cards fanned along an arc by a custom Layout, where touching a card lifts it and dragging it up plays it.",
+            keywords: ["card fan", "hand of cards", "card game", "arc layout", "custom layout", "drag to play", "fanned cards", "deck", "abanico de cartas", "mano de cartas", "juego de cartas", "diseño en arco", "diseño personalizado", "arrastrar para jugar", "cartas en abanico", "baraja"],
+            minIOS: "18.0",
+            demo: { AnyView(CardFanHandDemo()) }
+        ),
+        ShowcaseEntry(
             id: "flow-tags-layout",
             title: "Flow Tags Layout",
             category: "Layouts",

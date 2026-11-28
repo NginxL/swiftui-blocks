@@ -277,6 +277,9 @@ on `main`.
   a searchable list of countries. It formats the number as it is typed, picks
   the country of a pasted +number and reports the number in international form
   with a validity flag.
+- Card Fan Hand, a hand of cards fanned along an arc by a custom Layout. Touch
+  a card to lift it, slide to move along the hand, and drag it up to play it
+  while the rest close the gap.
 
 ### Changed
 
