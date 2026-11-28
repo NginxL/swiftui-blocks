@@ -94,6 +94,10 @@ on `main`.
   from the bottom as you drag it from anywhere on it. Its symbol follows the
   level and changes color as the fill passes under it, and it stretches a
   little past either end.
+- Credit Card Form, a payment card form with a live card preview: the number
+  groups itself as it is typed and is checked with Luhn, the expiry is checked
+  against the current month, and the card turns over while the security code is
+  entered.
 
 ### Changed
 

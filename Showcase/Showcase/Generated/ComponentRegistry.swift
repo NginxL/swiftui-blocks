@@ -1593,6 +1593,15 @@ enum ComponentRegistry {
             demo: { AnyView(ColorSwatchPickerDemo()) }
         ),
         ShowcaseEntry(
+            id: "credit-card-form",
+            title: "Credit Card Form",
+            category: "Inputs",
+            summary: "A payment card form with a live card preview that groups the number as it is typed, checks it with Luhn and the expiry, and turns over for the security code.",
+            keywords: ["credit card", "payment form", "card number", "checkout", "luhn", "expiry date", "security code", "card flip", "tarjeta de crédito", "formulario de pago", "número de tarjeta", "pago", "luhn", "fecha de caducidad", "código de seguridad", "girar tarjeta"],
+            minIOS: "18.0",
+            demo: { AnyView(CreditCardFormDemo()) }
+        ),
+        ShowcaseEntry(
             id: "floating-label-text-field",
             title: "Floating Label Text Field",
             category: "Inputs",

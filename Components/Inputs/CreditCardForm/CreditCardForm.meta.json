@@ -1,0 +1,43 @@
+{
+  "id": "credit-card-form",
+  "name": "CreditCardForm",
+  "title": "Credit Card Form",
+  "category": "Inputs",
+  "summary": "A payment card form with a live card preview that groups the number as it is typed, checks it with Luhn and the expiry, and turns over for the security code.",
+  "keywords": {
+    "en": [
+      "credit card",
+      "payment form",
+      "card number",
+      "checkout",
+      "luhn",
+      "expiry date",
+      "security code",
+      "card flip"
+    ],
+    "es": [
+      "tarjeta de crédito",
+      "formulario de pago",
+      "número de tarjeta",
+      "pago",
+      "luhn",
+      "fecha de caducidad",
+      "código de seguridad",
+      "girar tarjeta"
+    ]
+  },
+  "difficulty": "intermediate",
+  "minIOS": "18.0",
+  "apis": [
+    "TextField",
+    "FocusState",
+    "textContentType",
+    "rotation3DEffect",
+    "Animatable",
+    "AnyLayout"
+  ],
+  "origin": {
+    "kind": "original"
+  },
+  "previewSteps": ["sleep 0.5", "tap -x 201 -y 403", "sleep 0.5", "type '37828'", "sleep 0.4", "type '224631'", "sleep 0.4", "type '0005'", "sleep 0.7", "type 'Sam Lee'", "sleep 0.5", "key 40", "sleep 0.5", "type '123'", "sleep 0.4", "type '0'", "sleep 0.7", "type '1234'", "sleep 1.4"]
+}
