@@ -1,0 +1,15 @@
+{
+  "id": "image-resolve-loader",
+  "name": "ImageResolveLoader",
+  "title": "Image Resolve Loader",
+  "category": "Loaders",
+  "summary": "A placeholder for a picture being generated or loaded that resolves from a coarse, blurred mosaic in its own colors into the sharp content, with a shimmer, a progress label and a short glow.",
+  "keywords": {
+    "en": ["image loader", "image generation", "pixelated placeholder", "mosaic", "progressive image", "blur up", "ai image", "shimmer", "progress"],
+    "es": ["cargador de imagen", "generación de imagen", "marcador pixelado", "mosaico", "imagen progresiva", "desenfoque", "imagen con ia", "brillo", "progreso"]
+  },
+  "difficulty": "intermediate",
+  "minIOS": "18.0",
+  "apis": ["ImageRenderer", "TimelineView", "keyframeAnimator", "onGeometryChange", "accessibilityRepresentation"],
+  "origin": { "kind": "original" }
+}

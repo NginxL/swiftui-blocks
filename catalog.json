@@ -1,5 +1,5 @@
 {
-  "count": 378,
+  "count": 379,
   "components": [
     {
       "id": "analog-clock-face",
@@ -10585,6 +10585,52 @@
       "path": "Components/Loaders/DotsPulseLoader/DotsPulseLoader.swift",
       "preview": "Components/Loaders/DotsPulseLoader/DotsPulseLoader.webp",
       "rawURL": "https://raw.githubusercontent.com/magnoscg/swiftui-blocks/HEAD/Components/Loaders/DotsPulseLoader/DotsPulseLoader.swift"
+    },
+    {
+      "id": "image-resolve-loader",
+      "name": "ImageResolveLoader",
+      "title": "Image Resolve Loader",
+      "category": "Loaders",
+      "summary": "A placeholder for a picture being generated or loaded that resolves from a coarse, blurred mosaic in its own colors into the sharp content, with a shimmer, a progress label and a short glow.",
+      "keywords": {
+        "en": [
+          "image loader",
+          "image generation",
+          "pixelated placeholder",
+          "mosaic",
+          "progressive image",
+          "blur up",
+          "ai image",
+          "shimmer",
+          "progress"
+        ],
+        "es": [
+          "cargador de imagen",
+          "generación de imagen",
+          "marcador pixelado",
+          "mosaico",
+          "imagen progresiva",
+          "desenfoque",
+          "imagen con ia",
+          "brillo",
+          "progreso"
+        ]
+      },
+      "difficulty": "intermediate",
+      "minIOS": "18.0",
+      "apis": [
+        "ImageRenderer",
+        "TimelineView",
+        "keyframeAnimator",
+        "onGeometryChange",
+        "accessibilityRepresentation"
+      ],
+      "origin": {
+        "kind": "original"
+      },
+      "path": "Components/Loaders/ImageResolveLoader/ImageResolveLoader.swift",
+      "preview": "Components/Loaders/ImageResolveLoader/ImageResolveLoader.webp",
+      "rawURL": "https://raw.githubusercontent.com/magnoscg/swiftui-blocks/HEAD/Components/Loaders/ImageResolveLoader/ImageResolveLoader.swift"
     },
     {
       "id": "multi-step-loader",

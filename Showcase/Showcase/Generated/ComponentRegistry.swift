@@ -2328,6 +2328,15 @@ enum ComponentRegistry {
             demo: { AnyView(DotsPulseLoaderDemo()) }
         ),
         ShowcaseEntry(
+            id: "image-resolve-loader",
+            title: "Image Resolve Loader",
+            category: "Loaders",
+            summary: "A placeholder for a picture being generated or loaded that resolves from a coarse, blurred mosaic in its own colors into the sharp content, with a shimmer, a progress label and a short glow.",
+            keywords: ["image loader", "image generation", "pixelated placeholder", "mosaic", "progressive image", "blur up", "ai image", "shimmer", "progress", "cargador de imagen", "generación de imagen", "marcador pixelado", "mosaico", "imagen progresiva", "desenfoque", "imagen con ia", "brillo", "progreso"],
+            minIOS: "18.0",
+            demo: { AnyView(ImageResolveLoaderDemo()) }
+        ),
+        ShowcaseEntry(
             id: "multi-step-loader",
             title: "Multi Step Loader",
             category: "Loaders",

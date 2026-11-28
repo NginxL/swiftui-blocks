@@ -251,6 +251,9 @@ on `main`.
 - TOTP Code Row, an authenticator row that computes a real time-based one-time
   code from a secret with CryptoKit. A ring empties over the thirty seconds the
   code lasts, turns red and pulses at the end, and a tap copies the code.
+- Image Resolve Loader, a placeholder for a picture being generated or loaded
+  that resolves from a coarse, blurred mosaic in its own colors into the sharp
+  content, with a shimmer, a progress label and a short glow.
 
 ### Changed
 
