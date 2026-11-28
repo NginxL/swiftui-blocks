@@ -492,6 +492,15 @@ enum ComponentRegistry {
             demo: { AnyView(ExpandableInfoCardDemo()) }
         ),
         ShowcaseEntry(
+            id: "folder-open-card",
+            title: "Folder Open Card",
+            category: "Cards",
+            summary: "A folder drawn in code whose flap tilts open in perspective as the papers inside rise and fan out, and a tapped paper comes forward.",
+            keywords: ["folder", "open folder", "documents", "papers", "fan out", "file card", "3d flap", "perspective", "carpeta", "abrir carpeta", "documentos", "papeles", "abanico", "archivos", "solapa 3d", "perspectiva"],
+            minIOS: "18.0",
+            demo: { AnyView(FolderOpenCardDemo()) }
+        ),
+        ShowcaseEntry(
             id: "glassmorphism-card",
             title: "Glassmorphism Card",
             category: "Cards",

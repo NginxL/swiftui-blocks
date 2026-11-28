@@ -1,5 +1,5 @@
 {
-  "count": 340,
+  "count": 341,
   "components": [
     {
       "id": "analog-clock-face",
@@ -2243,6 +2243,52 @@
       "path": "Components/Cards/ExpandableInfoCard/ExpandableInfoCard.swift",
       "preview": "Components/Cards/ExpandableInfoCard/ExpandableInfoCard.webp",
       "rawURL": "https://raw.githubusercontent.com/magnoscg/swiftui-blocks/HEAD/Components/Cards/ExpandableInfoCard/ExpandableInfoCard.swift"
+    },
+    {
+      "id": "folder-open-card",
+      "name": "FolderOpenCard",
+      "title": "Folder Open Card",
+      "category": "Cards",
+      "summary": "A folder drawn in code whose flap tilts open in perspective as the papers inside rise and fan out, and a tapped paper comes forward.",
+      "keywords": {
+        "en": [
+          "folder",
+          "open folder",
+          "documents",
+          "papers",
+          "fan out",
+          "file card",
+          "3d flap",
+          "perspective"
+        ],
+        "es": [
+          "carpeta",
+          "abrir carpeta",
+          "documentos",
+          "papeles",
+          "abanico",
+          "archivos",
+          "solapa 3d",
+          "perspectiva"
+        ]
+      },
+      "difficulty": "intermediate",
+      "minIOS": "18.0",
+      "apis": [
+        "Group(subviews:)",
+        "rotation3DEffect",
+        "rotationEffect",
+        "zIndex",
+        "Shape"
+      ],
+      "origin": {
+        "kind": "inspired",
+        "credit": "React Bits Folder",
+        "url": "https://reactbits.dev/components/folder"
+      },
+      "path": "Components/Cards/FolderOpenCard/FolderOpenCard.swift",
+      "preview": "Components/Cards/FolderOpenCard/FolderOpenCard.webp",
+      "rawURL": "https://raw.githubusercontent.com/magnoscg/swiftui-blocks/HEAD/Components/Cards/FolderOpenCard/FolderOpenCard.swift"
     },
     {
       "id": "glassmorphism-card",

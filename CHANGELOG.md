@@ -113,6 +113,9 @@ on `main`.
 - Tear Off Ticket Card, a notched ticket with a dotted perforation and a
   barcode stub you drag to tear off. The stub leans, falls away and stamps the
   ticket as used through a binding, with a Use ticket action for VoiceOver.
+- Folder Open Card, a folder drawn in code whose flap tilts open as the papers
+  inside rise and fan out. Tapping a paper brings it forward, and the folder
+  reads to VoiceOver as a button with its state.
 
 ### Changed
 
