@@ -186,6 +186,9 @@ on `main`.
   the order advances, with a vehicle riding to the current stage and an arrival
   time that counts down. It turns vertical with large text and reads as one
   summary in VoiceOver.
+- Seat Selection Map, a cinema seat map with a curved screen, aisles and row
+  letters, where taken seats are crossed out, chosen seats bounce up to a
+  limit, and a bar lists them with their total.
 
 ### Changed
 

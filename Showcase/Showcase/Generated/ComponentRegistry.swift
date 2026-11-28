@@ -891,6 +891,15 @@ enum ComponentRegistry {
             demo: { AnyView(PromoCodeFieldDemo()) }
         ),
         ShowcaseEntry(
+            id: "seat-selection-map",
+            title: "Seat Selection Map",
+            category: "Commerce",
+            summary: "A cinema seat map with a curved screen, aisles and row letters, where taken seats are crossed out, picked seats bounce, and a bar shows the chosen seats and their total.",
+            keywords: ["seat map", "seat picker", "cinema", "theater", "booking", "tickets", "reservation", "premium seats", "mapa de asientos", "selector de butacas", "cine", "teatro", "reserva", "entradas", "butacas", "asientos premium"],
+            minIOS: "18.0",
+            demo: { AnyView(SeatSelectionMapDemo()) }
+        ),
+        ShowcaseEntry(
             id: "trial-timeline-paywall",
             title: "Trial Timeline Paywall",
             category: "Commerce",

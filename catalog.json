@@ -1,5 +1,5 @@
 {
-  "count": 360,
+  "count": 361,
   "components": [
     {
       "id": "analog-clock-face",
@@ -4128,6 +4128,50 @@
       "path": "Components/Commerce/PromoCodeField/PromoCodeField.swift",
       "preview": "Components/Commerce/PromoCodeField/PromoCodeField.webp",
       "rawURL": "https://raw.githubusercontent.com/magnoscg/swiftui-blocks/HEAD/Components/Commerce/PromoCodeField/PromoCodeField.swift"
+    },
+    {
+      "id": "seat-selection-map",
+      "name": "SeatSelectionMap",
+      "title": "Seat Selection Map",
+      "category": "Commerce",
+      "summary": "A cinema seat map with a curved screen, aisles and row letters, where taken seats are crossed out, picked seats bounce, and a bar shows the chosen seats and their total.",
+      "keywords": {
+        "en": [
+          "seat map",
+          "seat picker",
+          "cinema",
+          "theater",
+          "booking",
+          "tickets",
+          "reservation",
+          "premium seats"
+        ],
+        "es": [
+          "mapa de asientos",
+          "selector de butacas",
+          "cine",
+          "teatro",
+          "reserva",
+          "entradas",
+          "butacas",
+          "asientos premium"
+        ]
+      },
+      "difficulty": "intermediate",
+      "minIOS": "18.0",
+      "apis": [
+        "UnevenRoundedRectangle",
+        "keyframeAnimator",
+        "ViewThatFits",
+        "safeAreaInset",
+        "sensoryFeedback"
+      ],
+      "origin": {
+        "kind": "original"
+      },
+      "path": "Components/Commerce/SeatSelectionMap/SeatSelectionMap.swift",
+      "preview": "Components/Commerce/SeatSelectionMap/SeatSelectionMap.webp",
+      "rawURL": "https://raw.githubusercontent.com/magnoscg/swiftui-blocks/HEAD/Components/Commerce/SeatSelectionMap/SeatSelectionMap.swift"
     },
     {
       "id": "trial-timeline-paywall",
