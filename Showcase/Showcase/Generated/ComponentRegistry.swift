@@ -918,6 +918,15 @@ enum ComponentRegistry {
             demo: { AnyView(IconSwitchToggleStyleDemo()) }
         ),
         ShowcaseEntry(
+            id: "neumorphic-controls",
+            title: "Neumorphic Controls",
+            category: "Controls",
+            summary: "Soft UI controls on a matching background: a button style, a toggle style and a round icon button, drawn with light and dark shadows that follow the color scheme.",
+            keywords: ["neumorphism", "neumorphic", "soft ui", "button style", "toggle style", "inner shadow", "smart home", "icon button", "neumorfismo", "neumórfico", "interfaz suave", "estilo de botón", "estilo de interruptor", "sombra interior", "casa inteligente", "botón de icono"],
+            minIOS: "18.0",
+            demo: { AnyView(NeumorphicControlsDemo()) }
+        ),
+        ShowcaseEntry(
             id: "range-slider",
             title: "Range Slider",
             category: "Controls",

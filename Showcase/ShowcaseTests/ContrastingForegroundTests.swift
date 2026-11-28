@@ -33,6 +33,7 @@ struct ContrastingForegroundTests {
         ("MapPinLocationPicker", { MapPinLocationPickerContrastingForeground(background: $0).resolve(in: EnvironmentValues()) }),
         ("MorphingSubmitButton", { MorphingSubmitButtonContrastingForeground(background: $0).resolve(in: EnvironmentValues()) }),
         ("NestedCommentThread", { NestedCommentThreadContrastingForeground(background: $0).resolve(in: EnvironmentValues()) }),
+        ("NeumorphicControls", { NeumorphicControlsContrastingForeground(background: $0).resolve(in: EnvironmentValues()) }),
         ("PermissionPrimerScreen", { PermissionPrimerScreenContrastingForeground(background: $0).resolve(in: EnvironmentValues()) }),
         ("PromptComposerBar", { PromptComposerBarContrastingForeground(background: $0).resolve(in: EnvironmentValues()) }),
         ("PulseRingButton", { PulseRingButtonContrastingForeground(background: $0).resolve(in: EnvironmentValues()) }),

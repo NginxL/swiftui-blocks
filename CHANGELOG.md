@@ -138,6 +138,10 @@ on `main`.
 - Rotary Knob, a round control turned by dragging around it, with tick marks,
   an arc for the value, optional detents with a haptic tick and a readout, in a
   flat or raised style.
+- Neumorphic Controls, a soft button style, toggle style and round icon button
+  pressed out of a matching background with light and dark shadows that follow
+  the color scheme. Pressed and on also take the tint, and Increase Contrast
+  adds borders.
 
 ### Changed
 
