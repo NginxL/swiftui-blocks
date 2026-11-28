@@ -699,6 +699,15 @@ enum ComponentRegistry {
             demo: { AnyView(StorageUsageBarDemo()) }
         ),
         ShowcaseEntry(
+            id: "sun-arc-tracker",
+            title: "Sun Arc Tracker",
+            category: "Charts",
+            summary: "A sunrise to sunset arc with a glowing sun at the current time, the daylight left and the length of the day, which you drag to explore the day.",
+            keywords: ["sun", "sunrise", "sunset", "daylight", "arc", "weather", "horizon", "day length", "solar", "sol", "amanecer", "atardecer", "luz del día", "arco", "tiempo", "horizonte", "duración del día", "solar"],
+            minIOS: "18.0",
+            demo: { AnyView(SunArcTrackerDemo()) }
+        ),
+        ShowcaseEntry(
             id: "surface-3d-chart",
             title: "Surface 3D Chart",
             category: "Charts",

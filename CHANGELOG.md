@@ -179,6 +179,9 @@ on `main`.
   or processor load. It slides smoothly between samples, marks the newest value
   with a pulsing dot and a readout, rescales to the visible window and can be
   paused.
+- Sun Arc Tracker, a sunrise to sunset arc with a glowing sun at the current
+  time, the daylight left and the length of the day. Drag along the arc to
+  explore the day; below the horizon the sun carries on through the night.
 
 ### Changed
 

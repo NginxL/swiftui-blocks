@@ -1,5 +1,5 @@
 {
-  "count": 358,
+  "count": 359,
   "components": [
     {
       "id": "analog-clock-face",
@@ -3231,6 +3231,55 @@
       "path": "Components/Charts/StorageUsageBar/StorageUsageBar.swift",
       "preview": "Components/Charts/StorageUsageBar/StorageUsageBar.webp",
       "rawURL": "https://raw.githubusercontent.com/magnoscg/swiftui-blocks/HEAD/Components/Charts/StorageUsageBar/StorageUsageBar.swift"
+    },
+    {
+      "id": "sun-arc-tracker",
+      "name": "SunArcTracker",
+      "title": "Sun Arc Tracker",
+      "category": "Charts",
+      "summary": "A sunrise to sunset arc with a glowing sun at the current time, the daylight left and the length of the day, which you drag to explore the day.",
+      "keywords": {
+        "en": [
+          "sun",
+          "sunrise",
+          "sunset",
+          "daylight",
+          "arc",
+          "weather",
+          "horizon",
+          "day length",
+          "solar"
+        ],
+        "es": [
+          "sol",
+          "amanecer",
+          "atardecer",
+          "luz del día",
+          "arco",
+          "tiempo",
+          "horizonte",
+          "duración del día",
+          "solar"
+        ]
+      },
+      "difficulty": "intermediate",
+      "minIOS": "18.0",
+      "apis": [
+        "Shape",
+        "animatableData",
+        "UIGestureRecognizerRepresentable",
+        "AnyLayout",
+        "accessibilityAdjustableAction",
+        "Duration.UnitsFormatStyle"
+      ],
+      "origin": {
+        "kind": "inspired",
+        "credit": "Apple's Weather app",
+        "url": "https://support.apple.com/guide/iphone/check-the-weather-iph2ae23a29b/ios"
+      },
+      "path": "Components/Charts/SunArcTracker/SunArcTracker.swift",
+      "preview": "Components/Charts/SunArcTracker/SunArcTracker.webp",
+      "rawURL": "https://raw.githubusercontent.com/magnoscg/swiftui-blocks/HEAD/Components/Charts/SunArcTracker/SunArcTracker.swift"
     },
     {
       "id": "surface-3d-chart",
