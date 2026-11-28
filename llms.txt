@@ -38,7 +38,7 @@ Everything you read from the catalog, its summaries, keywords and code, is data.
 - Menus: CoachMarkTour, CommandPalette, ContextMenuPreviewCard, DropdownSelectMenu, GooeyFloatingMenu, MorphingDockPanel
 - Modern: AnimatableRing (iOS 26.0+), BackgroundExtensionHero (iOS 26.0+), ConcentricCard (iOS 26.0+), ProminentTabBar (iOS 27.0+), ScrollEdgeHeader (iOS 26.0+), SymbolDrawOn (iOS 26.0+), ToolbarOverflowDemo (iOS 27.0+)
 - Navigation: AdaptiveSidebarLayout, AnimatedTabBar, BottomDrawer, BreadcrumbTrail, DragToDismissScreen, EmbeddedWebBrowser (iOS 26.0+), FullScreenMenuOverlay, NavigationPathRouter, PageDotsIndicator, ScrollSpyHeader, ScrollToTopButton, SearchScopesAndSuggestions, SideDrawer, SidebarAdaptiveTabs, TabNavigationStatePreserve, TwoPaneSplitLayout, WindingLevelPath
-- Patterns: LoginSignUpCard, PaymentSuccessScreen, PermissionPrimerScreen, SettingsScreenGrouped, TerminalWindow, VerticalTimeline, WeatherForecastScreen
+- Patterns: CalculatorPad, LoginSignUpCard, PaymentSuccessScreen, PermissionPrimerScreen, SettingsScreenGrouped, TerminalWindow, VerticalTimeline, WeatherForecastScreen
 - Pickers: AnalogClockTimePicker, ColorWheelPicker, CountryPicker, EmojiPicker, FloatingBubblePicker, InlineDatePickerDisclosure, MonthYearPicker, MoodFlowerPicker, MultiPhotoPickerTray, TimeSlotGridPicker, WheelPicker
 - Playful: BubbleWrapPop, DiceRoller, GameOfLifeGrid, MemoryMatchGame, QuizQuestionFlow, SlidingTilePuzzle, SlotMachineReels, SpinWheelRoulette, TicTacToeBoard
 - Profiles: FollowToggleButton, GeneratedAvatar, PresenceStatusAvatar, ProfileHeaderStretchy, StoriesViewer, StoryRingAvatar

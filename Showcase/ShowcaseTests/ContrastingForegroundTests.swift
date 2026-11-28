@@ -15,6 +15,7 @@ struct ContrastingForegroundTests {
         ("AnimatedBadgeCount", { AnimatedBadgeCountContrastingForeground(background: $0).resolve(in: EnvironmentValues()) }),
         ("BadgedIconButton", { BadgedIconButtonContrastingForeground(background: $0).resolve(in: EnvironmentValues()) }),
         ("ButtonVariantStyle", { ButtonVariantStyleContrastingForeground(background: $0).resolve(in: EnvironmentValues()) }),
+        ("CalculatorPad", { CalculatorPadContrastingForeground(background: $0).resolve(in: EnvironmentValues()) }),
         ("CheckmarkBoxToggleStyle", { CheckmarkBoxToggleStyleContrastingForeground(background: $0).resolve(in: EnvironmentValues()) }),
         ("CompletionSwipeRow", { CompletionSwipeRowContrastingForeground(background: $0).resolve(in: EnvironmentValues()) }),
         ("DayScheduleTimeline", { DayScheduleTimelineContrastingForeground(background: $0).resolve(in: EnvironmentValues()) }),

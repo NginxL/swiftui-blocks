@@ -2865,6 +2865,15 @@ enum ComponentRegistry {
             demo: { AnyView(WindingLevelPathDemo()) }
         ),
         ShowcaseEntry(
+            id: "calculator-pad",
+            title: "Calculator Pad",
+            category: "Patterns",
+            summary: "A working four-function calculator with round springy keys, a highlighted pending operation, repeated equals, a display that fits long numbers and Decimal math.",
+            keywords: ["calculator", "keypad", "arithmetic", "number pad", "math", "decimal", "split the bill", "pocket calculator", "calculadora", "teclado numérico", "aritmética", "operaciones", "matemáticas", "decimales", "dividir la cuenta", "calculadora de bolsillo"],
+            minIOS: "18.0",
+            demo: { AnyView(CalculatorPadDemo()) }
+        ),
+        ShowcaseEntry(
             id: "login-sign-up-card",
             title: "Login Sign Up Card",
             category: "Patterns",

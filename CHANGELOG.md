@@ -343,6 +343,10 @@ on `main`.
 - Payment Success Screen, a payment confirmation whose checkmark draws itself
   in a burst of rings above the amount and a notched receipt card with a
   copyable reference, with a failed variant that offers Try again.
+- Calculator Pad, a working four-function calculator with round keys that
+  spring, a highlighted pending operation, repeated equals and a display that
+  groups and shrinks long numbers. It calculates with Decimal and binds the
+  number on its display.
 
 ### Changed
 

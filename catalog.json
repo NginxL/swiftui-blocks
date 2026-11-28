@@ -1,5 +1,5 @@
 {
-  "count": 405,
+  "count": 406,
   "components": [
     {
       "id": "analog-clock-face",
@@ -12953,6 +12953,51 @@
       "path": "Components/Navigation/WindingLevelPath/WindingLevelPath.swift",
       "preview": "Components/Navigation/WindingLevelPath/WindingLevelPath.webp",
       "rawURL": "https://raw.githubusercontent.com/magnoscg/swiftui-blocks/HEAD/Components/Navigation/WindingLevelPath/WindingLevelPath.swift"
+    },
+    {
+      "id": "calculator-pad",
+      "name": "CalculatorPad",
+      "title": "Calculator Pad",
+      "category": "Patterns",
+      "summary": "A working four-function calculator with round springy keys, a highlighted pending operation, repeated equals, a display that fits long numbers and Decimal math.",
+      "keywords": {
+        "en": [
+          "calculator",
+          "keypad",
+          "arithmetic",
+          "number pad",
+          "math",
+          "decimal",
+          "split the bill",
+          "pocket calculator"
+        ],
+        "es": [
+          "calculadora",
+          "teclado numérico",
+          "aritmética",
+          "operaciones",
+          "matemáticas",
+          "decimales",
+          "dividir la cuenta",
+          "calculadora de bolsillo"
+        ]
+      },
+      "difficulty": "intermediate",
+      "minIOS": "18.0",
+      "apis": [
+        "Grid",
+        "ButtonStyle",
+        "Decimal.FormatStyle",
+        "contentTransition",
+        "sensoryFeedback",
+        "AccessibilityNotification.Announcement"
+      ],
+      "origin": {
+        "kind": "original"
+      },
+      "path": "Components/Patterns/CalculatorPad/CalculatorPad.swift",
+      "preview": "Components/Patterns/CalculatorPad/CalculatorPad.webp",
+      "rawURL": "https://raw.githubusercontent.com/magnoscg/swiftui-blocks/HEAD/Components/Patterns/CalculatorPad/CalculatorPad.swift"
     },
     {
       "id": "login-sign-up-card",
