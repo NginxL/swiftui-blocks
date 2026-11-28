@@ -3723,6 +3723,15 @@ enum ComponentRegistry {
             demo: { AnyView(ParallaxPushTransitionDemo()) }
         ),
         ShowcaseEntry(
+            id: "shatter-transition",
+            title: "Shatter Transition",
+            category: "Transitions",
+            summary: "A transition that breaks a view into triangular shards that fly off, spin and fall as they fade, and fly back together when it returns.",
+            keywords: ["shatter", "break", "glass", "shards", "explode", "pieces", "triangles", "removal transition", "canvas", "physics", "romper", "hacer añicos", "cristal", "fragmentos", "explotar", "piezas", "triángulos", "transición de salida", "canvas", "física"],
+            minIOS: "18.0",
+            demo: { AnyView(ShatterTransitionDemo()) }
+        ),
+        ShowcaseEntry(
             id: "slide-scale-transition",
             title: "Slide Scale Transition",
             category: "Transitions",

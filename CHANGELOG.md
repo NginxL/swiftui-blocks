@@ -350,6 +350,10 @@ on `main`.
 - Spoiler Dust Text, a spoiler that hides text under fine moving dust across
   every wrapped line and scatters it from the touch to reveal it. VoiceOver
   reads it as a hidden spoiler with an action to reveal it.
+- Shatter Transition, a transition that breaks a view into triangular shards
+  that fly off, spin and fall as they fade, and fly back together when the view
+  returns. You choose the number of shards, the force, the gravity and the
+  point they burst from.
 
 ### Changed
 

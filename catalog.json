@@ -1,5 +1,5 @@
 {
-  "count": 407,
+  "count": 408,
   "components": [
     {
       "id": "analog-clock-face",
@@ -16828,6 +16828,53 @@
       "path": "Components/Transitions/ParallaxPushTransition/ParallaxPushTransition.swift",
       "preview": "Components/Transitions/ParallaxPushTransition/ParallaxPushTransition.webp",
       "rawURL": "https://raw.githubusercontent.com/magnoscg/swiftui-blocks/HEAD/Components/Transitions/ParallaxPushTransition/ParallaxPushTransition.swift"
+    },
+    {
+      "id": "shatter-transition",
+      "name": "ShatterTransition",
+      "title": "Shatter Transition",
+      "category": "Transitions",
+      "summary": "A transition that breaks a view into triangular shards that fly off, spin and fall as they fade, and fly back together when it returns.",
+      "keywords": {
+        "en": [
+          "shatter",
+          "break",
+          "glass",
+          "shards",
+          "explode",
+          "pieces",
+          "triangles",
+          "removal transition",
+          "canvas",
+          "physics"
+        ],
+        "es": [
+          "romper",
+          "hacer añicos",
+          "cristal",
+          "fragmentos",
+          "explotar",
+          "piezas",
+          "triángulos",
+          "transición de salida",
+          "canvas",
+          "física"
+        ]
+      },
+      "difficulty": "advanced",
+      "minIOS": "18.0",
+      "apis": [
+        "Transition",
+        "Canvas",
+        "GraphicsContext",
+        "Animatable"
+      ],
+      "origin": {
+        "kind": "original"
+      },
+      "path": "Components/Transitions/ShatterTransition/ShatterTransition.swift",
+      "preview": "Components/Transitions/ShatterTransition/ShatterTransition.webp",
+      "rawURL": "https://raw.githubusercontent.com/magnoscg/swiftui-blocks/HEAD/Components/Transitions/ShatterTransition/ShatterTransition.swift"
     },
     {
       "id": "slide-scale-transition",
