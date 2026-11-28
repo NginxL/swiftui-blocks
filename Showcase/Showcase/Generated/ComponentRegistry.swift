@@ -2382,6 +2382,15 @@ enum ComponentRegistry {
             demo: { AnyView(AudioPlayerCardDemo()) }
         ),
         ShowcaseEntry(
+            id: "camera-zoom-dial",
+            title: "Camera Zoom Dial",
+            category: "Media",
+            summary: "A camera zoom control: lens buttons that jump to a factor, and a curved dial that opens on drag and turns on a logarithmic scale, snapping at each lens.",
+            keywords: ["camera", "zoom", "zoom dial", "lens picker", "logarithmic slider", "viewfinder", "haptics", "magnification", "cámara", "zoom", "dial de zoom", "selector de lente", "control logarítmico", "visor", "háptica", "aumento"],
+            minIOS: "18.0",
+            demo: { AnyView(CameraZoomDialDemo()) }
+        ),
+        ShowcaseEntry(
             id: "double-tap-seek-overlay",
             title: "Double Tap Seek Overlay",
             category: "Media",

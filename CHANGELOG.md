@@ -227,6 +227,9 @@ on `main`.
   it, with a shaded paper curl and a shadow, to reveal what lies beneath. It
   peels off past a threshold, springs back before it, and fades instead with
   Reduce Motion.
+- Camera Zoom Dial, a camera zoom control whose lens buttons jump to a factor
+  and whose curved dial opens on drag, turning on a logarithmic scale with a
+  snap and a haptic at each lens.
 
 ### Changed
 

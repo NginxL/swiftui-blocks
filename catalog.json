@@ -1,5 +1,5 @@
 {
-  "count": 371,
+  "count": 372,
   "components": [
     {
       "id": "analog-clock-face",
@@ -10826,6 +10826,52 @@
       "path": "Components/Media/AudioPlayerCard/AudioPlayerCard.swift",
       "preview": "Components/Media/AudioPlayerCard/AudioPlayerCard.webp",
       "rawURL": "https://raw.githubusercontent.com/magnoscg/swiftui-blocks/HEAD/Components/Media/AudioPlayerCard/AudioPlayerCard.swift"
+    },
+    {
+      "id": "camera-zoom-dial",
+      "name": "CameraZoomDial",
+      "title": "Camera Zoom Dial",
+      "category": "Media",
+      "summary": "A camera zoom control: lens buttons that jump to a factor, and a curved dial that opens on drag and turns on a logarithmic scale, snapping at each lens.",
+      "keywords": {
+        "en": [
+          "camera",
+          "zoom",
+          "zoom dial",
+          "lens picker",
+          "logarithmic slider",
+          "viewfinder",
+          "haptics",
+          "magnification"
+        ],
+        "es": [
+          "cámara",
+          "zoom",
+          "dial de zoom",
+          "selector de lente",
+          "control logarítmico",
+          "visor",
+          "háptica",
+          "aumento"
+        ]
+      },
+      "difficulty": "advanced",
+      "minIOS": "18.0",
+      "apis": [
+        "Canvas",
+        "DragGesture",
+        "highPriorityGesture",
+        "sensoryFeedback",
+        "accessibilityAdjustableAction"
+      ],
+      "origin": {
+        "kind": "inspired",
+        "credit": "The zoom control of Apple's Camera",
+        "url": "https://support.apple.com/guide/iphone/iph3dc593597/ios"
+      },
+      "path": "Components/Media/CameraZoomDial/CameraZoomDial.swift",
+      "preview": "Components/Media/CameraZoomDial/CameraZoomDial.webp",
+      "rawURL": "https://raw.githubusercontent.com/magnoscg/swiftui-blocks/HEAD/Components/Media/CameraZoomDial/CameraZoomDial.swift"
     },
     {
       "id": "double-tap-seek-overlay",
