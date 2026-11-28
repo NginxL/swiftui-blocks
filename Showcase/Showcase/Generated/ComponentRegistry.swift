@@ -3396,6 +3396,15 @@ enum ComponentRegistry {
             demo: { AnyView(VerticalFullScreenFeedDemo()) }
         ),
         ShowcaseEntry(
+            id: "action-sheet-menu",
+            title: "Action Sheet Menu",
+            category: "Sheets",
+            summary: "A custom action sheet presented with a binding: a card of actions with symbols and subtitles over a dimmed backdrop, a Cancel button under it, and a drag down to dismiss.",
+            keywords: ["action sheet", "bottom sheet", "menu", "actions", "destructive", "drag to dismiss", "cancel", "modal", "hoja de acciones", "hoja inferior", "menú", "acciones", "destructivo", "arrastrar para cerrar", "cancelar", "modal"],
+            minIOS: "18.0",
+            demo: { AnyView(ActionSheetMenuDemo()) }
+        ),
+        ShowcaseEntry(
             id: "custom-detent-sheet",
             title: "Custom Detent Sheet",
             category: "Sheets",

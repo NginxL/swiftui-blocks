@@ -1,5 +1,5 @@
 {
-  "count": 412,
+  "count": 413,
   "components": [
     {
       "id": "analog-clock-face",
@@ -15423,6 +15423,51 @@
       "path": "Components/Scrolling/VerticalFullScreenFeed/VerticalFullScreenFeed.swift",
       "preview": "Components/Scrolling/VerticalFullScreenFeed/VerticalFullScreenFeed.webp",
       "rawURL": "https://raw.githubusercontent.com/magnoscg/swiftui-blocks/HEAD/Components/Scrolling/VerticalFullScreenFeed/VerticalFullScreenFeed.swift"
+    },
+    {
+      "id": "action-sheet-menu",
+      "name": "ActionSheetMenu",
+      "title": "Action Sheet Menu",
+      "category": "Sheets",
+      "summary": "A custom action sheet presented with a binding: a card of actions with symbols and subtitles over a dimmed backdrop, a Cancel button under it, and a drag down to dismiss.",
+      "keywords": {
+        "en": [
+          "action sheet",
+          "bottom sheet",
+          "menu",
+          "actions",
+          "destructive",
+          "drag to dismiss",
+          "cancel",
+          "modal"
+        ],
+        "es": [
+          "hoja de acciones",
+          "hoja inferior",
+          "menú",
+          "acciones",
+          "destructivo",
+          "arrastrar para cerrar",
+          "cancelar",
+          "modal"
+        ]
+      },
+      "difficulty": "beginner",
+      "minIOS": "18.0",
+      "apis": [
+        "ViewModifier",
+        "DragGesture",
+        "ViewThatFits",
+        "ButtonStyle",
+        "AccessibilityFocusState",
+        "transition"
+      ],
+      "origin": {
+        "kind": "original"
+      },
+      "path": "Components/Sheets/ActionSheetMenu/ActionSheetMenu.swift",
+      "preview": "Components/Sheets/ActionSheetMenu/ActionSheetMenu.webp",
+      "rawURL": "https://raw.githubusercontent.com/magnoscg/swiftui-blocks/HEAD/Components/Sheets/ActionSheetMenu/ActionSheetMenu.swift"
     },
     {
       "id": "custom-detent-sheet",

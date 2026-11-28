@@ -369,6 +369,9 @@ on `main`.
   data, split into separate pieces of Liquid Glass by fixed toolbar spacers,
   with a flexible spacer that keeps the primary action at the end of the bottom
   bar.
+- Action Sheet Menu, a custom action sheet with a binding: rows with symbols
+  and subtitles, one of them destructive or disabled, and a Cancel button under
+  them. It slides up over a dimmed backdrop and closes with a drag down.
 
 ### Changed
 
