@@ -135,6 +135,9 @@ on `main`.
 - Product Variant Picker, color dots and size chips for a product page. Sizes
   that are out of stock for the chosen color are struck through and cannot be
   picked, and a line shows the selection and how many are left.
+- Rotary Knob, a round control turned by dragging around it, with tick marks,
+  an arc for the value, optional detents with a haptic tick and a readout, in a
+  flat or raised style.
 
 ### Changed
 

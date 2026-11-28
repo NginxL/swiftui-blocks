@@ -927,6 +927,15 @@ enum ComponentRegistry {
             demo: { AnyView(RangeSliderDemo()) }
         ),
         ShowcaseEntry(
+            id: "rotary-knob",
+            title: "Rotary Knob",
+            category: "Controls",
+            summary: "A round knob turned by dragging around it, with tick marks, a value arc, detents with haptics and a readout, in a flat or raised style.",
+            keywords: ["rotary knob", "dial", "potentiometer", "volume knob", "audio control", "circular control", "detents", "mixer", "perilla", "potenciómetro", "dial", "control de volumen", "mando giratorio", "control de audio", "mezclador", "rueda"],
+            minIOS: "18.0",
+            demo: { AnyView(RotaryKnobDemo()) }
+        ),
+        ShowcaseEntry(
             id: "ruler-scroll-picker",
             title: "Ruler Scroll Picker",
             category: "Controls",
