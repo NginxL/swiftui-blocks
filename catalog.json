@@ -1,5 +1,5 @@
 {
-  "count": 376,
+  "count": 377,
   "components": [
     {
       "id": "analog-clock-face",
@@ -9686,6 +9686,47 @@
       "path": "Components/Layouts/HoneycombLayout/HoneycombLayout.swift",
       "preview": "Components/Layouts/HoneycombLayout/HoneycombLayout.webp",
       "rawURL": "https://raw.githubusercontent.com/magnoscg/swiftui-blocks/HEAD/Components/Layouts/HoneycombLayout/HoneycombLayout.swift"
+    },
+    {
+      "id": "justified-photo-grid",
+      "name": "JustifiedPhotoGrid",
+      "title": "Justified Photo Grid",
+      "category": "Layouts",
+      "summary": "A custom layout that fills each row with photos of one height, keeping each aspect ratio and scaling the row to span the width, like a photo library.",
+      "keywords": {
+        "en": [
+          "justified grid",
+          "photo grid",
+          "gallery",
+          "custom layout",
+          "aspect ratio",
+          "rows",
+          "photo library",
+          "flickr"
+        ],
+        "es": [
+          "cuadrícula justificada",
+          "cuadrícula de fotos",
+          "galería",
+          "diseño personalizado",
+          "relación de aspecto",
+          "filas",
+          "fototeca"
+        ]
+      },
+      "difficulty": "intermediate",
+      "minIOS": "18.0",
+      "apis": [
+        "Layout",
+        "LayoutValueKey",
+        "ProposedViewSize"
+      ],
+      "origin": {
+        "kind": "original"
+      },
+      "path": "Components/Layouts/JustifiedPhotoGrid/JustifiedPhotoGrid.swift",
+      "preview": "Components/Layouts/JustifiedPhotoGrid/JustifiedPhotoGrid.webp",
+      "rawURL": "https://raw.githubusercontent.com/magnoscg/swiftui-blocks/HEAD/Components/Layouts/JustifiedPhotoGrid/JustifiedPhotoGrid.swift"
     },
     {
       "id": "kanban-board",

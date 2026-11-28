@@ -244,6 +244,10 @@ on `main`.
 - Honeycomb Layout, a custom layout that packs any views as rounded hexagons in
   interlocking rows, with an optional focus that grows the cells near the
   middle of a scroll view, like a launcher of bubbles.
+- Justified Photo Grid, a custom layout that fills each row with photos of one
+  height, keeping every aspect ratio and scaling the row to span the width,
+  like the grid of a photo library. Panoramas get a row of their own, and the
+  last row keeps its height instead of stretching.
 
 ### Changed
 

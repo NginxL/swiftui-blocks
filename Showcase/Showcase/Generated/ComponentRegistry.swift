@@ -2118,6 +2118,15 @@ enum ComponentRegistry {
             demo: { AnyView(HoneycombLayoutDemo()) }
         ),
         ShowcaseEntry(
+            id: "justified-photo-grid",
+            title: "Justified Photo Grid",
+            category: "Layouts",
+            summary: "A custom layout that fills each row with photos of one height, keeping each aspect ratio and scaling the row to span the width, like a photo library.",
+            keywords: ["justified grid", "photo grid", "gallery", "custom layout", "aspect ratio", "rows", "photo library", "flickr", "cuadrícula justificada", "cuadrícula de fotos", "galería", "diseño personalizado", "relación de aspecto", "filas", "fototeca"],
+            minIOS: "18.0",
+            demo: { AnyView(JustifiedPhotoGridDemo()) }
+        ),
+        ShowcaseEntry(
             id: "kanban-board",
             title: "Kanban Board",
             category: "Layouts",
