@@ -1,0 +1,15 @@
+{
+  "id": "game-of-life-grid",
+  "name": "GameOfLifeGrid",
+  "title": "Game Of Life Grid",
+  "category": "Playful",
+  "summary": "Conway's Game of Life on a wrapping grid you draw on, with play, step, speed, random, clear and classic patterns, and cells that fade in and out.",
+  "keywords": {
+    "en": ["game of life", "conway", "cellular automaton", "simulation", "glider", "pixel grid", "canvas", "generations"],
+    "es": ["juego de la vida", "conway", "autómata celular", "simulación", "planeador", "cuadrícula", "canvas", "generaciones"]
+  },
+  "difficulty": "intermediate",
+  "minIOS": "18.0",
+  "apis": ["Canvas", "TimelineView", "DragGesture", "Menu"],
+  "origin": { "kind": "original" }
+}

@@ -3027,6 +3027,15 @@ enum ComponentRegistry {
             demo: { AnyView(DiceRollerDemo()) }
         ),
         ShowcaseEntry(
+            id: "game-of-life-grid",
+            title: "Game Of Life Grid",
+            category: "Playful",
+            summary: "Conway's Game of Life on a wrapping grid you draw on, with play, step, speed, random, clear and classic patterns, and cells that fade in and out.",
+            keywords: ["game of life", "conway", "cellular automaton", "simulation", "glider", "pixel grid", "canvas", "generations", "juego de la vida", "conway", "autómata celular", "simulación", "planeador", "cuadrícula", "canvas", "generaciones"],
+            minIOS: "18.0",
+            demo: { AnyView(GameOfLifeGridDemo()) }
+        ),
+        ShowcaseEntry(
             id: "memory-match-game",
             title: "Memory Match Game",
             category: "Playful",

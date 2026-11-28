@@ -318,6 +318,10 @@ on `main`.
 - Quiz Question Flow, a multiple-choice quiz that locks the answer, marks it
   right or wrong with a short explanation, slides to the next question and ends
   on a score ring with a Restart button.
+- Game Of Life Grid, Conway's Game of Life on a grid that wraps at its edges.
+  You draw cells with your finger, then play, step or change the speed, fill
+  the grid at random or place a glider, blinker, pulsar or glider gun, while
+  newborn cells fade in and dying ones fade out.
 
 ### Changed
 
