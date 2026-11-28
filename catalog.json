@@ -1,5 +1,5 @@
 {
-  "count": 341,
+  "count": 342,
   "components": [
     {
       "id": "analog-clock-face",
@@ -2970,6 +2970,53 @@
       "path": "Components/Charts/ScrollableBarChart/ScrollableBarChart.swift",
       "preview": "Components/Charts/ScrollableBarChart/ScrollableBarChart.webp",
       "rawURL": "https://raw.githubusercontent.com/magnoscg/swiftui-blocks/HEAD/Components/Charts/ScrollableBarChart/ScrollableBarChart.swift"
+    },
+    {
+      "id": "sleep-stages-chart",
+      "name": "SleepStagesChart",
+      "title": "Sleep Stages Chart",
+      "category": "Charts",
+      "summary": "A hypnogram of one night, with a block per stretch of Awake, REM, Core and Deep sleep, a header for the block you drag across and the total of each stage.",
+      "keywords": {
+        "en": [
+          "sleep chart",
+          "hypnogram",
+          "sleep stages",
+          "health",
+          "rem",
+          "deep sleep",
+          "timeline",
+          "swift charts"
+        ],
+        "es": [
+          "gráfico de sueño",
+          "hipnograma",
+          "fases del sueño",
+          "salud",
+          "rem",
+          "sueño profundo",
+          "línea de tiempo",
+          "swift charts"
+        ]
+      },
+      "difficulty": "intermediate",
+      "minIOS": "18.0",
+      "apis": [
+        "Chart",
+        "RectangleMark",
+        "RuleMark",
+        "chartXSelection",
+        "chartPlotStyle",
+        "Duration.UnitsFormatStyle"
+      ],
+      "origin": {
+        "kind": "inspired",
+        "credit": "The charts of Apple's Health app",
+        "url": "https://www.apple.com/health/"
+      },
+      "path": "Components/Charts/SleepStagesChart/SleepStagesChart.swift",
+      "preview": "Components/Charts/SleepStagesChart/SleepStagesChart.webp",
+      "rawURL": "https://raw.githubusercontent.com/magnoscg/swiftui-blocks/HEAD/Components/Charts/SleepStagesChart/SleepStagesChart.swift"
     },
     {
       "id": "sparkline-stat-tile",

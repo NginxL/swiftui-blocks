@@ -645,6 +645,15 @@ enum ComponentRegistry {
             demo: { AnyView(ScrollableBarChartDemo()) }
         ),
         ShowcaseEntry(
+            id: "sleep-stages-chart",
+            title: "Sleep Stages Chart",
+            category: "Charts",
+            summary: "A hypnogram of one night, with a block per stretch of Awake, REM, Core and Deep sleep, a header for the block you drag across and the total of each stage.",
+            keywords: ["sleep chart", "hypnogram", "sleep stages", "health", "rem", "deep sleep", "timeline", "swift charts", "gráfico de sueño", "hipnograma", "fases del sueño", "salud", "rem", "sueño profundo", "línea de tiempo", "swift charts"],
+            minIOS: "18.0",
+            demo: { AnyView(SleepStagesChartDemo()) }
+        ),
+        ShowcaseEntry(
             id: "sparkline-stat-tile",
             title: "Sparkline Stat Tile",
             category: "Charts",

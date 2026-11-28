@@ -116,6 +116,9 @@ on `main`.
 - Folder Open Card, a folder drawn in code whose flap tilts open as the papers
   inside rise and fan out. Tapping a paper brings it forward, and the folder
   reads to VoiceOver as a button with its state.
+- Sleep Stages Chart, a hypnogram of one night with a block per stretch of
+  Awake, REM, Core and Deep sleep joined by thin lines. Drag across it to read
+  a stage with its times, and read the total of each stage in the legend below.
 
 ### Changed
 
