@@ -4,6 +4,7 @@
 
 | Preview | Component | What it does | iOS | Level |
 |---|---|---|---|---|
+| <img src="../Components/Pickers/AnalogClockTimePicker/AnalogClockTimePicker.webp" width="120" alt="Analog Clock Time Picker preview"> | [Analog Clock Time Picker](../Components/Pickers/AnalogClockTimePicker/AnalogClockTimePicker.swift) | A time picker with a clock face: drag the hand to the hour, then to the minute, with AM and PM or an inner ring for twenty-four hours. | 18.0+ | intermediate |
 | <img src="../Components/Pickers/ColorWheelPicker/ColorWheelPicker.webp" width="120" alt="Color Wheel Picker preview"> | [Color Wheel Picker](../Components/Pickers/ColorWheelPicker/ColorWheelPicker.swift) | A color wheel for hue and saturation with a brightness slider, the previous and new color side by side, and a hex code you can copy. | 18.0+ | intermediate |
 | <img src="../Components/Pickers/CountryPicker/CountryPicker.webp" width="120" alt="Country Picker preview"> | [Country Picker](../Components/Pickers/CountryPicker/CountryPicker.swift) | A searchable list of countries with flags and dial codes that opens on the current region. | 18.0+ | intermediate |
 | <img src="../Components/Pickers/EmojiPicker/EmojiPicker.webp" width="120" alt="Emoji Picker preview"> | [Emoji Picker](../Components/Pickers/EmojiPicker/EmojiPicker.swift) | A grid of emoji grouped by category, with tabs that jump between sections and a row of recent picks. | 18.0+ | intermediate |

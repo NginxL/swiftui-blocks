@@ -2910,6 +2910,15 @@ enum ComponentRegistry {
             demo: { AnyView(WeatherForecastScreenDemo()) }
         ),
         ShowcaseEntry(
+            id: "analog-clock-time-picker",
+            title: "Analog Clock Time Picker",
+            category: "Pickers",
+            summary: "A time picker with a clock face: drag the hand to the hour, then to the minute, with AM and PM or an inner ring for twenty-four hours.",
+            keywords: ["time picker", "clock", "analog clock", "clock face", "alarm", "hour", "minute", "dial", "am pm", "24 hour", "selector de hora", "reloj", "reloj analógico", "esfera", "alarma", "hora", "minutos", "dial", "am pm", "24 horas"],
+            minIOS: "18.0",
+            demo: { AnyView(AnalogClockTimePickerDemo()) }
+        ),
+        ShowcaseEntry(
             id: "color-wheel-picker",
             title: "Color Wheel Picker",
             category: "Pickers",

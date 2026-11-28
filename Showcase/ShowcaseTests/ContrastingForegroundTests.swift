@@ -11,6 +11,7 @@ struct ContrastingForegroundTests {
     private static let styles: [(String, @Sendable (Color) -> Color)] = [
         ("AchievementBadgeUnlock", { AchievementBadgeUnlockContrastingForeground(background: $0).resolve(in: EnvironmentValues()) }),
         ("AddToCartStepper", { AddToCartStepperContrastingForeground(background: $0).resolve(in: EnvironmentValues()) }),
+        ("AnalogClockTimePicker", { AnalogClockTimePickerContrastingForeground(background: $0).resolve(in: EnvironmentValues()) }),
         ("AnimatedBadgeCount", { AnimatedBadgeCountContrastingForeground(background: $0).resolve(in: EnvironmentValues()) }),
         ("BadgedIconButton", { BadgedIconButtonContrastingForeground(background: $0).resolve(in: EnvironmentValues()) }),
         ("ButtonVariantStyle", { ButtonVariantStyleContrastingForeground(background: $0).resolve(in: EnvironmentValues()) }),

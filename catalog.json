@@ -1,5 +1,5 @@
 {
-  "count": 392,
+  "count": 393,
   "components": [
     {
       "id": "analog-clock-face",
@@ -13175,6 +13175,54 @@
       "path": "Components/Patterns/WeatherForecastScreen/WeatherForecastScreen.swift",
       "preview": "Components/Patterns/WeatherForecastScreen/WeatherForecastScreen.webp",
       "rawURL": "https://raw.githubusercontent.com/magnoscg/swiftui-blocks/HEAD/Components/Patterns/WeatherForecastScreen/WeatherForecastScreen.swift"
+    },
+    {
+      "id": "analog-clock-time-picker",
+      "name": "AnalogClockTimePicker",
+      "title": "Analog Clock Time Picker",
+      "category": "Pickers",
+      "summary": "A time picker with a clock face: drag the hand to the hour, then to the minute, with AM and PM or an inner ring for twenty-four hours.",
+      "keywords": {
+        "en": [
+          "time picker",
+          "clock",
+          "analog clock",
+          "clock face",
+          "alarm",
+          "hour",
+          "minute",
+          "dial",
+          "am pm",
+          "24 hour"
+        ],
+        "es": [
+          "selector de hora",
+          "reloj",
+          "reloj analógico",
+          "esfera",
+          "alarma",
+          "hora",
+          "minutos",
+          "dial",
+          "am pm",
+          "24 horas"
+        ]
+      },
+      "difficulty": "intermediate",
+      "minIOS": "18.0",
+      "apis": [
+        "DragGesture",
+        "rotationEffect",
+        "sensoryFeedback",
+        "Locale.HourCycle",
+        "accessibilityAdjustableAction"
+      ],
+      "origin": {
+        "kind": "original"
+      },
+      "path": "Components/Pickers/AnalogClockTimePicker/AnalogClockTimePicker.swift",
+      "preview": "Components/Pickers/AnalogClockTimePicker/AnalogClockTimePicker.webp",
+      "rawURL": "https://raw.githubusercontent.com/magnoscg/swiftui-blocks/HEAD/Components/Pickers/AnalogClockTimePicker/AnalogClockTimePicker.swift"
     },
     {
       "id": "color-wheel-picker",
