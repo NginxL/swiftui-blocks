@@ -3045,6 +3045,15 @@ enum ComponentRegistry {
             demo: { AnyView(SpinWheelRouletteDemo()) }
         ),
         ShowcaseEntry(
+            id: "tic-tac-toe-board",
+            title: "Tic Tac Toe Board",
+            category: "Playful",
+            summary: "A game of noughts and crosses whose marks draw themselves, with a struck winning line, a score, and an opponent that never loses.",
+            keywords: ["tic tac toe", "noughts and crosses", "board game", "game", "minimax", "computer opponent", "three in a row", "score", "tres en raya", "tic tac toe", "juego de mesa", "juego", "minimax", "rival de la máquina", "tres en línea", "marcador"],
+            minIOS: "18.0",
+            demo: { AnyView(TicTacToeBoardDemo()) }
+        ),
+        ShowcaseEntry(
             id: "profile-header-stretchy",
             title: "Profile Header Stretchy",
             category: "Profiles",

@@ -1,5 +1,5 @@
 {
-  "count": 394,
+  "count": 395,
   "components": [
     {
       "id": "analog-clock-face",
@@ -13813,6 +13813,50 @@
       "path": "Components/Playful/SpinWheelRoulette/SpinWheelRoulette.swift",
       "preview": "Components/Playful/SpinWheelRoulette/SpinWheelRoulette.webp",
       "rawURL": "https://raw.githubusercontent.com/magnoscg/swiftui-blocks/HEAD/Components/Playful/SpinWheelRoulette/SpinWheelRoulette.swift"
+    },
+    {
+      "id": "tic-tac-toe-board",
+      "name": "TicTacToeBoard",
+      "title": "Tic Tac Toe Board",
+      "category": "Playful",
+      "summary": "A game of noughts and crosses whose marks draw themselves, with a struck winning line, a score, and an opponent that never loses.",
+      "keywords": {
+        "en": [
+          "tic tac toe",
+          "noughts and crosses",
+          "board game",
+          "game",
+          "minimax",
+          "computer opponent",
+          "three in a row",
+          "score"
+        ],
+        "es": [
+          "tres en raya",
+          "tic tac toe",
+          "juego de mesa",
+          "juego",
+          "minimax",
+          "rival de la máquina",
+          "tres en línea",
+          "marcador"
+        ]
+      },
+      "difficulty": "beginner",
+      "minIOS": "18.0",
+      "apis": [
+        "Shape",
+        "trim(from:to:)",
+        "keyframeAnimator",
+        "AccessibilityNotification",
+        "sensoryFeedback"
+      ],
+      "origin": {
+        "kind": "original"
+      },
+      "path": "Components/Playful/TicTacToeBoard/TicTacToeBoard.swift",
+      "preview": "Components/Playful/TicTacToeBoard/TicTacToeBoard.webp",
+      "rawURL": "https://raw.githubusercontent.com/magnoscg/swiftui-blocks/HEAD/Components/Playful/TicTacToeBoard/TicTacToeBoard.swift"
     },
     {
       "id": "profile-header-stretchy",

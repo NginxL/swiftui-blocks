@@ -305,6 +305,9 @@ on `main`.
 - Month Year Picker, a year header with arrows over a grid of months for a card
   expiry or a report, with the current month outlined and the months outside a
   range dimmed. It follows the calendar and locale of the environment.
+- Tic Tac Toe Board, a game of noughts and crosses whose marks draw themselves,
+  with a struck and bouncing winning line, a shake on a draw, a score, and a
+  choice between two players and a computer that never loses.
 
 ### Changed
 
