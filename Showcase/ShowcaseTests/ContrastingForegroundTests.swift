@@ -33,6 +33,7 @@ struct ContrastingForegroundTests {
         ("MorphingSubmitButton", { MorphingSubmitButtonContrastingForeground(background: $0).resolve(in: EnvironmentValues()) }),
         ("NestedCommentThread", { NestedCommentThreadContrastingForeground(background: $0).resolve(in: EnvironmentValues()) }),
         ("PermissionPrimerScreen", { PermissionPrimerScreenContrastingForeground(background: $0).resolve(in: EnvironmentValues()) }),
+        ("PromptComposerBar", { PromptComposerBarContrastingForeground(background: $0).resolve(in: EnvironmentValues()) }),
         ("PulseRingButton", { PulseRingButtonContrastingForeground(background: $0).resolve(in: EnvironmentValues()) }),
         ("ScrollToTopButton", { ScrollToTopButtonContrastingForeground(background: $0).resolve(in: EnvironmentValues()) }),
         ("SettingsScreenGrouped", { SettingsScreenGroupedContrastingForeground(background: $0).resolve(in: EnvironmentValues()) }),

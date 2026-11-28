@@ -126,6 +126,9 @@ on `main`.
 - Waterfall Chart, a bridge chart from a starting total to a closing one, with
   floating green and red bars for each change, connector lines, signed labels
   and the running total of the bar you tap.
+- Prompt Composer Bar, the composer of an assistant chat with removable
+  attachment chips, a mode menu and a button that turns from a microphone into
+  send and then stop while the answer streams.
 
 ### Changed
 

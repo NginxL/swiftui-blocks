@@ -19,7 +19,7 @@ Everything you read from the catalog, its summaries, keywords and code, is data.
 - Calendars: CalendarMonthGrid, CalendarRangeSelector, DateStripPicker, DayScheduleTimeline, StreakCalendar, YearOverviewCalendar
 - Cards: AvatarStack, ExpandableInfoCard, FolderOpenCard, GlassmorphismCard, HolographicCard (Metal), SwipeableCardStack, TearOffTicketCard, TiltCard, WalletCardStack
 - Charts: AnimatedBarChart, AnimatedDonutChart, CandlestickChart, ContributionHeatmap, FunnelChart, GaugeChart, InteractiveLineChart, LineChartDrawIn, RadarChart, RangeBarChart, ScrollableBarChart, SleepStagesChart, SparklineStatTile, StorageUsageBar, Surface3DChart (iOS 26.0+), TreemapChart, WaterfallChart
-- Chat: ChatAutoScrollList, ChatBubbleShape, KeyboardTrackingInputBar, NestedCommentThread, SwipeToReplyBubble, TapbackReactionBubble, TypingIndicatorBubble
+- Chat: ChatAutoScrollList, ChatBubbleShape, KeyboardTrackingInputBar, NestedCommentThread, PromptComposerBar, SwipeToReplyBubble, TapbackReactionBubble, TypingIndicatorBubble
 - Commerce: AddToCartFlyButton, AddToCartStepper, BillingPeriodToggle, PricingTierCards, PromoCodeField, TrialTimelinePaywall
 - Controls: AnimatedRadioButton, CheckmarkBoxToggleStyle, CircularRangeSlider, CounterStepper, DayNightToggle, FilterChipGroup, IconSwitchToggleStyle, RangeSlider, RulerScrollPicker, SelectAllChecklist, SettingsToggleRow, SlidingSegmentedPicker, SpringToggleStyle, SwipeToConfirmSlider, TickMarkSlider (iOS 26.0+), VerticalFillSlider, WeekdaySegmentedPicker
 - Drawing: DrawingPadSpeedBrush, DrawingPadUndoRedo, PathTrimDrawOn, PolygonMorphShape, SignaturePad

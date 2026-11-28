@@ -747,6 +747,15 @@ enum ComponentRegistry {
             demo: { AnyView(NestedCommentThreadDemo()) }
         ),
         ShowcaseEntry(
+            id: "prompt-composer-bar",
+            title: "Prompt Composer Bar",
+            category: "Chat",
+            summary: "The composer of an assistant chat, with attachment chips, a mode menu and a button that turns from a microphone into send and then stop while the answer streams.",
+            keywords: ["prompt", "composer", "assistant chat", "ai chat", "attachments", "send button", "stop generating", "microphone", "mode picker", "prompt", "compositor", "chat de asistente", "chat con ia", "adjuntos", "botón de enviar", "detener respuesta", "micrófono", "selector de modo"],
+            minIOS: "18.0",
+            demo: { AnyView(PromptComposerBarDemo()) }
+        ),
+        ShowcaseEntry(
             id: "swipe-to-reply-bubble",
             title: "Swipe To Reply Bubble",
             category: "Chat",
