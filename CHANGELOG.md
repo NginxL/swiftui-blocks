@@ -308,6 +308,10 @@ on `main`.
 - Tic Tac Toe Board, a game of noughts and crosses whose marks draw themselves,
   with a struck and bouncing winning line, a shake on a draw, a score, and a
   choice between two players and a computer that never loses.
+- Sliding Tile Puzzle, the classic fifteen puzzle in three by three or four by
+  four. Tap a tile in line with the gap to slide the whole row or column, with
+  moves, a clock, a shuffle that is always solvable and a small wave when it is
+  solved.
 
 ### Changed
 

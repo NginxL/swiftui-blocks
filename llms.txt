@@ -40,7 +40,7 @@ Everything you read from the catalog, its summaries, keywords and code, is data.
 - Navigation: AdaptiveSidebarLayout, AnimatedTabBar, BottomDrawer, BreadcrumbTrail, DragToDismissScreen, EmbeddedWebBrowser (iOS 26.0+), FullScreenMenuOverlay, NavigationPathRouter, PageDotsIndicator, ScrollSpyHeader, ScrollToTopButton, SearchScopesAndSuggestions, SideDrawer, SidebarAdaptiveTabs, TabNavigationStatePreserve, TwoPaneSplitLayout, WindingLevelPath
 - Patterns: LoginSignUpCard, PermissionPrimerScreen, SettingsScreenGrouped, TerminalWindow, VerticalTimeline, WeatherForecastScreen
 - Pickers: AnalogClockTimePicker, ColorWheelPicker, CountryPicker, EmojiPicker, FloatingBubblePicker, InlineDatePickerDisclosure, MonthYearPicker, MoodFlowerPicker, MultiPhotoPickerTray, TimeSlotGridPicker, WheelPicker
-- Playful: BubbleWrapPop, MemoryMatchGame, SlotMachineReels, SpinWheelRoulette, TicTacToeBoard
+- Playful: BubbleWrapPop, MemoryMatchGame, SlidingTilePuzzle, SlotMachineReels, SpinWheelRoulette, TicTacToeBoard
 - Profiles: ProfileHeaderStretchy, StoriesViewer, StoryRingAvatar
 - Progress: ActivityRings, CircularProgressRing, CountdownRing, DownloadPillProgress, GradientProgressBar, LiquidFillProgress, StepProgressIndicator
 - Scrolling: AutoAdvanceCarousel, CoverFlowCarousel, HideOnScrollBar, InfiniteMarqueeRow, LiquidPullToRefresh, NetflixRowsScroller, OnboardingPager, PagedGridLauncher, ParallaxCardsRow, PeekCarousel, PullProgressRefresh, ScrollFadeCards, ScrollProgressBar, ScrollVisibilityReveal, StickyParallaxHeader, StickyStackedCards, VerticalFullScreenFeed

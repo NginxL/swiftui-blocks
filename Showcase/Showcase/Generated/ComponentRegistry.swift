@@ -3027,6 +3027,15 @@ enum ComponentRegistry {
             demo: { AnyView(MemoryMatchGameDemo()) }
         ),
         ShowcaseEntry(
+            id: "sliding-tile-puzzle",
+            title: "Sliding Tile Puzzle",
+            category: "Playful",
+            summary: "The classic fifteen puzzle in three by three or four by four: tap a tile in line with the gap to slide the row, with moves, a clock and a shuffle that is always solvable.",
+            keywords: ["sliding puzzle", "fifteen puzzle", "15 puzzle", "tile puzzle", "game", "shuffle", "brain teaser", "numbers", "puzle deslizante", "rompecabezas", "juego del 15", "fichas", "juego", "barajar", "acertijo", "números"],
+            minIOS: "18.0",
+            demo: { AnyView(SlidingTilePuzzleDemo()) }
+        ),
+        ShowcaseEntry(
             id: "slot-machine-reels",
             title: "Slot Machine Reels",
             category: "Playful",
