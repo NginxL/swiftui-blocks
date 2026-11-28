@@ -154,6 +154,10 @@ on `main`.
   when the streak is at risk and turns grey when it is lost, over a row of the
   last seven days. Its logic works out the state, the count and the week from
   the days completed.
+- Photo Collage Grid, a message-style collage that lays out any views as photo
+  tiles in a mosaic chosen by their count and shows a plus-N label for the ones
+  it leaves out. It reports the tapped tile and reads each tile's position to
+  VoiceOver.
 
 ### Changed
 

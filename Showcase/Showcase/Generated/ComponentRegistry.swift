@@ -1674,6 +1674,15 @@ enum ComponentRegistry {
             demo: { AnyView(PhotoAdjustmentSlidersDemo()) }
         ),
         ShowcaseEntry(
+            id: "photo-collage-grid",
+            title: "Photo Collage Grid",
+            category: "Images",
+            summary: "A message-style photo collage whose mosaic follows the number of tiles, with a plus-N label on the last tile for the photos it leaves out.",
+            keywords: ["photo collage", "photo grid", "mosaic", "chat photos", "message attachments", "album", "gallery", "image grid", "collage de fotos", "cuadrícula de fotos", "mosaico", "fotos del chat", "adjuntos de mensaje", "álbum", "galería", "rejilla de imágenes"],
+            minIOS: "18.0",
+            demo: { AnyView(PhotoCollageGridDemo()) }
+        ),
+        ShowcaseEntry(
             id: "photo-filter-presets",
             title: "Photo Filter Presets",
             category: "Images",

@@ -1,5 +1,5 @@
 {
-  "count": 352,
+  "count": 353,
   "components": [
     {
       "id": "analog-clock-face",
@@ -7625,6 +7625,48 @@
       "path": "Components/Images/PhotoAdjustmentSliders/PhotoAdjustmentSliders.swift",
       "preview": "Components/Images/PhotoAdjustmentSliders/PhotoAdjustmentSliders.webp",
       "rawURL": "https://raw.githubusercontent.com/magnoscg/swiftui-blocks/HEAD/Components/Images/PhotoAdjustmentSliders/PhotoAdjustmentSliders.swift"
+    },
+    {
+      "id": "photo-collage-grid",
+      "name": "PhotoCollageGrid",
+      "title": "Photo Collage Grid",
+      "category": "Images",
+      "summary": "A message-style photo collage whose mosaic follows the number of tiles, with a plus-N label on the last tile for the photos it leaves out.",
+      "keywords": {
+        "en": [
+          "photo collage",
+          "photo grid",
+          "mosaic",
+          "chat photos",
+          "message attachments",
+          "album",
+          "gallery",
+          "image grid"
+        ],
+        "es": [
+          "collage de fotos",
+          "cuadrícula de fotos",
+          "mosaico",
+          "fotos del chat",
+          "adjuntos de mensaje",
+          "álbum",
+          "galería",
+          "rejilla de imágenes"
+        ]
+      },
+      "difficulty": "beginner",
+      "minIOS": "18.0",
+      "apis": [
+        "Layout",
+        "Group(subviews:)",
+        "Button"
+      ],
+      "origin": {
+        "kind": "original"
+      },
+      "path": "Components/Images/PhotoCollageGrid/PhotoCollageGrid.swift",
+      "preview": "Components/Images/PhotoCollageGrid/PhotoCollageGrid.webp",
+      "rawURL": "https://raw.githubusercontent.com/magnoscg/swiftui-blocks/HEAD/Components/Images/PhotoCollageGrid/PhotoCollageGrid.swift"
     },
     {
       "id": "photo-filter-presets",
