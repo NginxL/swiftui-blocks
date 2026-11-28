@@ -376,6 +376,10 @@ on `main`.
   chips, a minimum rating and switches. It edits a draft, shows the live number
   of results in a pinned button that rolls as the filters change, and applies
   only when that button is tapped.
+- Floating Card Sheet, a rounded card that springs up over a dimmed screen with
+  margins around it and a close button, like an accessory pairing card. Present
+  it with a binding and any content, or with a symbol, a title, a message and
+  one or two buttons; drag it down, tap outside or close it to dismiss.
 
 ### Changed
 

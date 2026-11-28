@@ -3432,6 +3432,15 @@ enum ComponentRegistry {
             demo: { AnyView(FilterOptionsSheetDemo()) }
         ),
         ShowcaseEntry(
+            id: "floating-card-sheet",
+            title: "Floating Card Sheet",
+            category: "Sheets",
+            summary: "A rounded card that springs up over a dimmed screen with margins around it and a close button, for pairing prompts and confirmations, presented with a binding and dragged down to dismiss.",
+            keywords: ["floating sheet", "card sheet", "pairing card", "bottom card", "modal", "drag to dismiss", "popup", "confirmation", "hoja flotante", "tarjeta flotante", "tarjeta de emparejamiento", "tarjeta inferior", "modal", "arrastrar para cerrar", "ventana emergente", "confirmación"],
+            minIOS: "18.0",
+            demo: { AnyView(FloatingCardSheetDemo()) }
+        ),
+        ShowcaseEntry(
             id: "unsaved-changes-sheet",
             title: "Unsaved Changes Sheet",
             category: "Sheets",

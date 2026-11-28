@@ -1,5 +1,5 @@
 {
-  "count": 414,
+  "count": 415,
   "components": [
     {
       "id": "analog-clock-face",
@@ -15598,6 +15598,50 @@
       "path": "Components/Sheets/FilterOptionsSheet/FilterOptionsSheet.swift",
       "preview": "Components/Sheets/FilterOptionsSheet/FilterOptionsSheet.webp",
       "rawURL": "https://raw.githubusercontent.com/magnoscg/swiftui-blocks/HEAD/Components/Sheets/FilterOptionsSheet/FilterOptionsSheet.swift"
+    },
+    {
+      "id": "floating-card-sheet",
+      "name": "FloatingCardSheet",
+      "title": "Floating Card Sheet",
+      "category": "Sheets",
+      "summary": "A rounded card that springs up over a dimmed screen with margins around it and a close button, for pairing prompts and confirmations, presented with a binding and dragged down to dismiss.",
+      "keywords": {
+        "en": [
+          "floating sheet",
+          "card sheet",
+          "pairing card",
+          "bottom card",
+          "modal",
+          "drag to dismiss",
+          "popup",
+          "confirmation"
+        ],
+        "es": [
+          "hoja flotante",
+          "tarjeta flotante",
+          "tarjeta de emparejamiento",
+          "tarjeta inferior",
+          "modal",
+          "arrastrar para cerrar",
+          "ventana emergente",
+          "confirmación"
+        ]
+      },
+      "difficulty": "beginner",
+      "minIOS": "18.0",
+      "apis": [
+        "ViewModifier",
+        "DragGesture",
+        "ViewThatFits",
+        "transition",
+        "AccessibilityNotification"
+      ],
+      "origin": {
+        "kind": "original"
+      },
+      "path": "Components/Sheets/FloatingCardSheet/FloatingCardSheet.swift",
+      "preview": "Components/Sheets/FloatingCardSheet/FloatingCardSheet.webp",
+      "rawURL": "https://raw.githubusercontent.com/magnoscg/swiftui-blocks/HEAD/Components/Sheets/FloatingCardSheet/FloatingCardSheet.swift"
     },
     {
       "id": "unsaved-changes-sheet",
