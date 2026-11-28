@@ -347,6 +347,9 @@ on `main`.
   spring, a highlighted pending operation, repeated equals and a display that
   groups and shrinks long numbers. It calculates with Decimal and binds the
   number on its display.
+- Spoiler Dust Text, a spoiler that hides text under fine moving dust across
+  every wrapped line and scatters it from the touch to reveal it. VoiceOver
+  reads it as a hidden spoiler with an action to reveal it.
 
 ### Changed
 

@@ -1,5 +1,5 @@
 {
-  "count": 406,
+  "count": 407,
   "components": [
     {
       "id": "analog-clock-face",
@@ -16178,6 +16178,50 @@
       "path": "Components/Text/ShimmerText/ShimmerText.swift",
       "preview": "Components/Text/ShimmerText/ShimmerText.webp",
       "rawURL": "https://raw.githubusercontent.com/magnoscg/swiftui-blocks/HEAD/Components/Text/ShimmerText/ShimmerText.swift"
+    },
+    {
+      "id": "spoiler-dust-text",
+      "name": "SpoilerDustText",
+      "title": "Spoiler Dust Text",
+      "category": "Text",
+      "summary": "Text hidden as a spoiler under drifting, twinkling dust that follows each wrapped line and scatters away from the finger to reveal it.",
+      "keywords": {
+        "en": [
+          "spoiler",
+          "hidden text",
+          "dust",
+          "particles",
+          "reveal text",
+          "chat",
+          "blur spoiler",
+          "tap to reveal"
+        ],
+        "es": [
+          "spoiler",
+          "texto oculto",
+          "polvo",
+          "partículas",
+          "revelar texto",
+          "chat",
+          "destripe",
+          "tocar para revelar"
+        ]
+      },
+      "difficulty": "advanced",
+      "minIOS": "18.0",
+      "apis": [
+        "Canvas",
+        "TimelineView",
+        "Text.LayoutKey",
+        "overlayPreferenceValue",
+        "Animatable"
+      ],
+      "origin": {
+        "kind": "original"
+      },
+      "path": "Components/Text/SpoilerDustText/SpoilerDustText.swift",
+      "preview": "Components/Text/SpoilerDustText/SpoilerDustText.webp",
+      "rawURL": "https://raw.githubusercontent.com/magnoscg/swiftui-blocks/HEAD/Components/Text/SpoilerDustText/SpoilerDustText.swift"
     },
     {
       "id": "streaming-text",

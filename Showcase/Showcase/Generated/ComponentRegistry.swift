@@ -3573,6 +3573,15 @@ enum ComponentRegistry {
             demo: { AnyView(ShimmerTextDemo()) }
         ),
         ShowcaseEntry(
+            id: "spoiler-dust-text",
+            title: "Spoiler Dust Text",
+            category: "Text",
+            summary: "Text hidden as a spoiler under drifting, twinkling dust that follows each wrapped line and scatters away from the finger to reveal it.",
+            keywords: ["spoiler", "hidden text", "dust", "particles", "reveal text", "chat", "blur spoiler", "tap to reveal", "spoiler", "texto oculto", "polvo", "partículas", "revelar texto", "chat", "destripe", "tocar para revelar"],
+            minIOS: "18.0",
+            demo: { AnyView(SpoilerDustTextDemo()) }
+        ),
+        ShowcaseEntry(
             id: "streaming-text",
             title: "Streaming Text",
             category: "Text",
