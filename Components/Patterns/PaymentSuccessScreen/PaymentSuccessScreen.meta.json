@@ -1,0 +1,50 @@
+{
+  "id": "payment-success-screen",
+  "name": "PaymentSuccessScreen",
+  "title": "Payment Success Screen",
+  "category": "Patterns",
+  "summary": "A payment confirmation screen whose checkmark draws itself in a burst of rings, with the amount, a receipt card under a notched divider, and a failed variant with Try again.",
+  "keywords": {
+    "en": [
+      "payment success",
+      "payment confirmation",
+      "receipt",
+      "checkout",
+      "checkmark animation",
+      "transaction",
+      "payment failed",
+      "order complete"
+    ],
+    "es": [
+      "pago completado",
+      "confirmación de pago",
+      "recibo",
+      "pago",
+      "animación de check",
+      "transacción",
+      "pago fallido",
+      "pedido completado"
+    ]
+  },
+  "difficulty": "beginner",
+  "minIOS": "18.0",
+  "apis": [
+    "Shape",
+    "trim",
+    "ShareLink",
+    "UnevenRoundedRectangle",
+    "AccessibilityNotification"
+  ],
+  "origin": {
+    "kind": "original"
+  },
+  "previewSteps": [
+    "sleep 0.5",
+    "tap -x 362 -y 87",
+    "sleep 1.7",
+    "tap -x 348 -y 570",
+    "sleep 2.0",
+    "tap -x 257 -y 88",
+    "sleep 1.9"
+  ]
+}

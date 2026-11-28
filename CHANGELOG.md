@@ -340,6 +340,9 @@ on `main`.
 - Morphing Dock Panel, a floating pill at the bottom of the screen that springs
   open into a panel for a quick note or feedback, and shrinks back with a
   checkmark once sent. Tap outside or pull its handle down to close it.
+- Payment Success Screen, a payment confirmation whose checkmark draws itself
+  in a burst of rings above the amount and a notched receipt card with a
+  copyable reference, with a failed variant that offers Try again.
 
 ### Changed
 

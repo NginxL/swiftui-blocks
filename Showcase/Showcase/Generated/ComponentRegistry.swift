@@ -2874,6 +2874,15 @@ enum ComponentRegistry {
             demo: { AnyView(LoginSignUpCardDemo()) }
         ),
         ShowcaseEntry(
+            id: "payment-success-screen",
+            title: "Payment Success Screen",
+            category: "Patterns",
+            summary: "A payment confirmation screen whose checkmark draws itself in a burst of rings, with the amount, a receipt card under a notched divider, and a failed variant with Try again.",
+            keywords: ["payment success", "payment confirmation", "receipt", "checkout", "checkmark animation", "transaction", "payment failed", "order complete", "pago completado", "confirmación de pago", "recibo", "pago", "animación de check", "transacción", "pago fallido", "pedido completado"],
+            minIOS: "18.0",
+            demo: { AnyView(PaymentSuccessScreenDemo()) }
+        ),
+        ShowcaseEntry(
             id: "permission-primer-screen",
             title: "Permission Primer Screen",
             category: "Patterns",

@@ -1,5 +1,5 @@
 {
-  "count": 404,
+  "count": 405,
   "components": [
     {
       "id": "analog-clock-face",
@@ -12998,6 +12998,50 @@
       "path": "Components/Patterns/LoginSignUpCard/LoginSignUpCard.swift",
       "preview": "Components/Patterns/LoginSignUpCard/LoginSignUpCard.webp",
       "rawURL": "https://raw.githubusercontent.com/magnoscg/swiftui-blocks/HEAD/Components/Patterns/LoginSignUpCard/LoginSignUpCard.swift"
+    },
+    {
+      "id": "payment-success-screen",
+      "name": "PaymentSuccessScreen",
+      "title": "Payment Success Screen",
+      "category": "Patterns",
+      "summary": "A payment confirmation screen whose checkmark draws itself in a burst of rings, with the amount, a receipt card under a notched divider, and a failed variant with Try again.",
+      "keywords": {
+        "en": [
+          "payment success",
+          "payment confirmation",
+          "receipt",
+          "checkout",
+          "checkmark animation",
+          "transaction",
+          "payment failed",
+          "order complete"
+        ],
+        "es": [
+          "pago completado",
+          "confirmación de pago",
+          "recibo",
+          "pago",
+          "animación de check",
+          "transacción",
+          "pago fallido",
+          "pedido completado"
+        ]
+      },
+      "difficulty": "beginner",
+      "minIOS": "18.0",
+      "apis": [
+        "Shape",
+        "trim",
+        "ShareLink",
+        "UnevenRoundedRectangle",
+        "AccessibilityNotification"
+      ],
+      "origin": {
+        "kind": "original"
+      },
+      "path": "Components/Patterns/PaymentSuccessScreen/PaymentSuccessScreen.swift",
+      "preview": "Components/Patterns/PaymentSuccessScreen/PaymentSuccessScreen.webp",
+      "rawURL": "https://raw.githubusercontent.com/magnoscg/swiftui-blocks/HEAD/Components/Patterns/PaymentSuccessScreen/PaymentSuccessScreen.swift"
     },
     {
       "id": "permission-primer-screen",
