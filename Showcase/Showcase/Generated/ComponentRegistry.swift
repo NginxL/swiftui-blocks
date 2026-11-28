@@ -591,6 +591,15 @@ enum ComponentRegistry {
             demo: { AnyView(ContributionHeatmapDemo()) }
         ),
         ShowcaseEntry(
+            id: "funnel-chart",
+            title: "Funnel Chart",
+            category: "Charts",
+            summary: "A conversion funnel of animatable trapezoids with each stage's count and share, a drop chip between stages, and tap to highlight a stage.",
+            keywords: ["funnel chart", "conversion funnel", "sales funnel", "sign-up funnel", "drop-off", "conversion rate", "trapezoid", "pipeline", "gráfico de embudo", "embudo de conversión", "embudo de ventas", "embudo de registro", "abandono", "tasa de conversión", "trapecio", "etapas"],
+            minIOS: "18.0",
+            demo: { AnyView(FunnelChartDemo()) }
+        ),
+        ShowcaseEntry(
             id: "gauge-chart",
             title: "Gauge Chart",
             category: "Charts",

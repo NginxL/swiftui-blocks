@@ -23,6 +23,7 @@ struct ContrastingForegroundTests {
         ("FilterChipGroup", { FilterChipGroupContrastingForeground(background: $0).resolve(in: EnvironmentValues()) }),
         ("FloatingActionMenu", { FloatingActionMenuContrastingForeground(background: $0).resolve(in: EnvironmentValues()) }),
         ("FolderOpenCard", { FolderOpenCardContrastingForeground(background: $0).resolve(in: EnvironmentValues()) }),
+        ("FunnelChart", { FunnelChartContrastingForeground(background: $0).resolve(in: EnvironmentValues()) }),
         ("GooeyFloatingMenu", { GooeyFloatingMenuContrastingForeground(background: $0).resolve(in: EnvironmentValues()) }),
         ("HoldToConfirmButton", { HoldToConfirmButtonContrastingForeground(background: $0).resolve(in: EnvironmentValues()) }),
         ("KeyboardTrackingInputBar", { KeyboardTrackingInputBarContrastingForeground(background: $0).resolve(in: EnvironmentValues()) }),

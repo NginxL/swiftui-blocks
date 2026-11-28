@@ -119,6 +119,10 @@ on `main`.
 - Sleep Stages Chart, a hypnogram of one night with a block per stretch of
   Awake, REM, Core and Deep sleep joined by thin lines. Drag across it to read
   a stage with its times, and read the total of each stage in the legend below.
+- Funnel Chart, a conversion funnel whose stages narrow in proportion to their
+  values and show their count, their share of the first stage and the drop from
+  the one before. Tapping a stage highlights it, and the stages reshape
+  smoothly when the data changes.
 
 ### Changed
 
