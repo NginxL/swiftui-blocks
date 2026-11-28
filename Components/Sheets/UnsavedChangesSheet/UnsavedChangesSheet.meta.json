@@ -1,0 +1,25 @@
+{
+  "id": "unsaved-changes-sheet",
+  "name": "UnsavedChangesSheet",
+  "title": "Unsaved Changes Sheet",
+  "category": "Sheets",
+  "summary": "An editing sheet with Cancel and Save that will not swipe away with unsaved changes and asks before discarding them.",
+  "keywords": {
+    "en": ["unsaved changes", "discard changes", "edit sheet", "cancel save", "confirmation dialog", "dismiss", "draft", "form"],
+    "es": ["cambios sin guardar", "descartar cambios", "hoja de edición", "cancelar guardar", "diálogo de confirmación", "cerrar", "borrador", "formulario"]
+  },
+  "difficulty": "beginner",
+  "minIOS": "18.0",
+  "apis": ["sheet", "interactiveDismissDisabled", "confirmationDialog", "ToolbarItem", "dismiss"],
+  "origin": { "kind": "original" },
+  "previewSteps": [
+    "tap -x 120 -y 299",
+    "sleep 0.4",
+    "type ' Jr'",
+    "sleep 0.2",
+    "tap -x 59 -y 100",
+    "sleep 0.7",
+    "tap -x 130 -y 206",
+    "sleep 0.6"
+  ]
+}

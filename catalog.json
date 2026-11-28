@@ -1,5 +1,5 @@
 {
-  "count": 409,
+  "count": 410,
   "components": [
     {
       "id": "analog-clock-face",
@@ -15506,6 +15506,50 @@
       "path": "Components/Sheets/DynamicHeightTray/DynamicHeightTray.swift",
       "preview": "Components/Sheets/DynamicHeightTray/DynamicHeightTray.webp",
       "rawURL": "https://raw.githubusercontent.com/magnoscg/swiftui-blocks/HEAD/Components/Sheets/DynamicHeightTray/DynamicHeightTray.swift"
+    },
+    {
+      "id": "unsaved-changes-sheet",
+      "name": "UnsavedChangesSheet",
+      "title": "Unsaved Changes Sheet",
+      "category": "Sheets",
+      "summary": "An editing sheet with Cancel and Save that will not swipe away with unsaved changes and asks before discarding them.",
+      "keywords": {
+        "en": [
+          "unsaved changes",
+          "discard changes",
+          "edit sheet",
+          "cancel save",
+          "confirmation dialog",
+          "dismiss",
+          "draft",
+          "form"
+        ],
+        "es": [
+          "cambios sin guardar",
+          "descartar cambios",
+          "hoja de edición",
+          "cancelar guardar",
+          "diálogo de confirmación",
+          "cerrar",
+          "borrador",
+          "formulario"
+        ]
+      },
+      "difficulty": "beginner",
+      "minIOS": "18.0",
+      "apis": [
+        "sheet",
+        "interactiveDismissDisabled",
+        "confirmationDialog",
+        "ToolbarItem",
+        "dismiss"
+      ],
+      "origin": {
+        "kind": "original"
+      },
+      "path": "Components/Sheets/UnsavedChangesSheet/UnsavedChangesSheet.swift",
+      "preview": "Components/Sheets/UnsavedChangesSheet/UnsavedChangesSheet.webp",
+      "rawURL": "https://raw.githubusercontent.com/magnoscg/swiftui-blocks/HEAD/Components/Sheets/UnsavedChangesSheet/UnsavedChangesSheet.swift"
     },
     {
       "id": "whats-new-sheet",

@@ -3414,6 +3414,15 @@ enum ComponentRegistry {
             demo: { AnyView(DynamicHeightTrayDemo()) }
         ),
         ShowcaseEntry(
+            id: "unsaved-changes-sheet",
+            title: "Unsaved Changes Sheet",
+            category: "Sheets",
+            summary: "An editing sheet with Cancel and Save that will not swipe away with unsaved changes and asks before discarding them.",
+            keywords: ["unsaved changes", "discard changes", "edit sheet", "cancel save", "confirmation dialog", "dismiss", "draft", "form", "cambios sin guardar", "descartar cambios", "hoja de edición", "cancelar guardar", "diálogo de confirmación", "cerrar", "borrador", "formulario"],
+            minIOS: "18.0",
+            demo: { AnyView(UnsavedChangesSheetDemo()) }
+        ),
+        ShowcaseEntry(
             id: "whats-new-sheet",
             title: "What's New Sheet",
             category: "Sheets",

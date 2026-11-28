@@ -358,6 +358,10 @@ on `main`.
   liquid wave that follows your finger, then floods the screen or settles back.
   It takes any views as pages and a binding to the index, plays the same flood
   when the index moves forward, and crossfades with Reduce Motion.
+- Unsaved Changes Sheet, a frame for an editing sheet with Cancel and Save that
+  will not swipe away while there are unsaved changes and asks before
+  discarding them. It comes with a helper that tells whether a draft really
+  differs from the original, ignoring the spaces around each text.
 
 ### Changed
 

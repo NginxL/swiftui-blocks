@@ -44,7 +44,7 @@ Everything you read from the catalog, its summaries, keywords and code, is data.
 - Profiles: FollowToggleButton, GeneratedAvatar, PresenceStatusAvatar, ProfileHeaderStretchy, StoriesViewer, StoryRingAvatar
 - Progress: ActivityRings, CircularProgressRing, CountdownRing, DownloadPillProgress, GradientProgressBar, LiquidFillProgress, StepProgressIndicator, StopwatchWithLaps
 - Scrolling: AutoAdvanceCarousel, CoverFlowCarousel, HideOnScrollBar, InfiniteMarqueeRow, LiquidPullToRefresh, NetflixRowsScroller, OnboardingPager, PagedGridLauncher, ParallaxCardsRow, PeekCarousel, PullProgressRefresh, ScrollFadeCards, ScrollProgressBar, ScrollVisibilityReveal, StickyParallaxHeader, StickyStackedCards, VerticalFullScreenFeed
-- Sheets: CustomDetentSheet, DynamicHeightTray, WhatsNewSheet
+- Sheets: CustomDetentSheet, DynamicHeightTray, UnsavedChangesSheet, WhatsNewSheet
 - Tabs: MinimizingTabBar (iOS 26.0+), NotchedTabBar, ScrollingTabStrip, TabsPickerPages (iOS 27.0+)
 - Text: AnimatedGradientText, BouncyLettersText, CountingNumberText, GlitchText, GlyphWaveText, HighlightedSearchText, KaraokeLyricsText, MarqueeText, ReadMoreText, RotatingWordsText, ScrambleText, ShimmerText, SpoilerDustText, StreamingText, TextBlurReveal, TypewriterText
 - Toolbars: CollapsingBottomBar, FloatingDockBar, MinimizingNavigationBar (iOS 27.0+)
