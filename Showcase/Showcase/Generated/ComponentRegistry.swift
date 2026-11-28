@@ -3603,6 +3603,15 @@ enum ComponentRegistry {
             demo: { AnyView(KaraokeLyricsTextDemo()) }
         ),
         ShowcaseEntry(
+            id: "linkified-text",
+            title: "Linkified Text",
+            category: "Text",
+            summary: "Text that finds its mentions, hashtags and web addresses, colors them and reports each tap to a closure instead of opening the browser.",
+            keywords: ["mentions", "hashtags", "links", "detect urls", "tappable text", "attributed string", "social feed", "open url", "menciones", "hashtags", "enlaces", "detectar direcciones", "texto pulsable", "texto con atributos", "feed social", "abrir enlace"],
+            minIOS: "18.0",
+            demo: { AnyView(LinkifiedTextDemo()) }
+        ),
+        ShowcaseEntry(
             id: "marquee-text",
             title: "Marquee Text",
             category: "Text",

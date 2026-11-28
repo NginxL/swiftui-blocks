@@ -390,6 +390,9 @@ on `main`.
   dots like a departures board, with its own five by seven font. It can also
   stand still and centered, and with Reduce Motion it shows still pages that
   fade.
+- Linkified Text, a text that finds the mentions, hashtags and web addresses in
+  a string, colors each kind and tells a closure which one was tapped instead
+  of opening the browser.
 
 ### Changed
 

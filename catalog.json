@@ -1,5 +1,5 @@
 {
-  "count": 418,
+  "count": 419,
   "components": [
     {
       "id": "analog-clock-face",
@@ -16343,6 +16343,48 @@
       "path": "Components/Text/KaraokeLyricsText/KaraokeLyricsText.swift",
       "preview": "Components/Text/KaraokeLyricsText/KaraokeLyricsText.webp",
       "rawURL": "https://raw.githubusercontent.com/magnoscg/swiftui-blocks/HEAD/Components/Text/KaraokeLyricsText/KaraokeLyricsText.swift"
+    },
+    {
+      "id": "linkified-text",
+      "name": "LinkifiedText",
+      "title": "Linkified Text",
+      "category": "Text",
+      "summary": "Text that finds its mentions, hashtags and web addresses, colors them and reports each tap to a closure instead of opening the browser.",
+      "keywords": {
+        "en": [
+          "mentions",
+          "hashtags",
+          "links",
+          "detect urls",
+          "tappable text",
+          "attributed string",
+          "social feed",
+          "open url"
+        ],
+        "es": [
+          "menciones",
+          "hashtags",
+          "enlaces",
+          "detectar direcciones",
+          "texto pulsable",
+          "texto con atributos",
+          "feed social",
+          "abrir enlace"
+        ]
+      },
+      "difficulty": "beginner",
+      "minIOS": "18.0",
+      "apis": [
+        "AttributedString",
+        "OpenURLAction",
+        "EnvironmentValues.openURL"
+      ],
+      "origin": {
+        "kind": "original"
+      },
+      "path": "Components/Text/LinkifiedText/LinkifiedText.swift",
+      "preview": "Components/Text/LinkifiedText/LinkifiedText.webp",
+      "rawURL": "https://raw.githubusercontent.com/magnoscg/swiftui-blocks/HEAD/Components/Text/LinkifiedText/LinkifiedText.swift"
     },
     {
       "id": "marquee-text",
