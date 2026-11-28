@@ -3531,6 +3531,15 @@ enum ComponentRegistry {
             demo: { AnyView(BouncyLettersTextDemo()) }
         ),
         ShowcaseEntry(
+            id: "circular-text",
+            title: "Circular Text",
+            category: "Text",
+            summary: "Text laid around a circle like the lettering of a seal, each glyph spaced by its own width, reading over the top or along the bottom, and turning slowly if you want.",
+            keywords: ["circular text", "text on a circle", "curved text", "text on path", "seal", "badge", "stamp", "rotating text", "texto circular", "texto en círculo", "texto curvo", "sello", "insignia", "emblema", "texto que gira", "texto en arco"],
+            minIOS: "18.0",
+            demo: { AnyView(CircularTextDemo()) }
+        ),
+        ShowcaseEntry(
             id: "counting-number-text",
             title: "Counting Number Text",
             category: "Text",

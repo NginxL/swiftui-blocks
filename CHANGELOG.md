@@ -380,6 +380,9 @@ on `main`.
   margins around it and a close button, like an accessory pairing card. Present
   it with a binding and any content, or with a symbol, a title, a message and
   one or two buttons; drag it down, tap outside or close it to dismiss.
+- Circular Text, text laid around a circle like the lettering of a seal, each
+  letter spaced by its own width, reading over the top or along the bottom and
+  optionally turning slowly.
 
 ### Changed
 

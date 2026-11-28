@@ -1,5 +1,5 @@
 {
-  "count": 415,
+  "count": 416,
   "components": [
     {
       "id": "analog-clock-face",
@@ -16014,6 +16014,50 @@
       "path": "Components/Text/BouncyLettersText/BouncyLettersText.swift",
       "preview": "Components/Text/BouncyLettersText/BouncyLettersText.webp",
       "rawURL": "https://raw.githubusercontent.com/magnoscg/swiftui-blocks/HEAD/Components/Text/BouncyLettersText/BouncyLettersText.swift"
+    },
+    {
+      "id": "circular-text",
+      "name": "CircularText",
+      "title": "Circular Text",
+      "category": "Text",
+      "summary": "Text laid around a circle like the lettering of a seal, each glyph spaced by its own width, reading over the top or along the bottom, and turning slowly if you want.",
+      "keywords": {
+        "en": [
+          "circular text",
+          "text on a circle",
+          "curved text",
+          "text on path",
+          "seal",
+          "badge",
+          "stamp",
+          "rotating text"
+        ],
+        "es": [
+          "texto circular",
+          "texto en círculo",
+          "texto curvo",
+          "sello",
+          "insignia",
+          "emblema",
+          "texto que gira",
+          "texto en arco"
+        ]
+      },
+      "difficulty": "intermediate",
+      "minIOS": "18.0",
+      "apis": [
+        "TextRenderer",
+        "Text.Layout",
+        "GraphicsContext",
+        "Layout",
+        "TimelineView"
+      ],
+      "origin": {
+        "kind": "original"
+      },
+      "path": "Components/Text/CircularText/CircularText.swift",
+      "preview": "Components/Text/CircularText/CircularText.webp",
+      "rawURL": "https://raw.githubusercontent.com/magnoscg/swiftui-blocks/HEAD/Components/Text/CircularText/CircularText.swift"
     },
     {
       "id": "counting-number-text",
