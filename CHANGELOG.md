@@ -423,6 +423,10 @@ on `main`.
   button as a circle of its color while its content slides in. It has dots,
   Skip and a Get started button, takes white or black text from each color, and
   crossfades with Reduce Motion.
+- Pomodoro Timer Card, a focus timer that cycles through focus sessions, short
+  breaks and a long break, with a ring that empties, session dots and Start,
+  Pause and Skip buttons. It keeps time from end dates, so it stays right while
+  the app is away.
 
 ### Changed
 

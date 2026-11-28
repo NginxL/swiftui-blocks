@@ -1,5 +1,5 @@
 {
-  "count": 427,
+  "count": 428,
   "components": [
     {
       "id": "analog-clock-face",
@@ -14659,6 +14659,50 @@
       "path": "Components/Progress/LiquidFillProgress/LiquidFillProgress.swift",
       "preview": "Components/Progress/LiquidFillProgress/LiquidFillProgress.webp",
       "rawURL": "https://raw.githubusercontent.com/magnoscg/swiftui-blocks/HEAD/Components/Progress/LiquidFillProgress/LiquidFillProgress.swift"
+    },
+    {
+      "id": "pomodoro-timer-card",
+      "name": "PomodoroTimerCard",
+      "title": "Pomodoro Timer Card",
+      "category": "Progress",
+      "summary": "A focus timer card that cycles through focus sessions and breaks, with a ring that empties, session dots and Start, Pause and Skip buttons.",
+      "keywords": {
+        "en": [
+          "pomodoro",
+          "focus timer",
+          "timer",
+          "countdown",
+          "break",
+          "productivity",
+          "study timer",
+          "ring"
+        ],
+        "es": [
+          "pomodoro",
+          "temporizador de concentración",
+          "temporizador",
+          "cuenta atrás",
+          "descanso",
+          "productividad",
+          "estudio",
+          "anillo"
+        ]
+      },
+      "difficulty": "intermediate",
+      "minIOS": "18.0",
+      "apis": [
+        "TimelineView",
+        "keyframeAnimator",
+        "sensoryFeedback",
+        "AccessibilityNotification",
+        "task(id:)"
+      ],
+      "origin": {
+        "kind": "original"
+      },
+      "path": "Components/Progress/PomodoroTimerCard/PomodoroTimerCard.swift",
+      "preview": "Components/Progress/PomodoroTimerCard/PomodoroTimerCard.webp",
+      "rawURL": "https://raw.githubusercontent.com/magnoscg/swiftui-blocks/HEAD/Components/Progress/PomodoroTimerCard/PomodoroTimerCard.swift"
     },
     {
       "id": "step-progress-indicator",

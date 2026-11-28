@@ -48,6 +48,7 @@ struct ContrastingForegroundTests {
         ("NeumorphicControls", { NeumorphicControlsContrastingForeground(background: $0).resolve(in: EnvironmentValues()) }),
         ("PermissionPrimerScreen", { PermissionPrimerScreenContrastingForeground(background: $0).resolve(in: EnvironmentValues()) }),
         ("PodiumLeaderboard", { PodiumLeaderboardContrastingForeground(background: $0).resolve(in: EnvironmentValues()) }),
+        ("PomodoroTimerCard", { PomodoroTimerCardContrastingForeground(background: $0).resolve(in: EnvironmentValues()) }),
         ("PromptComposerBar", { PromptComposerBarContrastingForeground(background: $0).resolve(in: EnvironmentValues()) }),
         ("PulseRingButton", { PulseRingButtonContrastingForeground(background: $0).resolve(in: EnvironmentValues()) }),
         ("ScrollToTopButton", { ScrollToTopButtonContrastingForeground(background: $0).resolve(in: EnvironmentValues()) }),

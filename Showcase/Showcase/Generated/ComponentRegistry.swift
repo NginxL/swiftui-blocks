@@ -3225,6 +3225,15 @@ enum ComponentRegistry {
             demo: { AnyView(LiquidFillProgressDemo()) }
         ),
         ShowcaseEntry(
+            id: "pomodoro-timer-card",
+            title: "Pomodoro Timer Card",
+            category: "Progress",
+            summary: "A focus timer card that cycles through focus sessions and breaks, with a ring that empties, session dots and Start, Pause and Skip buttons.",
+            keywords: ["pomodoro", "focus timer", "timer", "countdown", "break", "productivity", "study timer", "ring", "pomodoro", "temporizador de concentración", "temporizador", "cuenta atrás", "descanso", "productividad", "estudio", "anillo"],
+            minIOS: "18.0",
+            demo: { AnyView(PomodoroTimerCardDemo()) }
+        ),
+        ShowcaseEntry(
             id: "step-progress-indicator",
             title: "Step Progress Indicator",
             category: "Progress",
