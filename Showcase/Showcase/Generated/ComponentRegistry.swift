@@ -963,6 +963,15 @@ enum ComponentRegistry {
             demo: { AnyView(FilterChipGroupDemo()) }
         ),
         ShowcaseEntry(
+            id: "histogram-range-slider",
+            title: "Histogram Range Slider",
+            category: "Controls",
+            summary: "A two-thumb range slider over a histogram that tints the bars in range and counts the results, like a price filter.",
+            keywords: ["histogram slider", "range slider", "price filter", "price histogram", "two thumbs", "min max", "distribution", "filter results", "slider con histograma", "slider de rango", "filtro de precio", "histograma de precios", "dos asas", "mínimo y máximo", "distribución", "filtrar resultados"],
+            minIOS: "18.0",
+            demo: { AnyView(HistogramRangeSliderDemo()) }
+        ),
+        ShowcaseEntry(
             id: "icon-switch-toggle-style",
             title: "Icon Switch Toggle Style",
             category: "Controls",

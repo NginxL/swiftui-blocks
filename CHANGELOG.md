@@ -189,6 +189,10 @@ on `main`.
 - Seat Selection Map, a cinema seat map with a curved screen, aisles and row
   letters, where taken seats are crossed out, chosen seats bounce up to a
   limit, and a bar lists them with their total.
+- Histogram Range Slider, a two-thumb range slider over a histogram of how many
+  items fall at each value, like a shop's price filter. The bars in range take
+  the tint, a caption counts the results, and the track takes taps as well as
+  drags.
 
 ### Changed
 
