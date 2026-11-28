@@ -1,5 +1,5 @@
 {
-  "count": 413,
+  "count": 414,
   "components": [
     {
       "id": "analog-clock-face",
@@ -15551,6 +15551,53 @@
       "path": "Components/Sheets/DynamicHeightTray/DynamicHeightTray.swift",
       "preview": "Components/Sheets/DynamicHeightTray/DynamicHeightTray.webp",
       "rawURL": "https://raw.githubusercontent.com/magnoscg/swiftui-blocks/HEAD/Components/Sheets/DynamicHeightTray/DynamicHeightTray.swift"
+    },
+    {
+      "id": "filter-options-sheet",
+      "name": "FilterOptionsSheet",
+      "title": "Filter Options Sheet",
+      "category": "Sheets",
+      "summary": "A shopping filter sheet with a sort order, category chips, a minimum rating and switches, a Reset button and a pinned button whose result count rolls as the filters change.",
+      "keywords": {
+        "en": [
+          "filter",
+          "filter sheet",
+          "sort",
+          "shopping",
+          "chips",
+          "rating",
+          "results count",
+          "reset",
+          "bottom sheet"
+        ],
+        "es": [
+          "filtro",
+          "hoja de filtros",
+          "ordenar",
+          "tienda",
+          "chips",
+          "valoración",
+          "número de resultados",
+          "restablecer",
+          "hoja inferior"
+        ]
+      },
+      "difficulty": "intermediate",
+      "minIOS": "18.0",
+      "apis": [
+        "presentationDetents",
+        "Form",
+        "Layout",
+        "contentTransition",
+        "AccessibilityNotification",
+        "accessibilityAdjustableAction"
+      ],
+      "origin": {
+        "kind": "original"
+      },
+      "path": "Components/Sheets/FilterOptionsSheet/FilterOptionsSheet.swift",
+      "preview": "Components/Sheets/FilterOptionsSheet/FilterOptionsSheet.webp",
+      "rawURL": "https://raw.githubusercontent.com/magnoscg/swiftui-blocks/HEAD/Components/Sheets/FilterOptionsSheet/FilterOptionsSheet.swift"
     },
     {
       "id": "unsaved-changes-sheet",

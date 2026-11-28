@@ -372,6 +372,10 @@ on `main`.
 - Action Sheet Menu, a custom action sheet with a binding: rows with symbols
   and subtitles, one of them destructive or disabled, and a Cancel button under
   them. It slides up over a dimmed backdrop and closes with a drag down.
+- Filter Options Sheet, a shopping filter sheet with a sort order, category
+  chips, a minimum rating and switches. It edits a draft, shows the live number
+  of results in a pinned button that rolls as the filters change, and applies
+  only when that button is tapped.
 
 ### Changed
 

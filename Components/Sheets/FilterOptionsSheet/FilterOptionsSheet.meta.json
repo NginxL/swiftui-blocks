@@ -1,0 +1,57 @@
+{
+  "id": "filter-options-sheet",
+  "name": "FilterOptionsSheet",
+  "title": "Filter Options Sheet",
+  "category": "Sheets",
+  "summary": "A shopping filter sheet with a sort order, category chips, a minimum rating and switches, a Reset button and a pinned button whose result count rolls as the filters change.",
+  "keywords": {
+    "en": [
+      "filter",
+      "filter sheet",
+      "sort",
+      "shopping",
+      "chips",
+      "rating",
+      "results count",
+      "reset",
+      "bottom sheet"
+    ],
+    "es": [
+      "filtro",
+      "hoja de filtros",
+      "ordenar",
+      "tienda",
+      "chips",
+      "valoración",
+      "número de resultados",
+      "restablecer",
+      "hoja inferior"
+    ]
+  },
+  "difficulty": "intermediate",
+  "minIOS": "18.0",
+  "apis": [
+    "presentationDetents",
+    "Form",
+    "Layout",
+    "contentTransition",
+    "AccessibilityNotification",
+    "accessibilityAdjustableAction"
+  ],
+  "origin": {
+    "kind": "original"
+  },
+  "previewSteps": [
+    "sleep 0.5",
+    "tap -x 320 -y 194",
+    "sleep 0.9",
+    "tap -x 71 -y 473",
+    "sleep 0.6",
+    "tap -x 165 -y 473",
+    "sleep 0.6",
+    "tap -x 179 -y 647",
+    "sleep 0.8",
+    "tap -x 201 -y 802",
+    "sleep 1.4"
+  ]
+}

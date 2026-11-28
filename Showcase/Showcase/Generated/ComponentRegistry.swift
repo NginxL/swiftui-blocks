@@ -3423,6 +3423,15 @@ enum ComponentRegistry {
             demo: { AnyView(DynamicHeightTrayDemo()) }
         ),
         ShowcaseEntry(
+            id: "filter-options-sheet",
+            title: "Filter Options Sheet",
+            category: "Sheets",
+            summary: "A shopping filter sheet with a sort order, category chips, a minimum rating and switches, a Reset button and a pinned button whose result count rolls as the filters change.",
+            keywords: ["filter", "filter sheet", "sort", "shopping", "chips", "rating", "results count", "reset", "bottom sheet", "filtro", "hoja de filtros", "ordenar", "tienda", "chips", "valoración", "número de resultados", "restablecer", "hoja inferior"],
+            minIOS: "18.0",
+            demo: { AnyView(FilterOptionsSheetDemo()) }
+        ),
+        ShowcaseEntry(
             id: "unsaved-changes-sheet",
             title: "Unsaved Changes Sheet",
             category: "Sheets",
