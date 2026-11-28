@@ -248,6 +248,9 @@ on `main`.
   height, keeping every aspect ratio and scaling the row to span the width,
   like the grid of a photo library. Panoramas get a row of their own, and the
   last row keeps its height instead of stretching.
+- TOTP Code Row, an authenticator row that computes a real time-based one-time
+  code from a secret with CryptoKit. A ring empties over the thirty seconds the
+  code lasts, turns red and pulses at the end, and a tap copies the code.
 
 ### Changed
 

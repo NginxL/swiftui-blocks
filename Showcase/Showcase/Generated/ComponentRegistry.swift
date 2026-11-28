@@ -2283,6 +2283,15 @@ enum ComponentRegistry {
             }
         ),
         ShowcaseEntry(
+            id: "totp-code-row",
+            title: "TOTP Code Row",
+            category: "Lists",
+            summary: "An authenticator row that computes a real time-based one-time code from a secret, with a ring that empties as it expires, a red pulse at the end and a tap to copy.",
+            keywords: ["totp", "one-time password", "authenticator", "two-factor", "2fa code", "verification code", "countdown ring", "copy code", "totp", "contraseña de un solo uso", "autenticador", "doble factor", "código 2fa", "código de verificación", "anillo de cuenta atrás", "copiar código"],
+            minIOS: "18.0",
+            demo: { AnyView(TOTPCodeRowDemo()) }
+        ),
+        ShowcaseEntry(
             id: "todo-checklist",
             title: "Todo Checklist",
             category: "Lists",

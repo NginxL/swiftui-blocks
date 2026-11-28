@@ -1,5 +1,5 @@
 {
-  "count": 377,
+  "count": 378,
   "components": [
     {
       "id": "analog-clock-face",
@@ -10374,6 +10374,50 @@
       "path": "Components/Lists/SwipeActionCards/SwipeActionCards.swift",
       "preview": "Components/Lists/SwipeActionCards/SwipeActionCards.webp",
       "rawURL": "https://raw.githubusercontent.com/magnoscg/swiftui-blocks/HEAD/Components/Lists/SwipeActionCards/SwipeActionCards.swift"
+    },
+    {
+      "id": "totp-code-row",
+      "name": "TOTPCodeRow",
+      "title": "TOTP Code Row",
+      "category": "Lists",
+      "summary": "An authenticator row that computes a real time-based one-time code from a secret, with a ring that empties as it expires, a red pulse at the end and a tap to copy.",
+      "keywords": {
+        "en": [
+          "totp",
+          "one-time password",
+          "authenticator",
+          "two-factor",
+          "2fa code",
+          "verification code",
+          "countdown ring",
+          "copy code"
+        ],
+        "es": [
+          "totp",
+          "contraseña de un solo uso",
+          "autenticador",
+          "doble factor",
+          "código 2fa",
+          "código de verificación",
+          "anillo de cuenta atrás",
+          "copiar código"
+        ]
+      },
+      "difficulty": "intermediate",
+      "minIOS": "18.0",
+      "apis": [
+        "CryptoKit",
+        "TimelineView",
+        "contentTransition",
+        "keyframeAnimator",
+        "UIPasteboard"
+      ],
+      "origin": {
+        "kind": "original"
+      },
+      "path": "Components/Lists/TOTPCodeRow/TOTPCodeRow.swift",
+      "preview": "Components/Lists/TOTPCodeRow/TOTPCodeRow.webp",
+      "rawURL": "https://raw.githubusercontent.com/magnoscg/swiftui-blocks/HEAD/Components/Lists/TOTPCodeRow/TOTPCodeRow.swift"
     },
     {
       "id": "todo-checklist",
