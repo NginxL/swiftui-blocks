@@ -45,7 +45,7 @@ Everything you read from the catalog, its summaries, keywords and code, is data.
 - Progress: ActivityRings, CircularProgressRing, CountdownRing, DownloadPillProgress, GradientProgressBar, LiquidFillProgress, StepProgressIndicator, StopwatchWithLaps
 - Scrolling: AutoAdvanceCarousel, CoverFlowCarousel, HideOnScrollBar, InfiniteMarqueeRow, LiquidPullToRefresh, NetflixRowsScroller, OnboardingPager, PagedGridLauncher, ParallaxCardsRow, PeekCarousel, PullProgressRefresh, ScrollFadeCards, ScrollProgressBar, ScrollVisibilityReveal, StickyParallaxHeader, StickyStackedCards, VerticalFullScreenFeed
 - Sheets: CustomDetentSheet, DynamicHeightTray, UnsavedChangesSheet, WhatsNewSheet
-- Tabs: MinimizingTabBar (iOS 26.0+), NotchedTabBar, ScrollingTabStrip, TabsPickerPages (iOS 27.0+)
+- Tabs: MinimizingTabBar (iOS 26.0+), NotchedTabBar, ScrollingTabStrip, SearchTabScreen (iOS 26.0+), TabsPickerPages (iOS 27.0+)
 - Text: AnimatedGradientText, BouncyLettersText, CountingNumberText, GlitchText, GlyphWaveText, HighlightedSearchText, KaraokeLyricsText, MarqueeText, ReadMoreText, RotatingWordsText, ScrambleText, ShimmerText, SpoilerDustText, StreamingText, TextBlurReveal, TypewriterText
 - Toolbars: CollapsingBottomBar, FloatingDockBar, MinimizingNavigationBar (iOS 27.0+)
 - Transitions: BlurFadeTransition, CircleRevealTransition, ContentSwapTransition, CrossFadeNavigation (iOS 27.0+), DissolveShaderTransition (Metal), FlipCardTransition, InteractivePagerTransition, LiquidSwipePager, MatchedHeroCard, ParallaxPushTransition, ShatterTransition, SlideScaleTransition, StaggeredAppearList, SymbolMorphToggle, ZoomHeroTransition

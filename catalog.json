@@ -1,5 +1,5 @@
 {
-  "count": 410,
+  "count": 411,
   "components": [
     {
       "id": "analog-clock-face",
@@ -15713,6 +15713,52 @@
       "path": "Components/Tabs/ScrollingTabStrip/ScrollingTabStrip.swift",
       "preview": "Components/Tabs/ScrollingTabStrip/ScrollingTabStrip.webp",
       "rawURL": "https://raw.githubusercontent.com/magnoscg/swiftui-blocks/HEAD/Components/Tabs/ScrollingTabStrip/ScrollingTabStrip.swift"
+    },
+    {
+      "id": "search-tab-screen",
+      "name": "SearchTabScreen",
+      "title": "Search Tab Screen",
+      "category": "Tabs",
+      "summary": "A tab view with a search tab set apart by the system that filters a list ignoring case and accents, and remembers recent searches.",
+      "keywords": {
+        "en": [
+          "search tab",
+          "tab bar",
+          "search",
+          "recent searches",
+          "filter list",
+          "searchable",
+          "liquid glass",
+          "tabs"
+        ],
+        "es": [
+          "pestaña de búsqueda",
+          "barra de pestañas",
+          "búsqueda",
+          "búsquedas recientes",
+          "filtrar lista",
+          "buscador",
+          "cristal líquido",
+          "pestañas"
+        ]
+      },
+      "difficulty": "beginner",
+      "minIOS": "26.0",
+      "apis": [
+        "TabView",
+        "Tab",
+        "TabRole",
+        "searchable",
+        "tabViewSearchActivation",
+        "NavigationStack",
+        "ContentUnavailableView"
+      ],
+      "origin": {
+        "kind": "original"
+      },
+      "path": "Components/Tabs/SearchTabScreen/SearchTabScreen.swift",
+      "preview": "Components/Tabs/SearchTabScreen/SearchTabScreen.webp",
+      "rawURL": "https://raw.githubusercontent.com/magnoscg/swiftui-blocks/HEAD/Components/Tabs/SearchTabScreen/SearchTabScreen.swift"
     },
     {
       "id": "tabs-picker-pages",

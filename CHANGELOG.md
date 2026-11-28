@@ -362,6 +362,9 @@ on `main`.
   will not swipe away while there are unsaved changes and asks before
   discarding them. It comes with a helper that tells whether a draft really
   differs from the original, ignoring the spaces around each text.
+- Search Tab Screen, a tab view with the system's search tab that filters a
+  list ignoring case and accents and remembers recent searches. Its tabs are
+  data and a picked result pushes its own detail.
 
 ### Changed
 

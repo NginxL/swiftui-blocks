@@ -3462,6 +3462,18 @@ enum ComponentRegistry {
             demo: { AnyView(ScrollingTabStripDemo()) }
         ),
         ShowcaseEntry(
+            id: "search-tab-screen",
+            title: "Search Tab Screen",
+            category: "Tabs",
+            summary: "A tab view with a search tab set apart by the system that filters a list ignoring case and accents, and remembers recent searches.",
+            keywords: ["search tab", "tab bar", "search", "recent searches", "filter list", "searchable", "liquid glass", "tabs", "pestaña de búsqueda", "barra de pestañas", "búsqueda", "búsquedas recientes", "filtrar lista", "buscador", "cristal líquido", "pestañas"],
+            minIOS: "26.0",
+            demo: {
+                guard #available(iOS 26.0, *) else { return nil }
+                return AnyView(SearchTabScreenDemo())
+            }
+        ),
+        ShowcaseEntry(
             id: "tabs-picker-pages",
             title: "Tabs Picker Pages",
             category: "Tabs",
