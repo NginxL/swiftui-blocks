@@ -1,5 +1,5 @@
 {
-  "count": 426,
+  "count": 427,
   "components": [
     {
       "id": "analog-clock-face",
@@ -14783,6 +14783,52 @@
       "path": "Components/Scrolling/AutoAdvanceCarousel/AutoAdvanceCarousel.swift",
       "preview": "Components/Scrolling/AutoAdvanceCarousel/AutoAdvanceCarousel.webp",
       "rawURL": "https://raw.githubusercontent.com/magnoscg/swiftui-blocks/HEAD/Components/Scrolling/AutoAdvanceCarousel/AutoAdvanceCarousel.swift"
+    },
+    {
+      "id": "circle-expand-onboarding",
+      "name": "CircleExpandOnboarding",
+      "title": "Circle Expand Onboarding",
+      "category": "Scrolling",
+      "summary": "An onboarding where each page grows out of the Next button as a circle of its color, with dots, Skip and a Get started button.",
+      "keywords": {
+        "en": [
+          "onboarding",
+          "circle reveal",
+          "expanding circle",
+          "welcome screens",
+          "walkthrough",
+          "concentric",
+          "page transition",
+          "first launch"
+        ],
+        "es": [
+          "onboarding",
+          "círculo que crece",
+          "revelado circular",
+          "pantallas de bienvenida",
+          "recorrido",
+          "concéntrico",
+          "transición de página",
+          "primer inicio"
+        ]
+      },
+      "difficulty": "intermediate",
+      "minIOS": "18.0",
+      "apis": [
+        "mask",
+        "withAnimation(_:completionCriteria:_:completion:)",
+        "GeometryReader",
+        "ScaledMetric",
+        "AccessibilityNotification"
+      ],
+      "origin": {
+        "kind": "inspired",
+        "credit": "Concentric Onboarding by Exyte",
+        "url": "https://github.com/exyte/ConcentricOnboarding"
+      },
+      "path": "Components/Scrolling/CircleExpandOnboarding/CircleExpandOnboarding.swift",
+      "preview": "Components/Scrolling/CircleExpandOnboarding/CircleExpandOnboarding.webp",
+      "rawURL": "https://raw.githubusercontent.com/magnoscg/swiftui-blocks/HEAD/Components/Scrolling/CircleExpandOnboarding/CircleExpandOnboarding.swift"
     },
     {
       "id": "cover-flow-carousel",

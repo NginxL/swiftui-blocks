@@ -3252,6 +3252,15 @@ enum ComponentRegistry {
             demo: { AnyView(AutoAdvanceCarouselDemo()) }
         ),
         ShowcaseEntry(
+            id: "circle-expand-onboarding",
+            title: "Circle Expand Onboarding",
+            category: "Scrolling",
+            summary: "An onboarding where each page grows out of the Next button as a circle of its color, with dots, Skip and a Get started button.",
+            keywords: ["onboarding", "circle reveal", "expanding circle", "welcome screens", "walkthrough", "concentric", "page transition", "first launch", "onboarding", "círculo que crece", "revelado circular", "pantallas de bienvenida", "recorrido", "concéntrico", "transición de página", "primer inicio"],
+            minIOS: "18.0",
+            demo: { AnyView(CircleExpandOnboardingDemo()) }
+        ),
+        ShowcaseEntry(
             id: "cover-flow-carousel",
             title: "Cover Flow Carousel",
             category: "Scrolling",

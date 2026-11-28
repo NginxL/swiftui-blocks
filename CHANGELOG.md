@@ -419,6 +419,10 @@ on `main`.
 - Scroll Tilt Hero, a landing hero whose device-like card starts tilted back in
   3D and turns to face the viewer as the page scrolls. It follows the scroll
   both ways, and with Reduce Motion the card stays flat.
+- Circle Expand Onboarding, an onboarding where each page grows out of the Next
+  button as a circle of its color while its content slides in. It has dots,
+  Skip and a Get started button, takes white or black text from each color, and
+  crossfades with Reduce Motion.
 
 ### Changed
 
