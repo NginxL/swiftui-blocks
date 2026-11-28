@@ -255,6 +255,30 @@
         }
       }
     },
+    "^[%lld marked day](inflect: true)": {
+      "comment": "English on purpose. Only the demo of Onboarding Pager is translated, and this keeps the plural of a demo that is not, where the app runs in Spanish.",
+      "extractionState": "manual",
+      "localizations": {
+        "es": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld marked day"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld marked days"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
     "^[%lld message](inflect: true)": {
       "comment": "English on purpose. Only the demo of Onboarding Pager is translated, and this keeps the plural of a demo that is not, where the app runs in Spanish.",
       "extractionState": "manual",

@@ -107,6 +107,9 @@ on `main`.
 - Interactive Dot Grid Background, a grid of dots that parts around the finger
   like a lens, glows in an accent color and springs back on release. A tap
   sends a ripple across it, and at rest a slow wave of light keeps it alive.
+- Year Overview Calendar, a year at a glance in twelve small month grids, with
+  today circled and dots on marked days. Tapping a month zooms it into a full
+  month view and back, following the calendar of the environment.
 
 ### Changed
 

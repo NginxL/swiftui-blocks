@@ -465,6 +465,15 @@ enum ComponentRegistry {
             demo: { AnyView(StreakCalendarDemo()) }
         ),
         ShowcaseEntry(
+            id: "year-overview-calendar",
+            title: "Year Overview Calendar",
+            category: "Calendars",
+            summary: "Twelve small month grids of a year with today circled and dots on marked days, where tapping a month zooms it into a full month view.",
+            keywords: ["year calendar", "year view", "twelve months", "month grid", "marked days", "zoom transition", "matched geometry", "activity log", "calendario anual", "vista del año", "doce meses", "cuadrícula del mes", "días marcados", "transición con zoom", "geometría emparejada", "registro de actividad"],
+            minIOS: "18.0",
+            demo: { AnyView(YearOverviewCalendarDemo()) }
+        ),
+        ShowcaseEntry(
             id: "avatar-stack",
             title: "Avatar Stack",
             category: "Cards",

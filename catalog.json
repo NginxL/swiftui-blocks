@@ -1,5 +1,5 @@
 {
-  "count": 338,
+  "count": 339,
   "components": [
     {
       "id": "analog-clock-face",
@@ -2118,6 +2118,49 @@
       "path": "Components/Calendars/StreakCalendar/StreakCalendar.swift",
       "preview": "Components/Calendars/StreakCalendar/StreakCalendar.webp",
       "rawURL": "https://raw.githubusercontent.com/magnoscg/swiftui-blocks/HEAD/Components/Calendars/StreakCalendar/StreakCalendar.swift"
+    },
+    {
+      "id": "year-overview-calendar",
+      "name": "YearOverviewCalendar",
+      "title": "Year Overview Calendar",
+      "category": "Calendars",
+      "summary": "Twelve small month grids of a year with today circled and dots on marked days, where tapping a month zooms it into a full month view.",
+      "keywords": {
+        "en": [
+          "year calendar",
+          "year view",
+          "twelve months",
+          "month grid",
+          "marked days",
+          "zoom transition",
+          "matched geometry",
+          "activity log"
+        ],
+        "es": [
+          "calendario anual",
+          "vista del año",
+          "doce meses",
+          "cuadrícula del mes",
+          "días marcados",
+          "transición con zoom",
+          "geometría emparejada",
+          "registro de actividad"
+        ]
+      },
+      "difficulty": "intermediate",
+      "minIOS": "18.0",
+      "apis": [
+        "matchedGeometryEffect",
+        "Calendar",
+        "Date.FormatStyle",
+        "ScaledMetric"
+      ],
+      "origin": {
+        "kind": "original"
+      },
+      "path": "Components/Calendars/YearOverviewCalendar/YearOverviewCalendar.swift",
+      "preview": "Components/Calendars/YearOverviewCalendar/YearOverviewCalendar.webp",
+      "rawURL": "https://raw.githubusercontent.com/magnoscg/swiftui-blocks/HEAD/Components/Calendars/YearOverviewCalendar/YearOverviewCalendar.swift"
     },
     {
       "id": "avatar-stack",

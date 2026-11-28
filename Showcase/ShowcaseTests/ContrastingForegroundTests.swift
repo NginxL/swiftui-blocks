@@ -46,6 +46,7 @@ struct ContrastingForegroundTests {
         ("VerticalFillSlider", { VerticalFillSliderContrastingForeground(background: $0).resolve(in: EnvironmentValues()) }),
         ("VerticalTimeline", { VerticalTimelineContrastingForeground(background: $0).resolve(in: EnvironmentValues()) }),
         ("WeekdaySegmentedPicker", { WeekdaySegmentedPickerContrastingForeground(background: $0).resolve(in: EnvironmentValues()) }),
+        ("YearOverviewCalendar", { YearOverviewCalendarContrastingForeground(background: $0).resolve(in: EnvironmentValues()) }),
     ]
 
     @Test(arguments: styles.indices)
