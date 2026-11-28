@@ -1,5 +1,5 @@
 {
-  "count": 387,
+  "count": 388,
   "components": [
     {
       "id": "analog-clock-face",
@@ -10255,6 +10255,50 @@
       "path": "Components/Lists/LoadMoreFooter/LoadMoreFooter.swift",
       "preview": "Components/Lists/LoadMoreFooter/LoadMoreFooter.webp",
       "rawURL": "https://raw.githubusercontent.com/magnoscg/swiftui-blocks/HEAD/Components/Lists/LoadMoreFooter/LoadMoreFooter.swift"
+    },
+    {
+      "id": "podium-leaderboard",
+      "name": "PodiumLeaderboard",
+      "title": "Podium Leaderboard",
+      "category": "Lists",
+      "summary": "A leaderboard whose top three rise on a podium with a crown for the first, and the rest follow as ranked rows that reorder with a spring as scores roll.",
+      "keywords": {
+        "en": [
+          "leaderboard",
+          "podium",
+          "ranking",
+          "top three",
+          "scoreboard",
+          "high scores",
+          "league table",
+          "gamification"
+        ],
+        "es": [
+          "clasificación",
+          "podio",
+          "ranking",
+          "los tres primeros",
+          "marcador",
+          "puntuaciones",
+          "tabla de liga",
+          "gamificación"
+        ]
+      },
+      "difficulty": "intermediate",
+      "minIOS": "18.0",
+      "apis": [
+        "matchedGeometryEffect",
+        "contentTransition",
+        "UnevenRoundedRectangle",
+        "ScaledMetric",
+        "accessibilitySortPriority"
+      ],
+      "origin": {
+        "kind": "original"
+      },
+      "path": "Components/Lists/PodiumLeaderboard/PodiumLeaderboard.swift",
+      "preview": "Components/Lists/PodiumLeaderboard/PodiumLeaderboard.webp",
+      "rawURL": "https://raw.githubusercontent.com/magnoscg/swiftui-blocks/HEAD/Components/Lists/PodiumLeaderboard/PodiumLeaderboard.swift"
     },
     {
       "id": "reorderable-card-list",

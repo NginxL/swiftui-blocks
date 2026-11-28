@@ -2247,6 +2247,15 @@ enum ComponentRegistry {
             demo: { AnyView(LoadMoreFooterDemo()) }
         ),
         ShowcaseEntry(
+            id: "podium-leaderboard",
+            title: "Podium Leaderboard",
+            category: "Lists",
+            summary: "A leaderboard whose top three rise on a podium with a crown for the first, and the rest follow as ranked rows that reorder with a spring as scores roll.",
+            keywords: ["leaderboard", "podium", "ranking", "top three", "scoreboard", "high scores", "league table", "gamification", "clasificación", "podio", "ranking", "los tres primeros", "marcador", "puntuaciones", "tabla de liga", "gamificación"],
+            minIOS: "18.0",
+            demo: { AnyView(PodiumLeaderboardDemo()) }
+        ),
+        ShowcaseEntry(
             id: "reorderable-card-list",
             title: "Reorderable Card List",
             category: "Lists",

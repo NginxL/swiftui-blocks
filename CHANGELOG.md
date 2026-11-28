@@ -280,6 +280,10 @@ on `main`.
 - Card Fan Hand, a hand of cards fanned along an arc by a custom Layout. Touch
   a card to lift it, slide to move along the hand, and drag it up to play it
   while the rest close the gap.
+- Podium Leaderboard, a leaderboard whose top three rise onto a podium with a
+  crown for the first, while the rest follow as ranked rows. When scores
+  change, places swap with a spring, scores roll and the current player's row
+  stays highlighted.
 
 ### Changed
 
