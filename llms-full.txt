@@ -66090,9 +66090,10 @@ import SwiftUI
 /// The background extension effect fills the safe area next to a view with mirrored, blurred copies
 /// of it, but the content of a scroll view has no safe area. So the scroll view reaches under the top
 /// bars and gives that room back to the hero as safe area, where the effect draws the artwork's
-/// reflection behind the navigation bar. The title area sits on a dark scrim at the foot of the
-/// artwork and is drawn in white unless it sets its own style. VoiceOver reads the title as a header
-/// and skips the artwork, which is decoration.
+/// reflection behind the navigation bar. A copy of the artwork with the effect shows over a plain one
+/// only while the artwork extends. The title area sits on a dark scrim at the foot of the artwork and
+/// is drawn in white unless it sets its own style. VoiceOver reads the title as a header and skips the
+/// artwork, which is decoration.
 @available(iOS 26, *)
 struct BackgroundExtensionHero<Artwork: View, Title: View, Content: View>: View {
     /// The least height of the artwork, in points, below the bars. It grows when a large text size needs more room for the title.
@@ -66100,6 +66101,8 @@ struct BackgroundExtensionHero<Artwork: View, Title: View, Content: View>: View 
     /// Whether the artwork extends under the bars. When `false`, the bars sit over the background and the artwork starts below them.
     var isExtended = true
     /// The picture of the hero, drawn edge to edge and clipped to the hero's frame.
+    ///
+    /// It is built twice, once plain and once with the effect, so two copies of any state or image load it holds run side by side.
     @ViewBuilder let artwork: () -> Artwork
     /// The text over the foot of the artwork, such as a name and a subtitle.
     @ViewBuilder let title: () -> Title
@@ -66141,11 +66144,19 @@ struct BackgroundExtensionHero<Artwork: View, Title: View, Content: View>: View 
             .accessibilityAddTraits(.isHeader)
             .frame(maxWidth: .infinity, minHeight: height, alignment: .bottom)
             .background {
-                artwork()
-                    .frame(maxWidth: .infinity, maxHeight: .infinity)
-                    .clipped()
-                    .backgroundExtensionEffect(isEnabled: isExtended)
-                    .accessibilityHidden(true)
+                // The effect stays on under an opacity, because iOS 26 does not draw it when `isEnabled` turns on later.
+                ZStack {
+                    artwork()
+                        .frame(maxWidth: .infinity, maxHeight: .infinity)
+                        .clipped()
+
+                    artwork()
+                        .frame(maxWidth: .infinity, maxHeight: .infinity)
+                        .clipped()
+                        .backgroundExtensionEffect()
+                        .opacity(isExtended ? 1 : 0)
+                }
+                .accessibilityHidden(true)
             }
     }
 }
