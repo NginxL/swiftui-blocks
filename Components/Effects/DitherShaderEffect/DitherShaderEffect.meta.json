@@ -1,0 +1,15 @@
+{
+  "id": "dither-shader-effect",
+  "name": "DitherShaderEffect",
+  "title": "Dither Shader Effect",
+  "category": "Effects",
+  "summary": "A view modifier that draws a view through an ordered Bayer dither, in a one-bit pair of colors or a few levels per channel, with chunky dots and a slow shimmer, drawn by a Metal shader.",
+  "keywords": {
+    "en": ["dither", "bayer", "one bit", "retro", "pixel art", "shader", "metal", "halftone", "posterize"],
+    "es": ["tramado", "dither", "bayer", "un bit", "retro", "pixel art", "shader", "metal", "posterizar"]
+  },
+  "difficulty": "advanced",
+  "minIOS": "18.0",
+  "apis": ["ShaderLibrary", "layerEffect", "TimelineView", "Animatable", "visualEffect"],
+  "origin": { "kind": "original" }
+}

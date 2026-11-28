@@ -170,6 +170,11 @@ on `main`.
   Slide toward the leading side to drop the recording in a bin, slide up to
   lock it hands-free with stop, delete and send, or let go to send it as a
   waveform message.
+- Dither Shader Effect, a view modifier that draws any view through an ordered
+  Bayer dither in a Metal shader, as one-bit pairs like black and white or
+  amber terminal, or a few levels per channel. It has chunky dots, an amount
+  that animates in and out, and an optional slow shimmer that stands still
+  under Reduce Motion.
 
 ### Changed
 

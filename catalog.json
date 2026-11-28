@@ -1,5 +1,5 @@
 {
-  "count": 356,
+  "count": 357,
   "components": [
     {
       "id": "analog-clock-face",
@@ -5431,6 +5431,54 @@
       "path": "Components/Effects/ConfettiBurst/ConfettiBurst.swift",
       "preview": "Components/Effects/ConfettiBurst/ConfettiBurst.webp",
       "rawURL": "https://raw.githubusercontent.com/magnoscg/swiftui-blocks/HEAD/Components/Effects/ConfettiBurst/ConfettiBurst.swift"
+    },
+    {
+      "id": "dither-shader-effect",
+      "name": "DitherShaderEffect",
+      "title": "Dither Shader Effect",
+      "category": "Effects",
+      "summary": "A view modifier that draws a view through an ordered Bayer dither, in a one-bit pair of colors or a few levels per channel, with chunky dots and a slow shimmer, drawn by a Metal shader.",
+      "keywords": {
+        "en": [
+          "dither",
+          "bayer",
+          "one bit",
+          "retro",
+          "pixel art",
+          "shader",
+          "metal",
+          "halftone",
+          "posterize"
+        ],
+        "es": [
+          "tramado",
+          "dither",
+          "bayer",
+          "un bit",
+          "retro",
+          "pixel art",
+          "shader",
+          "metal",
+          "posterizar"
+        ]
+      },
+      "difficulty": "advanced",
+      "minIOS": "18.0",
+      "apis": [
+        "ShaderLibrary",
+        "layerEffect",
+        "TimelineView",
+        "Animatable",
+        "visualEffect"
+      ],
+      "origin": {
+        "kind": "original"
+      },
+      "path": "Components/Effects/DitherShaderEffect/DitherShaderEffect.swift",
+      "preview": "Components/Effects/DitherShaderEffect/DitherShaderEffect.webp",
+      "shader": "Components/Effects/DitherShaderEffect/DitherShaderEffect.metal",
+      "rawURL": "https://raw.githubusercontent.com/magnoscg/swiftui-blocks/HEAD/Components/Effects/DitherShaderEffect/DitherShaderEffect.swift",
+      "shaderRawURL": "https://raw.githubusercontent.com/magnoscg/swiftui-blocks/HEAD/Components/Effects/DitherShaderEffect/DitherShaderEffect.metal"
     },
     {
       "id": "fireworks-burst",

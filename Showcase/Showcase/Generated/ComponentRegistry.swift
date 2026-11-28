@@ -1173,6 +1173,15 @@ enum ComponentRegistry {
             demo: { AnyView(ConfettiBurstDemo()) }
         ),
         ShowcaseEntry(
+            id: "dither-shader-effect",
+            title: "Dither Shader Effect",
+            category: "Effects",
+            summary: "A view modifier that draws a view through an ordered Bayer dither, in a one-bit pair of colors or a few levels per channel, with chunky dots and a slow shimmer, drawn by a Metal shader.",
+            keywords: ["dither", "bayer", "one bit", "retro", "pixel art", "shader", "metal", "halftone", "posterize", "tramado", "dither", "bayer", "un bit", "retro", "pixel art", "shader", "metal", "posterizar"],
+            minIOS: "18.0",
+            demo: { AnyView(DitherShaderEffectDemo()) }
+        ),
+        ShowcaseEntry(
             id: "fireworks-burst",
             title: "Fireworks Burst",
             category: "Effects",
