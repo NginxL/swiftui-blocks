@@ -354,6 +354,10 @@ on `main`.
   that fly off, spin and fall as they fade, and fly back together when the view
   returns. You choose the number of shards, the force, the gravity and the
   point they burst from.
+- Liquid Swipe Pager, a pager where the next page pours in from the edge as a
+  liquid wave that follows your finger, then floods the screen or settles back.
+  It takes any views as pages and a binding to the index, plays the same flood
+  when the index moves forward, and crossfades with Reduce Motion.
 
 ### Changed
 

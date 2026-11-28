@@ -3705,6 +3705,15 @@ enum ComponentRegistry {
             demo: { AnyView(InteractivePagerTransitionDemo()) }
         ),
         ShowcaseEntry(
+            id: "liquid-swipe-pager",
+            title: "Liquid Swipe Pager",
+            category: "Transitions",
+            summary: "A pager whose next page pours in from the edge as a liquid wave that follows the finger, then floods the screen or settles back.",
+            keywords: ["liquid swipe", "pager", "wave", "onboarding", "page transition", "drag", "bulge", "fluid", "deslizamiento líquido", "paginador", "ola", "introducción", "transición de página", "arrastrar", "fluido", "onda"],
+            minIOS: "18.0",
+            demo: { AnyView(LiquidSwipePagerDemo()) }
+        ),
+        ShowcaseEntry(
             id: "matched-hero-card",
             title: "Matched Hero Card",
             category: "Transitions",
