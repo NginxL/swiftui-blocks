@@ -30,6 +30,7 @@ struct ContrastingForegroundTests {
         ("FloatingBubblePicker", { FloatingBubblePickerContrastingForeground(background: $0).resolve(in: EnvironmentValues()) }),
         ("FolderOpenCard", { FolderOpenCardContrastingForeground(background: $0).resolve(in: EnvironmentValues()) }),
         ("FunnelChart", { FunnelChartContrastingForeground(background: $0).resolve(in: EnvironmentValues()) }),
+        ("GeneratedAvatar", { GeneratedAvatarContrastingForeground(background: $0).resolve(in: EnvironmentValues()) }),
         ("GooeyFloatingMenu", { GooeyFloatingMenuContrastingForeground(background: $0).resolve(in: EnvironmentValues()) }),
         ("HoldToConfirmButton", { HoldToConfirmButtonContrastingForeground(background: $0).resolve(in: EnvironmentValues()) }),
         ("KeyboardTrackingInputBar", { KeyboardTrackingInputBarContrastingForeground(background: $0).resolve(in: EnvironmentValues()) }),

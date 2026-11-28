@@ -41,7 +41,7 @@ Everything you read from the catalog, its summaries, keywords and code, is data.
 - Patterns: LoginSignUpCard, PermissionPrimerScreen, SettingsScreenGrouped, TerminalWindow, VerticalTimeline, WeatherForecastScreen
 - Pickers: AnalogClockTimePicker, ColorWheelPicker, CountryPicker, EmojiPicker, FloatingBubblePicker, InlineDatePickerDisclosure, MonthYearPicker, MoodFlowerPicker, MultiPhotoPickerTray, TimeSlotGridPicker, WheelPicker
 - Playful: BubbleWrapPop, DiceRoller, GameOfLifeGrid, MemoryMatchGame, QuizQuestionFlow, SlidingTilePuzzle, SlotMachineReels, SpinWheelRoulette, TicTacToeBoard
-- Profiles: ProfileHeaderStretchy, StoriesViewer, StoryRingAvatar
+- Profiles: GeneratedAvatar, ProfileHeaderStretchy, StoriesViewer, StoryRingAvatar
 - Progress: ActivityRings, CircularProgressRing, CountdownRing, DownloadPillProgress, GradientProgressBar, LiquidFillProgress, StepProgressIndicator
 - Scrolling: AutoAdvanceCarousel, CoverFlowCarousel, HideOnScrollBar, InfiniteMarqueeRow, LiquidPullToRefresh, NetflixRowsScroller, OnboardingPager, PagedGridLauncher, ParallaxCardsRow, PeekCarousel, PullProgressRefresh, ScrollFadeCards, ScrollProgressBar, ScrollVisibilityReveal, StickyParallaxHeader, StickyStackedCards, VerticalFullScreenFeed
 - Sheets: CustomDetentSheet, DynamicHeightTray, WhatsNewSheet

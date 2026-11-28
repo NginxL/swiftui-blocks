@@ -1,5 +1,5 @@
 {
-  "count": 399,
+  "count": 400,
   "components": [
     {
       "id": "analog-clock-face",
@@ -14032,6 +14032,50 @@
       "path": "Components/Playful/TicTacToeBoard/TicTacToeBoard.swift",
       "preview": "Components/Playful/TicTacToeBoard/TicTacToeBoard.webp",
       "rawURL": "https://raw.githubusercontent.com/magnoscg/swiftui-blocks/HEAD/Components/Playful/TicTacToeBoard/TicTacToeBoard.swift"
+    },
+    {
+      "id": "generated-avatar",
+      "name": "GeneratedAvatar",
+      "title": "Generated Avatar",
+      "category": "Profiles",
+      "summary": "An avatar generated from a name, the same every time: initials on a hashed gradient or a mirrored identicon, as a circle or a rounded square.",
+      "keywords": {
+        "en": [
+          "avatar",
+          "initials",
+          "identicon",
+          "placeholder avatar",
+          "profile picture",
+          "monogram",
+          "hash color",
+          "user icon"
+        ],
+        "es": [
+          "avatar",
+          "iniciales",
+          "identicon",
+          "avatar por defecto",
+          "foto de perfil",
+          "monograma",
+          "color por hash",
+          "icono de usuario"
+        ]
+      },
+      "difficulty": "beginner",
+      "minIOS": "18.0",
+      "apis": [
+        "Shape",
+        "ShapeStyle",
+        "LinearGradient",
+        "Color.mix",
+        "minimumScaleFactor"
+      ],
+      "origin": {
+        "kind": "original"
+      },
+      "path": "Components/Profiles/GeneratedAvatar/GeneratedAvatar.swift",
+      "preview": "Components/Profiles/GeneratedAvatar/GeneratedAvatar.webp",
+      "rawURL": "https://raw.githubusercontent.com/magnoscg/swiftui-blocks/HEAD/Components/Profiles/GeneratedAvatar/GeneratedAvatar.swift"
     },
     {
       "id": "profile-header-stretchy",

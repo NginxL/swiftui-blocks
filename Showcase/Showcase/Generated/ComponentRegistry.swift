@@ -3090,6 +3090,15 @@ enum ComponentRegistry {
             demo: { AnyView(TicTacToeBoardDemo()) }
         ),
         ShowcaseEntry(
+            id: "generated-avatar",
+            title: "Generated Avatar",
+            category: "Profiles",
+            summary: "An avatar generated from a name, the same every time: initials on a hashed gradient or a mirrored identicon, as a circle or a rounded square.",
+            keywords: ["avatar", "initials", "identicon", "placeholder avatar", "profile picture", "monogram", "hash color", "user icon", "avatar", "iniciales", "identicon", "avatar por defecto", "foto de perfil", "monograma", "color por hash", "icono de usuario"],
+            minIOS: "18.0",
+            demo: { AnyView(GeneratedAvatarDemo()) }
+        ),
+        ShowcaseEntry(
             id: "profile-header-stretchy",
             title: "Profile Header Stretchy",
             category: "Profiles",

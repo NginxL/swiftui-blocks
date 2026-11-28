@@ -322,6 +322,10 @@ on `main`.
   You draw cells with your finger, then play, step or change the speed, fill
   the grid at random or place a glider, blinker, pulsar or glider gun, while
   newborn cells fade in and dying ones fade out.
+- Generated Avatar, an avatar made from a name that is the same every time,
+  with initials on a hashed gradient or a mirrored identicon, as a circle or a
+  rounded square. It handles names of several words, emoji and scripts without
+  capitals, and picks white or black text to contrast with the background.
 
 ### Changed
 
