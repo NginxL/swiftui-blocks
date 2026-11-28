@@ -101,6 +101,9 @@ on `main`.
 - Pendulum Wave, a row of pendulums of increasing length that drift in and out
   of step, drawing travelling waves and splits before they line up again after
   each cycle. Tap to restart, and with Reduce Motion it shows one still wave.
+- Sorting Visualizer, bars that bubble, insertion, selection or quick sort put
+  in order one step at a time, with the compared pair highlighted, sliding
+  swaps, and controls to play, step, shuffle and change the speed.
 
 ### Changed
 

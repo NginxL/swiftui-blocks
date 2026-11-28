@@ -51,6 +51,15 @@ enum ComponentRegistry {
             demo: { AnyView(PhaseAnimatorCycleDemo()) }
         ),
         ShowcaseEntry(
+            id: "sorting-visualizer",
+            title: "Sorting Visualizer",
+            category: "Animations",
+            summary: "Bars sorted step by step by bubble, insertion, selection or quick sort, with the compared pair highlighted, swaps that slide, and play, step, shuffle and speed controls.",
+            keywords: ["sorting visualizer", "sorting algorithm", "bubble sort", "quick sort", "insertion sort", "selection sort", "bar chart animation", "algorithm visualization", "visualizador de ordenación", "algoritmo de ordenación", "ordenamiento burbuja", "quicksort", "ordenación por inserción", "ordenación por selección", "animación de barras", "visualización de algoritmos"],
+            minIOS: "18.0",
+            demo: { AnyView(SortingVisualizerDemo()) }
+        ),
+        ShowcaseEntry(
             id: "split-flap-counter",
             title: "Split Flap Counter",
             category: "Animations",
