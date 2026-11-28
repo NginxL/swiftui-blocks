@@ -1,0 +1,52 @@
+{
+  "id": "code-block-view",
+  "name": "CodeBlockView",
+  "title": "Code Block View",
+  "category": "Text",
+  "summary": "A code snippet card with its language, a copy button that confirms with a checkmark, line numbers that stay put while long lines scroll sideways, highlighted lines and light syntax coloring.",
+  "keywords": {
+    "en": [
+      "code block",
+      "code snippet",
+      "syntax highlighting",
+      "line numbers",
+      "copy code",
+      "monospaced",
+      "source code",
+      "documentation"
+    ],
+    "es": [
+      "bloque de código",
+      "fragmento de código",
+      "resaltado de sintaxis",
+      "números de línea",
+      "copiar código",
+      "monoespaciada",
+      "código fuente",
+      "documentación"
+    ]
+  },
+  "difficulty": "intermediate",
+  "minIOS": "18.0",
+  "apis": [
+    "AttributedString",
+    "ScrollView",
+    "UIPasteboard",
+    "AccessibilityNotification",
+    "sensoryFeedback"
+  ],
+  "origin": {
+    "kind": "original"
+  },
+  "previewSteps": [
+    "sleep 0.2",
+    "swipe --start-x 330 --start-y 560 --end-x 150 --end-y 560 --duration 0.8 --delta 3",
+    "sleep 0.3",
+    "swipe --start-x 150 --start-y 560 --end-x 345 --end-y 560 --duration 0.8 --delta 3",
+    "sleep 0.3",
+    "tap -x 341 -y 395",
+    "sleep 0.8",
+    "tap -x 341 -y 229",
+    "sleep 0.9"
+  ]
+}

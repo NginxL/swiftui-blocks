@@ -397,6 +397,10 @@ on `main`.
   task items, rules and scrolling fenced code, with bold, italic, code and
   links inline. A small parser in the file turns chat answers or release notes
   into ordinary views that scale, mirror and read well with VoiceOver.
+- Code Block View, a card for code snippets with the name of the language, a
+  copy button that confirms with a checkmark, and line numbers that stay put
+  while long lines scroll sideways. It colors Swift-like code with a small
+  built-in tokenizer and can highlight chosen lines.
 
 ### Changed
 

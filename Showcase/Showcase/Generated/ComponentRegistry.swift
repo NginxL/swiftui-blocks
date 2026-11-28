@@ -3540,6 +3540,15 @@ enum ComponentRegistry {
             demo: { AnyView(CircularTextDemo()) }
         ),
         ShowcaseEntry(
+            id: "code-block-view",
+            title: "Code Block View",
+            category: "Text",
+            summary: "A code snippet card with its language, a copy button that confirms with a checkmark, line numbers that stay put while long lines scroll sideways, highlighted lines and light syntax coloring.",
+            keywords: ["code block", "code snippet", "syntax highlighting", "line numbers", "copy code", "monospaced", "source code", "documentation", "bloque de código", "fragmento de código", "resaltado de sintaxis", "números de línea", "copiar código", "monoespaciada", "código fuente", "documentación"],
+            minIOS: "18.0",
+            demo: { AnyView(CodeBlockViewDemo()) }
+        ),
+        ShowcaseEntry(
             id: "counting-number-text",
             title: "Counting Number Text",
             category: "Text",

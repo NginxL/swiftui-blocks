@@ -1,5 +1,5 @@
 {
-  "count": 420,
+  "count": 421,
   "components": [
     {
       "id": "analog-clock-face",
@@ -16058,6 +16058,50 @@
       "path": "Components/Text/CircularText/CircularText.swift",
       "preview": "Components/Text/CircularText/CircularText.webp",
       "rawURL": "https://raw.githubusercontent.com/magnoscg/swiftui-blocks/HEAD/Components/Text/CircularText/CircularText.swift"
+    },
+    {
+      "id": "code-block-view",
+      "name": "CodeBlockView",
+      "title": "Code Block View",
+      "category": "Text",
+      "summary": "A code snippet card with its language, a copy button that confirms with a checkmark, line numbers that stay put while long lines scroll sideways, highlighted lines and light syntax coloring.",
+      "keywords": {
+        "en": [
+          "code block",
+          "code snippet",
+          "syntax highlighting",
+          "line numbers",
+          "copy code",
+          "monospaced",
+          "source code",
+          "documentation"
+        ],
+        "es": [
+          "bloque de código",
+          "fragmento de código",
+          "resaltado de sintaxis",
+          "números de línea",
+          "copiar código",
+          "monoespaciada",
+          "código fuente",
+          "documentación"
+        ]
+      },
+      "difficulty": "intermediate",
+      "minIOS": "18.0",
+      "apis": [
+        "AttributedString",
+        "ScrollView",
+        "UIPasteboard",
+        "AccessibilityNotification",
+        "sensoryFeedback"
+      ],
+      "origin": {
+        "kind": "original"
+      },
+      "path": "Components/Text/CodeBlockView/CodeBlockView.swift",
+      "preview": "Components/Text/CodeBlockView/CodeBlockView.webp",
+      "rawURL": "https://raw.githubusercontent.com/magnoscg/swiftui-blocks/HEAD/Components/Text/CodeBlockView/CodeBlockView.swift"
     },
     {
       "id": "counting-number-text",
