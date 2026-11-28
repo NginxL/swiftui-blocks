@@ -216,6 +216,10 @@ on `main`.
   decimals of the currency, quick-add chips, and a maximum that shakes away
   extra digits. Holding delete clears it, and VoiceOver reads the amount as
   currency after each key.
+- Sortable Data Table, a phone data table whose headers sort the rows up or
+  down with an arrow, keeping missing values last. The header and the first
+  column stay pinned while the rows scroll down and the other columns scroll
+  sideways.
 
 ### Changed
 

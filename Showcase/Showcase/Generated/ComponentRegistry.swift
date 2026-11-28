@@ -2199,6 +2199,15 @@ enum ComponentRegistry {
             }
         ),
         ShowcaseEntry(
+            id: "sortable-data-table",
+            title: "Sortable Data Table",
+            category: "Lists",
+            summary: "A data table for a phone whose headers sort the rows up or down, with striped rows, a pinned header and a pinned first column while the rest scrolls sideways.",
+            keywords: ["data table", "sortable table", "sort by column", "spreadsheet", "grid", "frozen column", "sticky header", "zebra stripes", "tabla de datos", "tabla ordenable", "ordenar por columna", "hoja de cálculo", "cuadrícula", "columna fija", "cabecera fija", "filas alternas"],
+            minIOS: "18.0",
+            demo: { AnyView(SortableDataTableDemo()) }
+        ),
+        ShowcaseEntry(
             id: "sticky-section-headers",
             title: "Sticky Section Headers",
             category: "Lists",
