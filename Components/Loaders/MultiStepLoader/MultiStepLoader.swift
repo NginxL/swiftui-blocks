@@ -28,24 +28,25 @@ struct MultiStepLoader: View {
     var onFinish: () -> Void = {}
 
     @State private var position = ScrollPosition(idType: Int.self)
+    @State private var listHeight: CGFloat?
     @ScaledMetric(relativeTo: .body) private var iconSize: CGFloat = 22
     @Environment(\.accessibilityReduceMotion) private var reduceMotion
 
     var body: some View {
         let current = MultiStepLoaderLogic.clamped(currentStep, count: steps.count)
 
-        ViewThatFits(in: .vertical) {
+        // Not ViewThatFits: on iOS 18 it builds the rows of an unused ScrollView fallback off the main thread, a Swift 6 crash.
+        ScrollView {
             list(current: current)
-
-            ScrollView {
-                list(current: current)
-                    .scrollTargetLayout()
-            }
-            .scrollPosition($position, anchor: .center)
-            .scrollIndicators(.hidden)
-            .onAppear {
-                scrollToStep(current, animated: false)
-            }
+                .scrollTargetLayout()
+                .onGeometryChange(for: CGFloat.self) { $0.size.height } action: { listHeight = $0 }
+        }
+        .frame(idealHeight: listHeight, maxHeight: listHeight)
+        .scrollBounceBehavior(.basedOnSize)
+        .scrollPosition($position, anchor: .center)
+        .scrollIndicators(.hidden)
+        .onAppear {
+            scrollToStep(current, animated: false)
         }
         .animation(reduceMotion ? nil : .snappy, value: current)
         .accessibilityElement(children: .contain)

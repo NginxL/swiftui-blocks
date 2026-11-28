@@ -10839,7 +10839,7 @@
       "minIOS": "18.0",
       "apis": [
         "ScrollPosition",
-        "ViewThatFits",
+        "onGeometryChange",
         "ProgressView",
         "AccessibilityNotification",
         "Shape"

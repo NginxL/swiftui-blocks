@@ -10,6 +10,6 @@
   },
   "difficulty": "beginner",
   "minIOS": "18.0",
-  "apis": ["ScrollPosition", "ViewThatFits", "ProgressView", "AccessibilityNotification", "Shape"],
+  "apis": ["ScrollPosition", "onGeometryChange", "ProgressView", "AccessibilityNotification", "Shape"],
   "origin": { "kind": "inspired", "credit": "Aceternity UI Multi Step Loader", "url": "https://ui.aceternity.com/components/multi-step-loader" }
 }
