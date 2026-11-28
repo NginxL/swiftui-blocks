@@ -412,6 +412,10 @@ on `main`.
   a cube as you drag, settling on the nearest page. It takes any views as pages
   and a binding to the current index, mirrors in right-to-left layouts and
   slides flat with Reduce Motion.
+- Logo Mask Reveal, a launch-style reveal where a logo on a solid cover pulses
+  and then grows into a window onto the first screen of the app. Any shape or
+  symbol works as the window, growing from a point inside it, and Reduce Motion
+  turns it into a fade.
 
 ### Changed
 

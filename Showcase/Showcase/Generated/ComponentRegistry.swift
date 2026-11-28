@@ -3855,6 +3855,15 @@ enum ComponentRegistry {
             demo: { AnyView(LiquidSwipePagerDemo()) }
         ),
         ShowcaseEntry(
+            id: "logo-mask-reveal",
+            title: "Logo Mask Reveal",
+            category: "Transitions",
+            summary: "A launch-style reveal where a logo on a solid cover pulses, then grows into a window onto the first screen of the app until the cover is gone.",
+            keywords: ["launch screen", "splash", "logo reveal", "mask", "intro animation", "app opening", "zoom reveal", "window", "pantalla de inicio", "splash", "revelado de logo", "máscara", "animación de entrada", "apertura de la app", "zoom", "ventana"],
+            minIOS: "18.0",
+            demo: { AnyView(LogoMaskRevealDemo()) }
+        ),
+        ShowcaseEntry(
             id: "matched-hero-card",
             title: "Matched Hero Card",
             category: "Transitions",

@@ -1,5 +1,5 @@
 {
-  "count": 424,
+  "count": 425,
   "components": [
     {
       "id": "analog-clock-face",
@@ -17461,6 +17461,50 @@
       "path": "Components/Transitions/LiquidSwipePager/LiquidSwipePager.swift",
       "preview": "Components/Transitions/LiquidSwipePager/LiquidSwipePager.webp",
       "rawURL": "https://raw.githubusercontent.com/magnoscg/swiftui-blocks/HEAD/Components/Transitions/LiquidSwipePager/LiquidSwipePager.swift"
+    },
+    {
+      "id": "logo-mask-reveal",
+      "name": "LogoMaskReveal",
+      "title": "Logo Mask Reveal",
+      "category": "Transitions",
+      "summary": "A launch-style reveal where a logo on a solid cover pulses, then grows into a window onto the first screen of the app until the cover is gone.",
+      "keywords": {
+        "en": [
+          "launch screen",
+          "splash",
+          "logo reveal",
+          "mask",
+          "intro animation",
+          "app opening",
+          "zoom reveal",
+          "window"
+        ],
+        "es": [
+          "pantalla de inicio",
+          "splash",
+          "revelado de logo",
+          "máscara",
+          "animación de entrada",
+          "apertura de la app",
+          "zoom",
+          "ventana"
+        ]
+      },
+      "difficulty": "intermediate",
+      "minIOS": "18.0",
+      "apis": [
+        "mask",
+        "blendMode",
+        "compositingGroup",
+        "scaleEffect",
+        "onGeometryChange"
+      ],
+      "origin": {
+        "kind": "original"
+      },
+      "path": "Components/Transitions/LogoMaskReveal/LogoMaskReveal.swift",
+      "preview": "Components/Transitions/LogoMaskReveal/LogoMaskReveal.webp",
+      "rawURL": "https://raw.githubusercontent.com/magnoscg/swiftui-blocks/HEAD/Components/Transitions/LogoMaskReveal/LogoMaskReveal.swift"
     },
     {
       "id": "matched-hero-card",

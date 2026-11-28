@@ -37,6 +37,7 @@ struct ContrastingForegroundTests {
         ("HoldToConfirmButton", { HoldToConfirmButtonContrastingForeground(background: $0).resolve(in: EnvironmentValues()) }),
         ("KeyboardTrackingInputBar", { KeyboardTrackingInputBarContrastingForeground(background: $0).resolve(in: EnvironmentValues()) }),
         ("LiquidFillProgress", { LiquidFillProgressContrastingForeground(background: $0).resolve(in: EnvironmentValues()) }),
+        ("LogoMaskReveal", { LogoMaskRevealContrastingForeground(background: $0).resolve(in: EnvironmentValues()) }),
         ("MapCardsCarousel", { MapCardsCarouselContrastingForeground(background: $0).resolve(in: EnvironmentValues()) }),
         ("MapClusterAnnotations", { MapClusterAnnotationsContrastingForeground(background: $0).resolve(in: EnvironmentValues()) }),
         ("MapPinLocationPicker", { MapPinLocationPickerContrastingForeground(background: $0).resolve(in: EnvironmentValues()) }),
