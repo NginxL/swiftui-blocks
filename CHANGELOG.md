@@ -166,6 +166,10 @@ on `main`.
   grid and draw bezier wires from an output to an input. It refuses cycles and
   repeated wires, and its graph is a plain value with positions and a set of
   connections.
+- Voice Message Recorder, a chat composer microphone that records while held.
+  Slide toward the leading side to drop the recording in a bin, slide up to
+  lock it hands-free with stop, delete and send, or let go to send it as a
+  waveform message.
 
 ### Changed
 

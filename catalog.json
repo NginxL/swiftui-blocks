@@ -1,5 +1,5 @@
 {
-  "count": 355,
+  "count": 356,
   "components": [
     {
       "id": "analog-clock-face",
@@ -3650,6 +3650,53 @@
       "path": "Components/Chat/TypingIndicatorBubble/TypingIndicatorBubble.swift",
       "preview": "Components/Chat/TypingIndicatorBubble/TypingIndicatorBubble.webp",
       "rawURL": "https://raw.githubusercontent.com/magnoscg/swiftui-blocks/HEAD/Components/Chat/TypingIndicatorBubble/TypingIndicatorBubble.swift"
+    },
+    {
+      "id": "voice-message-recorder",
+      "name": "VoiceMessageRecorder",
+      "title": "Voice Message Recorder",
+      "category": "Chat",
+      "summary": "A chat composer microphone that records while held, with a live waveform and timer, slide to cancel into a bin, slide up to lock hands-free, and release to send.",
+      "keywords": {
+        "en": [
+          "voice message",
+          "voice note",
+          "audio recorder",
+          "hold to record",
+          "slide to cancel",
+          "lock recording",
+          "waveform",
+          "chat composer",
+          "microphone"
+        ],
+        "es": [
+          "mensaje de voz",
+          "nota de voz",
+          "grabadora de audio",
+          "mantener para grabar",
+          "deslizar para cancelar",
+          "bloquear grabación",
+          "forma de onda",
+          "barra de chat",
+          "micrófono"
+        ]
+      },
+      "difficulty": "advanced",
+      "minIOS": "18.0",
+      "apis": [
+        "DragGesture",
+        "GestureState",
+        "KeyframeAnimator",
+        "Canvas",
+        "sensoryFeedback",
+        "AccessibilityFocusState"
+      ],
+      "origin": {
+        "kind": "original"
+      },
+      "path": "Components/Chat/VoiceMessageRecorder/VoiceMessageRecorder.swift",
+      "preview": "Components/Chat/VoiceMessageRecorder/VoiceMessageRecorder.webp",
+      "rawURL": "https://raw.githubusercontent.com/magnoscg/swiftui-blocks/HEAD/Components/Chat/VoiceMessageRecorder/VoiceMessageRecorder.swift"
     },
     {
       "id": "add-to-cart-fly-button",

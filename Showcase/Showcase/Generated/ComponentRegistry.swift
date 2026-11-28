@@ -792,6 +792,15 @@ enum ComponentRegistry {
             demo: { AnyView(TypingIndicatorBubbleDemo()) }
         ),
         ShowcaseEntry(
+            id: "voice-message-recorder",
+            title: "Voice Message Recorder",
+            category: "Chat",
+            summary: "A chat composer microphone that records while held, with a live waveform and timer, slide to cancel into a bin, slide up to lock hands-free, and release to send.",
+            keywords: ["voice message", "voice note", "audio recorder", "hold to record", "slide to cancel", "lock recording", "waveform", "chat composer", "microphone", "mensaje de voz", "nota de voz", "grabadora de audio", "mantener para grabar", "deslizar para cancelar", "bloquear grabación", "forma de onda", "barra de chat", "micrófono"],
+            minIOS: "18.0",
+            demo: { AnyView(VoiceMessageRecorderDemo()) }
+        ),
+        ShowcaseEntry(
             id: "add-to-cart-fly-button",
             title: "Add To Cart Fly Button",
             category: "Commerce",
