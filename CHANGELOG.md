@@ -162,6 +162,10 @@ on `main`.
   rows, where events sit by their times, overlapping ones side by side, and a
   line marks the current time. It follows the calendar and the locale for the
   first weekday and the hour format, and reports the tapped event.
+- Node Connector Canvas, a small node editor where you drag nodes on a dotted
+  grid and draw bezier wires from an output to an input. It refuses cycles and
+  repeated wires, and its graph is a plain value with positions and a set of
+  connections.
 
 ### Changed
 

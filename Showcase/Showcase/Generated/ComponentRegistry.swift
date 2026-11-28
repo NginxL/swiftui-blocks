@@ -1056,6 +1056,15 @@ enum ComponentRegistry {
             demo: { AnyView(DrawingPadUndoRedoDemo()) }
         ),
         ShowcaseEntry(
+            id: "node-connector-canvas",
+            title: "Node Connector Canvas",
+            category: "Drawing",
+            summary: "A small node editor on a dotted grid: drag nodes around, draw bezier wires from an output to an input, and refuse cycles and repeated wires.",
+            keywords: ["node editor", "node graph", "connect nodes", "bezier wire", "flow editor", "workflow builder", "automation", "diagram", "drag to connect", "editor de nodos", "grafo de nodos", "conectar nodos", "cable bézier", "editor de flujo", "constructor de flujos", "automatización", "diagrama", "arrastrar para conectar"],
+            minIOS: "18.0",
+            demo: { AnyView(NodeConnectorCanvasDemo()) }
+        ),
+        ShowcaseEntry(
             id: "path-trim-draw-on",
             title: "Path Trim Draw On",
             category: "Drawing",
