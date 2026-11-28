@@ -203,6 +203,11 @@ on `main`.
   to color when an achievement unlocks, with a sweep of shine and a burst of
   sparks. It shows a ring of progress on the way there, announces the unlock to
   VoiceOver and crossfades under Reduce Motion.
+- Transformable Sticker Board, a board of stickers you drag with one finger and
+  pinch and twist with two, with a dashed selection frame whose handles delete
+  a sticker or resize and rotate it with a single finger, and a tray that adds
+  more. Stickers are any view, and VoiceOver can resize, rotate, raise and
+  delete them.
 
 ### Changed
 

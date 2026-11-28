@@ -1635,6 +1635,15 @@ enum ComponentRegistry {
             demo: { AnyView(SwipeActionRowDemo()) }
         ),
         ShowcaseEntry(
+            id: "transformable-sticker-board",
+            title: "Transformable Sticker Board",
+            category: "Gestures",
+            summary: "A board of stickers you drag, pinch and twist, with a selection frame whose handles delete, resize and rotate, and a tray that adds more.",
+            keywords: ["sticker", "drag", "pinch", "rotate", "resize", "transform", "photo editor", "canvas", "handles", "pegatina", "arrastrar", "pellizcar", "rotar", "redimensionar", "transformar", "editor de fotos", "lienzo", "tiradores"],
+            minIOS: "18.0",
+            demo: { AnyView(TransformableStickerBoardDemo()) }
+        ),
+        ShowcaseEntry(
             id: "glass-action-menu",
             title: "Glass Action Menu",
             category: "Glass",

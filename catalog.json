@@ -1,5 +1,5 @@
 {
-  "count": 365,
+  "count": 366,
   "components": [
     {
       "id": "analog-clock-face",
@@ -7605,6 +7605,53 @@
       "path": "Components/Gestures/SwipeActionRow/SwipeActionRow.swift",
       "preview": "Components/Gestures/SwipeActionRow/SwipeActionRow.webp",
       "rawURL": "https://raw.githubusercontent.com/magnoscg/swiftui-blocks/HEAD/Components/Gestures/SwipeActionRow/SwipeActionRow.swift"
+    },
+    {
+      "id": "transformable-sticker-board",
+      "name": "TransformableStickerBoard",
+      "title": "Transformable Sticker Board",
+      "category": "Gestures",
+      "summary": "A board of stickers you drag, pinch and twist, with a selection frame whose handles delete, resize and rotate, and a tray that adds more.",
+      "keywords": {
+        "en": [
+          "sticker",
+          "drag",
+          "pinch",
+          "rotate",
+          "resize",
+          "transform",
+          "photo editor",
+          "canvas",
+          "handles"
+        ],
+        "es": [
+          "pegatina",
+          "arrastrar",
+          "pellizcar",
+          "rotar",
+          "redimensionar",
+          "transformar",
+          "editor de fotos",
+          "lienzo",
+          "tiradores"
+        ]
+      },
+      "difficulty": "intermediate",
+      "minIOS": "18.0",
+      "apis": [
+        "DragGesture",
+        "MagnifyGesture",
+        "RotateGesture",
+        "GestureState",
+        "accessibilityAction",
+        "coordinateSpace"
+      ],
+      "origin": {
+        "kind": "original"
+      },
+      "path": "Components/Gestures/TransformableStickerBoard/TransformableStickerBoard.swift",
+      "preview": "Components/Gestures/TransformableStickerBoard/TransformableStickerBoard.webp",
+      "rawURL": "https://raw.githubusercontent.com/magnoscg/swiftui-blocks/HEAD/Components/Gestures/TransformableStickerBoard/TransformableStickerBoard.swift"
     },
     {
       "id": "glass-action-menu",
