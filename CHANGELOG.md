@@ -193,6 +193,9 @@ on `main`.
   items fall at each value, like a shop's price filter. The bars in range take
   the tint, a caption counts the results, and the track takes taps as well as
   drags.
+- Thermostat Dial, a round thermostat with a blue-to-orange arc, a thumb you
+  drag in half-degree steps and plus and minus buttons. It shows the room
+  temperature and whether it is heating or cooling, in the locale's unit.
 
 ### Changed
 

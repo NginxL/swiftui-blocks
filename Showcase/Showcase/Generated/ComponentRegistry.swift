@@ -1062,6 +1062,15 @@ enum ComponentRegistry {
             demo: { AnyView(SwipeToConfirmSliderDemo()) }
         ),
         ShowcaseEntry(
+            id: "thermostat-dial",
+            title: "Thermostat Dial",
+            category: "Controls",
+            summary: "A thermostat dial with a blue-to-orange arc, a draggable thumb in half-degree steps, plus and minus buttons, the room temperature and a heating or cooling glow.",
+            keywords: ["thermostat", "temperature dial", "smart home", "heating", "cooling", "climate control", "circular slider", "hvac", "termostato", "dial de temperatura", "casa inteligente", "calefacción", "refrigeración", "climatización", "control circular", "temperatura"],
+            minIOS: "18.0",
+            demo: { AnyView(ThermostatDialDemo()) }
+        ),
+        ShowcaseEntry(
             id: "tick-mark-slider",
             title: "Tick Mark Slider",
             category: "Controls",

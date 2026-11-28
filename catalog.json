@@ -1,5 +1,5 @@
 {
-  "count": 362,
+  "count": 363,
   "components": [
     {
       "id": "analog-clock-face",
@@ -4930,6 +4930,50 @@
       "path": "Components/Controls/SwipeToConfirmSlider/SwipeToConfirmSlider.swift",
       "preview": "Components/Controls/SwipeToConfirmSlider/SwipeToConfirmSlider.webp",
       "rawURL": "https://raw.githubusercontent.com/magnoscg/swiftui-blocks/HEAD/Components/Controls/SwipeToConfirmSlider/SwipeToConfirmSlider.swift"
+    },
+    {
+      "id": "thermostat-dial",
+      "name": "ThermostatDial",
+      "title": "Thermostat Dial",
+      "category": "Controls",
+      "summary": "A thermostat dial with a blue-to-orange arc, a draggable thumb in half-degree steps, plus and minus buttons, the room temperature and a heating or cooling glow.",
+      "keywords": {
+        "en": [
+          "thermostat",
+          "temperature dial",
+          "smart home",
+          "heating",
+          "cooling",
+          "climate control",
+          "circular slider",
+          "hvac"
+        ],
+        "es": [
+          "termostato",
+          "dial de temperatura",
+          "casa inteligente",
+          "calefacción",
+          "refrigeración",
+          "climatización",
+          "control circular",
+          "temperatura"
+        ]
+      },
+      "difficulty": "intermediate",
+      "minIOS": "18.0",
+      "apis": [
+        "DragGesture",
+        "AngularGradient",
+        "Measurement",
+        "phaseAnimator",
+        "accessibilityAdjustableAction"
+      ],
+      "origin": {
+        "kind": "original"
+      },
+      "path": "Components/Controls/ThermostatDial/ThermostatDial.swift",
+      "preview": "Components/Controls/ThermostatDial/ThermostatDial.webp",
+      "rawURL": "https://raw.githubusercontent.com/magnoscg/swiftui-blocks/HEAD/Components/Controls/ThermostatDial/ThermostatDial.swift"
     },
     {
       "id": "tick-mark-slider",
