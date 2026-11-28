@@ -315,6 +315,9 @@ on `main`.
 - Dice Roller, one to four dice drawn as 3D cubes that tumble, bounce and land
   on random values, with a total that rolls up, the last rolls and a seedable
   generator for repeatable results.
+- Quiz Question Flow, a multiple-choice quiz that locks the answer, marks it
+  right or wrong with a short explanation, slides to the next question and ends
+  on a score ring with a Restart button.
 
 ### Changed
 

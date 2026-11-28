@@ -1,5 +1,5 @@
 {
-  "count": 397,
+  "count": 398,
   "components": [
     {
       "id": "analog-clock-face",
@@ -13773,6 +13773,50 @@
       "path": "Components/Playful/MemoryMatchGame/MemoryMatchGame.swift",
       "preview": "Components/Playful/MemoryMatchGame/MemoryMatchGame.webp",
       "rawURL": "https://raw.githubusercontent.com/magnoscg/swiftui-blocks/HEAD/Components/Playful/MemoryMatchGame/MemoryMatchGame.swift"
+    },
+    {
+      "id": "quiz-question-flow",
+      "name": "QuizQuestionFlow",
+      "title": "Quiz Question Flow",
+      "category": "Playful",
+      "summary": "A multiple-choice quiz with a progress bar, answers that turn green or red, an explanation banner, a slide to the next question and a score ring at the end.",
+      "keywords": {
+        "en": [
+          "quiz",
+          "trivia",
+          "multiple choice",
+          "questions and answers",
+          "score ring",
+          "progress bar",
+          "game",
+          "education"
+        ],
+        "es": [
+          "cuestionario",
+          "trivial",
+          "opción múltiple",
+          "preguntas y respuestas",
+          "anillo de puntuación",
+          "barra de progreso",
+          "juego",
+          "educación"
+        ]
+      },
+      "difficulty": "beginner",
+      "minIOS": "18.0",
+      "apis": [
+        "keyframeAnimator",
+        "ButtonStyle",
+        "AccessibilityNotification",
+        "sensoryFeedback",
+        "ProgressView"
+      ],
+      "origin": {
+        "kind": "original"
+      },
+      "path": "Components/Playful/QuizQuestionFlow/QuizQuestionFlow.swift",
+      "preview": "Components/Playful/QuizQuestionFlow/QuizQuestionFlow.webp",
+      "rawURL": "https://raw.githubusercontent.com/magnoscg/swiftui-blocks/HEAD/Components/Playful/QuizQuestionFlow/QuizQuestionFlow.swift"
     },
     {
       "id": "sliding-tile-puzzle",

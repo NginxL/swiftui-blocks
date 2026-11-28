@@ -3036,6 +3036,15 @@ enum ComponentRegistry {
             demo: { AnyView(MemoryMatchGameDemo()) }
         ),
         ShowcaseEntry(
+            id: "quiz-question-flow",
+            title: "Quiz Question Flow",
+            category: "Playful",
+            summary: "A multiple-choice quiz with a progress bar, answers that turn green or red, an explanation banner, a slide to the next question and a score ring at the end.",
+            keywords: ["quiz", "trivia", "multiple choice", "questions and answers", "score ring", "progress bar", "game", "education", "cuestionario", "trivial", "opción múltiple", "preguntas y respuestas", "anillo de puntuación", "barra de progreso", "juego", "educación"],
+            minIOS: "18.0",
+            demo: { AnyView(QuizQuestionFlowDemo()) }
+        ),
+        ShowcaseEntry(
             id: "sliding-tile-puzzle",
             title: "Sliding Tile Puzzle",
             category: "Playful",
