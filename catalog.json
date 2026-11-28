@@ -1,5 +1,5 @@
 {
-  "count": 401,
+  "count": 402,
   "components": [
     {
       "id": "analog-clock-face",
@@ -14119,6 +14119,49 @@
       "path": "Components/Profiles/GeneratedAvatar/GeneratedAvatar.swift",
       "preview": "Components/Profiles/GeneratedAvatar/GeneratedAvatar.webp",
       "rawURL": "https://raw.githubusercontent.com/magnoscg/swiftui-blocks/HEAD/Components/Profiles/GeneratedAvatar/GeneratedAvatar.swift"
+    },
+    {
+      "id": "presence-status-avatar",
+      "name": "PresenceStatusAvatar",
+      "title": "Presence Status Avatar",
+      "category": "Profiles",
+      "summary": "An avatar with a presence dot cut out of its corner that shows online, away, busy or offline by shape as well as by color, on a circle or a rounded square.",
+      "keywords": {
+        "en": [
+          "avatar",
+          "presence",
+          "online status",
+          "status dot",
+          "away",
+          "busy",
+          "do not disturb",
+          "profile picture"
+        ],
+        "es": [
+          "avatar",
+          "presencia",
+          "estado en línea",
+          "punto de estado",
+          "ausente",
+          "ocupado",
+          "no molestar",
+          "foto de perfil"
+        ]
+      },
+      "difficulty": "beginner",
+      "minIOS": "18.0",
+      "apis": [
+        "Shape",
+        "Path.subtracting",
+        "mask",
+        "keyframeAnimator"
+      ],
+      "origin": {
+        "kind": "original"
+      },
+      "path": "Components/Profiles/PresenceStatusAvatar/PresenceStatusAvatar.swift",
+      "preview": "Components/Profiles/PresenceStatusAvatar/PresenceStatusAvatar.webp",
+      "rawURL": "https://raw.githubusercontent.com/magnoscg/swiftui-blocks/HEAD/Components/Profiles/PresenceStatusAvatar/PresenceStatusAvatar.swift"
     },
     {
       "id": "profile-header-stretchy",

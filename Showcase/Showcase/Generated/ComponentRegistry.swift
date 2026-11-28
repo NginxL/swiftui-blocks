@@ -3108,6 +3108,15 @@ enum ComponentRegistry {
             demo: { AnyView(GeneratedAvatarDemo()) }
         ),
         ShowcaseEntry(
+            id: "presence-status-avatar",
+            title: "Presence Status Avatar",
+            category: "Profiles",
+            summary: "An avatar with a presence dot cut out of its corner that shows online, away, busy or offline by shape as well as by color, on a circle or a rounded square.",
+            keywords: ["avatar", "presence", "online status", "status dot", "away", "busy", "do not disturb", "profile picture", "avatar", "presencia", "estado en línea", "punto de estado", "ausente", "ocupado", "no molestar", "foto de perfil"],
+            minIOS: "18.0",
+            demo: { AnyView(PresenceStatusAvatarDemo()) }
+        ),
+        ShowcaseEntry(
             id: "profile-header-stretchy",
             title: "Profile Header Stretchy",
             category: "Profiles",

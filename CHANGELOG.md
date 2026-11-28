@@ -330,6 +330,9 @@ on `main`.
   settles into a quieter Following, asks before unfollowing and shakes back
   when the request fails. It also comes as a small round badge for an avatar
   that turns into a checkmark and shrinks away.
+- Presence Status Avatar, an avatar of any view with a presence dot cut out of
+  its corner that shows online, away, busy or offline by shape as well as by
+  color, on a circle or a rounded square.
 
 ### Changed
 
