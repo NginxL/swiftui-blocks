@@ -519,6 +519,15 @@ enum ComponentRegistry {
             demo: { AnyView(SwipeableCardStackDemo()) }
         ),
         ShowcaseEntry(
+            id: "tear-off-ticket-card",
+            title: "Tear Off Ticket Card",
+            category: "Cards",
+            summary: "A notched ticket with a dotted perforation and a barcode stub you drag to tear off, which falls away and stamps the ticket as used.",
+            keywords: ["ticket", "tear off", "stub", "perforation", "barcode", "event pass", "boarding pass", "check in", "entrada", "arrancar", "resguardo", "perforado", "código de barras", "pase de evento", "tarjeta de embarque", "validar"],
+            minIOS: "18.0",
+            demo: { AnyView(TearOffTicketCardDemo()) }
+        ),
+        ShowcaseEntry(
             id: "tilt-card",
             title: "Tilt Card",
             category: "Cards",

@@ -110,6 +110,9 @@ on `main`.
 - Year Overview Calendar, a year at a glance in twelve small month grids, with
   today circled and dots on marked days. Tapping a month zooms it into a full
   month view and back, following the calendar of the environment.
+- Tear Off Ticket Card, a notched ticket with a dotted perforation and a
+  barcode stub you drag to tear off. The stub leans, falls away and stamps the
+  ticket as used through a binding, with a Use ticket action for VoiceOver.
 
 ### Changed
 

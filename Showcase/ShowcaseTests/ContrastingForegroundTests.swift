@@ -41,6 +41,7 @@ struct ContrastingForegroundTests {
         ("SplitActionButton", { SplitActionButtonContrastingForeground(background: $0).resolve(in: EnvironmentValues()) }),
         ("StreakCalendar", { StreakCalendarContrastingForeground(background: $0).resolve(in: EnvironmentValues()) }),
         ("SwipeActionRow", { SwipeActionRowContrastingForeground(background: $0).resolve(in: EnvironmentValues()) }),
+        ("TearOffTicketCard", { TearOffTicketCardContrastingForeground(background: $0).resolve(in: EnvironmentValues()) }),
         ("TooltipPopover", { TooltipPopoverContrastingForeground(background: $0).resolve(in: EnvironmentValues()) }),
         ("TreemapChart", { TreemapChartContrastingForeground(background: $0).resolve(in: EnvironmentValues()) }),
         ("VerticalFillSlider", { VerticalFillSliderContrastingForeground(background: $0).resolve(in: EnvironmentValues()) }),
