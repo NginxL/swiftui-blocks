@@ -211,6 +211,11 @@ on `main`.
 - Thumbnail Strip Gallery, a paged picture gallery with a strip of thumbnails
   under it. Swiping slides a ring along the strip and keeps it centered,
   tapping a thumbnail jumps to its picture, and a counter reads "3 of 8".
+- Amount Entry Keypad, a money entry with a large currency amount that shrinks
+  as it grows, a springy keypad that follows the locale's separator and the
+  decimals of the currency, quick-add chips, and a maximum that shakes away
+  extra digits. Holding delete clears it, and VoiceOver reads the amount as
+  currency after each key.
 
 ### Changed
 

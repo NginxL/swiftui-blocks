@@ -1854,6 +1854,15 @@ enum ComponentRegistry {
             demo: { AnyView(ThumbnailStripGalleryDemo()) }
         ),
         ShowcaseEntry(
+            id: "amount-entry-keypad",
+            title: "Amount Entry Keypad",
+            category: "Inputs",
+            summary: "A large money amount that shrinks as it grows, over a springy keypad with quick-add chips, a maximum that shakes and hold-to-clear delete.",
+            keywords: ["amount", "keypad", "money", "currency", "send money", "payment", "number pad", "price entry", "importe", "teclado numérico", "dinero", "moneda", "enviar dinero", "pago", "cantidad", "introducir precio"],
+            minIOS: "18.0",
+            demo: { AnyView(AmountEntryKeypadDemo()) }
+        ),
+        ShowcaseEntry(
             id: "character-count-text-editor",
             title: "Character Count Text Editor",
             category: "Inputs",

@@ -1,5 +1,5 @@
 {
-  "count": 367,
+  "count": 368,
   "components": [
     {
       "id": "analog-clock-face",
@@ -8510,6 +8510,51 @@
       "path": "Components/Images/ThumbnailStripGallery/ThumbnailStripGallery.swift",
       "preview": "Components/Images/ThumbnailStripGallery/ThumbnailStripGallery.webp",
       "rawURL": "https://raw.githubusercontent.com/magnoscg/swiftui-blocks/HEAD/Components/Images/ThumbnailStripGallery/ThumbnailStripGallery.swift"
+    },
+    {
+      "id": "amount-entry-keypad",
+      "name": "AmountEntryKeypad",
+      "title": "Amount Entry Keypad",
+      "category": "Inputs",
+      "summary": "A large money amount that shrinks as it grows, over a springy keypad with quick-add chips, a maximum that shakes and hold-to-clear delete.",
+      "keywords": {
+        "en": [
+          "amount",
+          "keypad",
+          "money",
+          "currency",
+          "send money",
+          "payment",
+          "number pad",
+          "price entry"
+        ],
+        "es": [
+          "importe",
+          "teclado numérico",
+          "dinero",
+          "moneda",
+          "enviar dinero",
+          "pago",
+          "cantidad",
+          "introducir precio"
+        ]
+      },
+      "difficulty": "intermediate",
+      "minIOS": "18.0",
+      "apis": [
+        "Grid",
+        "keyframeAnimator",
+        "Decimal.FormatStyle.Currency",
+        "sensoryFeedback",
+        "ButtonStyle",
+        "AccessibilityNotification.Announcement"
+      ],
+      "origin": {
+        "kind": "original"
+      },
+      "path": "Components/Inputs/AmountEntryKeypad/AmountEntryKeypad.swift",
+      "preview": "Components/Inputs/AmountEntryKeypad/AmountEntryKeypad.webp",
+      "rawURL": "https://raw.githubusercontent.com/magnoscg/swiftui-blocks/HEAD/Components/Inputs/AmountEntryKeypad/AmountEntryKeypad.swift"
     },
     {
       "id": "character-count-text-editor",

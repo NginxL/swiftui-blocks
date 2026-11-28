@@ -1,0 +1,51 @@
+{
+  "id": "amount-entry-keypad",
+  "name": "AmountEntryKeypad",
+  "title": "Amount Entry Keypad",
+  "category": "Inputs",
+  "summary": "A large money amount that shrinks as it grows, over a springy keypad with quick-add chips, a maximum that shakes and hold-to-clear delete.",
+  "keywords": {
+    "en": [
+      "amount",
+      "keypad",
+      "money",
+      "currency",
+      "send money",
+      "payment",
+      "number pad",
+      "price entry"
+    ],
+    "es": [
+      "importe",
+      "teclado numérico",
+      "dinero",
+      "moneda",
+      "enviar dinero",
+      "pago",
+      "cantidad",
+      "introducir precio"
+    ]
+  },
+  "difficulty": "intermediate",
+  "minIOS": "18.0",
+  "apis": [
+    "Grid",
+    "keyframeAnimator",
+    "Decimal.FormatStyle.Currency",
+    "sensoryFeedback",
+    "ButtonStyle",
+    "AccessibilityNotification.Announcement"
+  ],
+  "origin": {
+    "kind": "original"
+  },
+  "previewSteps": [
+    "tap -x 322 -y 383",
+    "tap -x 201 -y 674",
+    "sleep 1.6",
+    "tap -x 201 -y 674",
+    "sleep 0.5",
+    "tap -x 201 -y 383",
+    "sleep 1.0"
+  ]
+}
