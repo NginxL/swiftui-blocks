@@ -1,5 +1,5 @@
 {
-  "count": 382,
+  "count": 383,
   "components": [
     {
       "id": "analog-clock-face",
@@ -11355,6 +11355,49 @@
       "path": "Components/Media/ExpandingMiniPlayer/ExpandingMiniPlayer.swift",
       "preview": "Components/Media/ExpandingMiniPlayer/ExpandingMiniPlayer.webp",
       "rawURL": "https://raw.githubusercontent.com/magnoscg/swiftui-blocks/HEAD/Components/Media/ExpandingMiniPlayer/ExpandingMiniPlayer.swift"
+    },
+    {
+      "id": "now-playing-bars",
+      "name": "NowPlayingBars",
+      "title": "Now Playing Bars",
+      "category": "Media",
+      "summary": "The small equalizer mark next to the track that is playing: thin bars that bounce out of step and settle when paused, sized by the font like a symbol.",
+      "keywords": {
+        "en": [
+          "now playing",
+          "equalizer",
+          "playing indicator",
+          "audio bars",
+          "music",
+          "playlist",
+          "sound bars",
+          "animated bars"
+        ],
+        "es": [
+          "reproduciendo",
+          "ecualizador",
+          "indicador de reproducción",
+          "barras de audio",
+          "música",
+          "lista de reproducción",
+          "barras de sonido",
+          "barras animadas"
+        ]
+      },
+      "difficulty": "beginner",
+      "minIOS": "18.0",
+      "apis": [
+        "TimelineView",
+        "Capsule",
+        "GeometryReader",
+        "onChange"
+      ],
+      "origin": {
+        "kind": "original"
+      },
+      "path": "Components/Media/NowPlayingBars/NowPlayingBars.swift",
+      "preview": "Components/Media/NowPlayingBars/NowPlayingBars.webp",
+      "rawURL": "https://raw.githubusercontent.com/magnoscg/swiftui-blocks/HEAD/Components/Media/NowPlayingBars/NowPlayingBars.swift"
     },
     {
       "id": "shutter-capture-button",

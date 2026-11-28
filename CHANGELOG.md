@@ -263,6 +263,9 @@ on `main`.
 - Chaptered Seek Bar, a video seek bar split into chapter segments. While
   scrubbing, the chapter under the thumb grows and a bubble shows its title and
   time; releasing seeks.
+- Now Playing Bars, a small equalizer mark for the track that is playing. Its
+  bars bounce out of step, settle when paused, follow the font like a symbol
+  and take the tint.
 
 ### Changed
 

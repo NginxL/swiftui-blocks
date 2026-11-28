@@ -2490,6 +2490,15 @@ enum ComponentRegistry {
             demo: { AnyView(ExpandingMiniPlayerDemo()) }
         ),
         ShowcaseEntry(
+            id: "now-playing-bars",
+            title: "Now Playing Bars",
+            category: "Media",
+            summary: "The small equalizer mark next to the track that is playing: thin bars that bounce out of step and settle when paused, sized by the font like a symbol.",
+            keywords: ["now playing", "equalizer", "playing indicator", "audio bars", "music", "playlist", "sound bars", "animated bars", "reproduciendo", "ecualizador", "indicador de reproducción", "barras de audio", "música", "lista de reproducción", "barras de sonido", "barras animadas"],
+            minIOS: "18.0",
+            demo: { AnyView(NowPlayingBarsDemo()) }
+        ),
+        ShowcaseEntry(
             id: "shutter-capture-button",
             title: "Shutter Capture Button",
             category: "Media",
