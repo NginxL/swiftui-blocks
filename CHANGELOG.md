@@ -270,6 +270,9 @@ on `main`.
   navigation bar as a mirrored, blurred reflection instead of being stretched
   or cropped. It takes any artwork, a title and the content that scrolls below,
   and the effect can be turned off.
+- Terminal Window, a dark terminal that plays a script of commands typed behind
+  a blinking cursor and their output, with checkmarks, auto scroll, looping and
+  tap to replay.
 
 ### Changed
 

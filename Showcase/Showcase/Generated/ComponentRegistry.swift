@@ -2856,6 +2856,15 @@ enum ComponentRegistry {
             demo: { AnyView(SettingsScreenGroupedDemo()) }
         ),
         ShowcaseEntry(
+            id: "terminal-window",
+            title: "Terminal Window",
+            category: "Patterns",
+            summary: "A terminal window that plays a script, typing each command after a blinking cursor and printing its output, with checkmarks, auto scroll, looping and tap to replay.",
+            keywords: ["terminal", "command line", "console", "typing animation", "cli", "code demo", "landing page", "shell", "terminal", "línea de comandos", "consola", "animación de escritura", "cli", "demo de código", "página de inicio", "shell"],
+            minIOS: "18.0",
+            demo: { AnyView(TerminalWindowDemo()) }
+        ),
+        ShowcaseEntry(
             id: "vertical-timeline",
             title: "Vertical Timeline",
             category: "Patterns",
