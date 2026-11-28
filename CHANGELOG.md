@@ -254,6 +254,9 @@ on `main`.
 - Image Resolve Loader, a placeholder for a picture being generated or loaded
   that resolves from a coarse, blurred mosaic in its own colors into the sharp
   content, with a shimmer, a progress label and a short glow.
+- Hourglass Loader, an hourglass drawn in code whose sand drains into a growing
+  mound and turns over with a spring. It can also show real progress, and
+  VoiceOver reads it as a progress indicator.
 
 ### Changed
 

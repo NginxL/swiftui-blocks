@@ -1,5 +1,5 @@
 {
-  "count": 379,
+  "count": 380,
   "components": [
     {
       "id": "analog-clock-face",
@@ -10585,6 +10585,50 @@
       "path": "Components/Loaders/DotsPulseLoader/DotsPulseLoader.swift",
       "preview": "Components/Loaders/DotsPulseLoader/DotsPulseLoader.webp",
       "rawURL": "https://raw.githubusercontent.com/magnoscg/swiftui-blocks/HEAD/Components/Loaders/DotsPulseLoader/DotsPulseLoader.swift"
+    },
+    {
+      "id": "hourglass-loader",
+      "name": "HourglassLoader",
+      "title": "Hourglass Loader",
+      "category": "Loaders",
+      "summary": "An hourglass drawn in code whose sand drains into a growing mound and flips over with a spring, or shows real progress.",
+      "keywords": {
+        "en": [
+          "hourglass",
+          "sand",
+          "loader",
+          "timer",
+          "progress",
+          "waiting",
+          "flip",
+          "sand clock"
+        ],
+        "es": [
+          "reloj de arena",
+          "arena",
+          "cargador",
+          "temporizador",
+          "progreso",
+          "espera",
+          "girar",
+          "carga"
+        ]
+      },
+      "difficulty": "intermediate",
+      "minIOS": "18.0",
+      "apis": [
+        "TimelineView",
+        "Shape",
+        "Path",
+        "Spring",
+        "accessibilityRepresentation"
+      ],
+      "origin": {
+        "kind": "original"
+      },
+      "path": "Components/Loaders/HourglassLoader/HourglassLoader.swift",
+      "preview": "Components/Loaders/HourglassLoader/HourglassLoader.webp",
+      "rawURL": "https://raw.githubusercontent.com/magnoscg/swiftui-blocks/HEAD/Components/Loaders/HourglassLoader/HourglassLoader.swift"
     },
     {
       "id": "image-resolve-loader",

@@ -1,0 +1,15 @@
+{
+  "id": "hourglass-loader",
+  "name": "HourglassLoader",
+  "title": "Hourglass Loader",
+  "category": "Loaders",
+  "summary": "An hourglass drawn in code whose sand drains into a growing mound and flips over with a spring, or shows real progress.",
+  "keywords": {
+    "en": ["hourglass", "sand", "loader", "timer", "progress", "waiting", "flip", "sand clock"],
+    "es": ["reloj de arena", "arena", "cargador", "temporizador", "progreso", "espera", "girar", "carga"]
+  },
+  "difficulty": "intermediate",
+  "minIOS": "18.0",
+  "apis": ["TimelineView", "Shape", "Path", "Spring", "accessibilityRepresentation"],
+  "origin": { "kind": "original" }
+}

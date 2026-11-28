@@ -2328,6 +2328,15 @@ enum ComponentRegistry {
             demo: { AnyView(DotsPulseLoaderDemo()) }
         ),
         ShowcaseEntry(
+            id: "hourglass-loader",
+            title: "Hourglass Loader",
+            category: "Loaders",
+            summary: "An hourglass drawn in code whose sand drains into a growing mound and flips over with a spring, or shows real progress.",
+            keywords: ["hourglass", "sand", "loader", "timer", "progress", "waiting", "flip", "sand clock", "reloj de arena", "arena", "cargador", "temporizador", "progreso", "espera", "girar", "carga"],
+            minIOS: "18.0",
+            demo: { AnyView(HourglassLoaderDemo()) }
+        ),
+        ShowcaseEntry(
             id: "image-resolve-loader",
             title: "Image Resolve Loader",
             category: "Loaders",
