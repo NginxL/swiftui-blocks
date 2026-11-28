@@ -1191,6 +1191,15 @@ enum ComponentRegistry {
             demo: { AnyView(BorderBeamModifierDemo()) }
         ),
         ShowcaseEntry(
+            id: "crt-screen-shader",
+            title: "CRT Screen Shader",
+            category: "Effects",
+            summary: "A view modifier that makes any view look like an old tube screen, with curved glass, scanlines, an RGB grille, a vignette and a faint flicker, switched on with a power-on sweep by a Metal shader.",
+            keywords: ["crt", "retro", "scanlines", "tube screen", "terminal", "shader", "metal", "vintage monitor", "crt", "retro", "líneas de escaneo", "pantalla de tubo", "terminal", "shader", "metal", "monitor antiguo"],
+            minIOS: "18.0",
+            demo: { AnyView(CRTScreenShaderDemo()) }
+        ),
+        ShowcaseEntry(
             id: "chromatic-glitch-shader",
             title: "Chromatic Glitch Shader",
             category: "Effects",

@@ -234,6 +234,9 @@ on `main`.
   side, with finished, current and locked levels grouped in units. The current
   level bounces under a Start bubble, locked ones shake, and a floating button
   brings the current level back.
+- CRT Screen Shader, a view modifier that turns any view into an old tube
+  screen with curved glass, scanlines, an RGB grille, dark corners and a faint
+  flicker, switched on and off with a power-on sweep, drawn by a Metal shader.
 
 ### Changed
 
