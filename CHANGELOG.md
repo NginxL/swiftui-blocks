@@ -408,6 +408,10 @@ on `main`.
 - Clock Wipe Transition, a custom transition that reveals or hides a view with
   a radial sweep like the hand of a clock, from any start angle and in either
   direction. It works with any `if` or `switch` and fades with Reduce Motion.
+- Cube Pager Transition, a horizontal pager whose pages turn like the faces of
+  a cube as you drag, settling on the nearest page. It takes any views as pages
+  and a binding to the current index, mirrors in right-to-left layouts and
+  slides flat with Reduce Motion.
 
 ### Changed
 

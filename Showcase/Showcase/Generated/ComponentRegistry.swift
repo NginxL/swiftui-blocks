@@ -3810,6 +3810,15 @@ enum ComponentRegistry {
             }
         ),
         ShowcaseEntry(
+            id: "cube-pager-transition",
+            title: "Cube Pager Transition",
+            category: "Transitions",
+            summary: "A horizontal pager whose pages turn like the faces of a cube, following the finger and settling on the nearest page.",
+            keywords: ["cube", "pager", "3d transition", "stories", "paging scroll view", "rotation", "perspective", "swipe pages", "cubo", "paginador", "transición 3d", "historias", "scroll paginado", "rotación", "perspectiva", "deslizar páginas"],
+            minIOS: "18.0",
+            demo: { AnyView(CubePagerTransitionDemo()) }
+        ),
+        ShowcaseEntry(
             id: "dissolve-shader-transition",
             title: "Dissolve Shader Transition",
             category: "Transitions",

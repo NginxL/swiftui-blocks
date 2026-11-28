@@ -1,5 +1,5 @@
 {
-  "count": 423,
+  "count": 424,
   "components": [
     {
       "id": "analog-clock-face",
@@ -17240,6 +17240,52 @@
       "path": "Components/Transitions/CrossFadeNavigation/CrossFadeNavigation.swift",
       "preview": "Components/Transitions/CrossFadeNavigation/CrossFadeNavigation.webp",
       "rawURL": "https://raw.githubusercontent.com/magnoscg/swiftui-blocks/HEAD/Components/Transitions/CrossFadeNavigation/CrossFadeNavigation.swift"
+    },
+    {
+      "id": "cube-pager-transition",
+      "name": "CubePagerTransition",
+      "title": "Cube Pager Transition",
+      "category": "Transitions",
+      "summary": "A horizontal pager whose pages turn like the faces of a cube, following the finger and settling on the nearest page.",
+      "keywords": {
+        "en": [
+          "cube",
+          "pager",
+          "3d transition",
+          "stories",
+          "paging scroll view",
+          "rotation",
+          "perspective",
+          "swipe pages"
+        ],
+        "es": [
+          "cubo",
+          "paginador",
+          "transición 3d",
+          "historias",
+          "scroll paginado",
+          "rotación",
+          "perspectiva",
+          "deslizar páginas"
+        ]
+      },
+      "difficulty": "intermediate",
+      "minIOS": "18.0",
+      "apis": [
+        "ScrollView",
+        "scrollTargetBehavior",
+        "scrollPosition",
+        "onScrollPhaseChange",
+        "visualEffect",
+        "rotation3DEffect",
+        "Group(subviews:)"
+      ],
+      "origin": {
+        "kind": "original"
+      },
+      "path": "Components/Transitions/CubePagerTransition/CubePagerTransition.swift",
+      "preview": "Components/Transitions/CubePagerTransition/CubePagerTransition.webp",
+      "rawURL": "https://raw.githubusercontent.com/magnoscg/swiftui-blocks/HEAD/Components/Transitions/CubePagerTransition/CubePagerTransition.swift"
     },
     {
       "id": "dissolve-shader-transition",
