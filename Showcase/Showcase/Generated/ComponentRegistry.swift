@@ -3567,6 +3567,15 @@ enum ComponentRegistry {
             demo: { AnyView(GlyphWaveTextDemo()) }
         ),
         ShowcaseEntry(
+            id: "hand-drawn-highlight-text",
+            title: "Hand Drawn Highlight Text",
+            category: "Text",
+            summary: "A paragraph whose marked phrases get a marker highlight, underline, wavy line or circle that draws itself by hand, one after another, following the words as they wrap.",
+            keywords: ["highlight", "highlighter", "marker", "underline", "wavy underline", "circle annotation", "hand drawn", "text annotation", "text renderer", "resaltado", "rotulador", "marcador", "subrayado", "subrayado ondulado", "círculo", "dibujado a mano", "anotación de texto"],
+            minIOS: "18.0",
+            demo: { AnyView(HandDrawnHighlightTextDemo()) }
+        ),
+        ShowcaseEntry(
             id: "highlighted-search-text",
             title: "Highlighted Search Text",
             category: "Text",
