@@ -2463,6 +2463,15 @@ enum ComponentRegistry {
             demo: { AnyView(CameraZoomDialDemo()) }
         ),
         ShowcaseEntry(
+            id: "chaptered-seek-bar",
+            title: "Chaptered Seek Bar",
+            category: "Media",
+            summary: "A video seek bar split into chapter segments, with a bubble that names the chapter and time while scrubbing.",
+            keywords: ["seek bar", "chapters", "video player", "scrubber", "timeline", "progress bar", "segments", "playback", "barra de reproducción", "capítulos", "reproductor de vídeo", "línea de tiempo", "barra de progreso", "segmentos", "avanzar", "reproducción"],
+            minIOS: "18.0",
+            demo: { AnyView(ChapteredSeekBarDemo()) }
+        ),
+        ShowcaseEntry(
             id: "double-tap-seek-overlay",
             title: "Double Tap Seek Overlay",
             category: "Media",

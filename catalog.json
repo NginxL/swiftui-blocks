@@ -1,5 +1,5 @@
 {
-  "count": 381,
+  "count": 382,
   "components": [
     {
       "id": "analog-clock-face",
@@ -11228,6 +11228,50 @@
       "path": "Components/Media/CameraZoomDial/CameraZoomDial.swift",
       "preview": "Components/Media/CameraZoomDial/CameraZoomDial.webp",
       "rawURL": "https://raw.githubusercontent.com/magnoscg/swiftui-blocks/HEAD/Components/Media/CameraZoomDial/CameraZoomDial.swift"
+    },
+    {
+      "id": "chaptered-seek-bar",
+      "name": "ChapteredSeekBar",
+      "title": "Chaptered Seek Bar",
+      "category": "Media",
+      "summary": "A video seek bar split into chapter segments, with a bubble that names the chapter and time while scrubbing.",
+      "keywords": {
+        "en": [
+          "seek bar",
+          "chapters",
+          "video player",
+          "scrubber",
+          "timeline",
+          "progress bar",
+          "segments",
+          "playback"
+        ],
+        "es": [
+          "barra de reproducción",
+          "capítulos",
+          "reproductor de vídeo",
+          "línea de tiempo",
+          "barra de progreso",
+          "segmentos",
+          "avanzar",
+          "reproducción"
+        ]
+      },
+      "difficulty": "intermediate",
+      "minIOS": "18.0",
+      "apis": [
+        "DragGesture",
+        "GestureState",
+        "sensoryFeedback",
+        "accessibilityAdjustableAction",
+        "onGeometryChange"
+      ],
+      "origin": {
+        "kind": "original"
+      },
+      "path": "Components/Media/ChapteredSeekBar/ChapteredSeekBar.swift",
+      "preview": "Components/Media/ChapteredSeekBar/ChapteredSeekBar.webp",
+      "rawURL": "https://raw.githubusercontent.com/magnoscg/swiftui-blocks/HEAD/Components/Media/ChapteredSeekBar/ChapteredSeekBar.swift"
     },
     {
       "id": "double-tap-seek-overlay",

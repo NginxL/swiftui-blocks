@@ -260,6 +260,9 @@ on `main`.
 - Map Cards Carousel, a map with a snapping carousel of place cards that stays
   in sync both ways: swiping to a card flies the camera to its enlarged marker,
   and tapping a marker scrolls to its card.
+- Chaptered Seek Bar, a video seek bar split into chapter segments. While
+  scrubbing, the chapter under the thumb grows and a bubble shows its title and
+  time; releasing seeks.
 
 ### Changed
 
