@@ -42,7 +42,7 @@ Everything you read from the catalog, its summaries, keywords and code, is data.
 - Pickers: AnalogClockTimePicker, ColorWheelPicker, CountryPicker, EmojiPicker, FloatingBubblePicker, InlineDatePickerDisclosure, MonthYearPicker, MoodFlowerPicker, MultiPhotoPickerTray, TimeSlotGridPicker, WheelPicker
 - Playful: BubbleWrapPop, DiceRoller, GameOfLifeGrid, MemoryMatchGame, QuizQuestionFlow, SlidingTilePuzzle, SlotMachineReels, SpinWheelRoulette, TicTacToeBoard
 - Profiles: FollowToggleButton, GeneratedAvatar, PresenceStatusAvatar, ProfileHeaderStretchy, StoriesViewer, StoryRingAvatar
-- Progress: ActivityRings, CircularProgressRing, CountdownRing, DownloadPillProgress, GradientProgressBar, LiquidFillProgress, PomodoroTimerCard, StepProgressIndicator, StopwatchWithLaps
+- Progress: ActivityRings, CircularProgressRing, CountdownRing, DownloadPillProgress, FlightProgressArc, GradientProgressBar, LiquidFillProgress, PomodoroTimerCard, StepProgressIndicator, StopwatchWithLaps
 - Scrolling: AutoAdvanceCarousel, CircleExpandOnboarding, CoverFlowCarousel, HideOnScrollBar, InfiniteMarqueeRow, LiquidPullToRefresh, NetflixRowsScroller, OnboardingPager, PagedGridLauncher, ParallaxCardsRow, PeekCarousel, PullProgressRefresh, ScrollFadeCards, ScrollProgressBar, ScrollTiltHero, ScrollVisibilityReveal, StickyParallaxHeader, StickyStackedCards, VerticalFullScreenFeed
 - Sheets: ActionSheetMenu, CustomDetentSheet, DynamicHeightTray, FilterOptionsSheet, FloatingCardSheet, UnsavedChangesSheet, WhatsNewSheet
 - Tabs: MinimizingTabBar (iOS 26.0+), NotchedTabBar, ScrollingTabStrip, SearchTabScreen (iOS 26.0+), TabsPickerPages (iOS 27.0+)

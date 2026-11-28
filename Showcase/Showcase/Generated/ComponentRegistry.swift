@@ -3207,6 +3207,15 @@ enum ComponentRegistry {
             demo: { AnyView(DownloadPillProgressDemo()) }
         ),
         ShowcaseEntry(
+            id: "flight-progress-arc",
+            title: "Flight Progress Arc",
+            category: "Progress",
+            summary: "A flight card with a plane that glides along a dotted arc between two airport codes, with the departure and arrival times, the time left and a status pill.",
+            keywords: ["flight", "plane", "airport", "travel", "trip progress", "boarding pass", "arc", "time left", "flight status", "vuelo", "avión", "aeropuerto", "viaje", "progreso del viaje", "tarjeta de embarque", "arco", "tiempo restante", "estado del vuelo"],
+            minIOS: "18.0",
+            demo: { AnyView(FlightProgressArcDemo()) }
+        ),
+        ShowcaseEntry(
             id: "gradient-progress-bar",
             title: "Gradient Progress Bar",
             category: "Progress",

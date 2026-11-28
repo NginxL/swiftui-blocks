@@ -1,5 +1,5 @@
 {
-  "count": 428,
+  "count": 429,
   "components": [
     {
       "id": "analog-clock-face",
@@ -14580,6 +14580,53 @@
       "path": "Components/Progress/DownloadPillProgress/DownloadPillProgress.swift",
       "preview": "Components/Progress/DownloadPillProgress/DownloadPillProgress.webp",
       "rawURL": "https://raw.githubusercontent.com/magnoscg/swiftui-blocks/HEAD/Components/Progress/DownloadPillProgress/DownloadPillProgress.swift"
+    },
+    {
+      "id": "flight-progress-arc",
+      "name": "FlightProgressArc",
+      "title": "Flight Progress Arc",
+      "category": "Progress",
+      "summary": "A flight card with a plane that glides along a dotted arc between two airport codes, with the departure and arrival times, the time left and a status pill.",
+      "keywords": {
+        "en": [
+          "flight",
+          "plane",
+          "airport",
+          "travel",
+          "trip progress",
+          "boarding pass",
+          "arc",
+          "time left",
+          "flight status"
+        ],
+        "es": [
+          "vuelo",
+          "avión",
+          "aeropuerto",
+          "viaje",
+          "progreso del viaje",
+          "tarjeta de embarque",
+          "arco",
+          "tiempo restante",
+          "estado del vuelo"
+        ]
+      },
+      "difficulty": "intermediate",
+      "minIOS": "18.0",
+      "apis": [
+        "Shape",
+        "trim",
+        "Animatable",
+        "TimelineView",
+        "AnyLayout",
+        "Duration.UnitsFormatStyle"
+      ],
+      "origin": {
+        "kind": "original"
+      },
+      "path": "Components/Progress/FlightProgressArc/FlightProgressArc.swift",
+      "preview": "Components/Progress/FlightProgressArc/FlightProgressArc.webp",
+      "rawURL": "https://raw.githubusercontent.com/magnoscg/swiftui-blocks/HEAD/Components/Progress/FlightProgressArc/FlightProgressArc.swift"
     },
     {
       "id": "gradient-progress-bar",

@@ -427,6 +427,10 @@ on `main`.
   breaks and a long break, with a ring that empties, session dots and Start,
   Pause and Skip buttons. It keeps time from end dates, so it stays right while
   the app is away.
+- Flight Progress Arc, a flight card with a plane that glides along a dotted
+  arc between two airport codes, with the departure and arrival times, the time
+  left and an On time, Delayed or Landed pill. Its progress can be given or
+  worked out from the two dates and the clock.
 
 ### Changed
 
