@@ -1,5 +1,5 @@
 {
-  "count": 400,
+  "count": 401,
   "components": [
     {
       "id": "analog-clock-face",
@@ -14032,6 +14032,49 @@
       "path": "Components/Playful/TicTacToeBoard/TicTacToeBoard.swift",
       "preview": "Components/Playful/TicTacToeBoard/TicTacToeBoard.webp",
       "rawURL": "https://raw.githubusercontent.com/magnoscg/swiftui-blocks/HEAD/Components/Playful/TicTacToeBoard/TicTacToeBoard.swift"
+    },
+    {
+      "id": "follow-toggle-button",
+      "name": "FollowToggleButton",
+      "title": "Follow Toggle Button",
+      "category": "Profiles",
+      "summary": "A follow button that shows a spinner while it saves, morphs into a quieter Following, asks before unfollowing and shakes back when the request fails, with a round badge variant for avatars.",
+      "keywords": {
+        "en": [
+          "follow button",
+          "following",
+          "unfollow",
+          "subscribe",
+          "social",
+          "loading button",
+          "avatar badge",
+          "toggle"
+        ],
+        "es": [
+          "botón seguir",
+          "siguiendo",
+          "dejar de seguir",
+          "suscribirse",
+          "red social",
+          "botón con carga",
+          "insignia de avatar",
+          "interruptor"
+        ]
+      },
+      "difficulty": "beginner",
+      "minIOS": "18.0",
+      "apis": [
+        "confirmationDialog",
+        "keyframeAnimator",
+        "ProgressView",
+        "AccessibilityNotification"
+      ],
+      "origin": {
+        "kind": "original"
+      },
+      "path": "Components/Profiles/FollowToggleButton/FollowToggleButton.swift",
+      "preview": "Components/Profiles/FollowToggleButton/FollowToggleButton.webp",
+      "rawURL": "https://raw.githubusercontent.com/magnoscg/swiftui-blocks/HEAD/Components/Profiles/FollowToggleButton/FollowToggleButton.swift"
     },
     {
       "id": "generated-avatar",

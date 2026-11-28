@@ -3090,6 +3090,15 @@ enum ComponentRegistry {
             demo: { AnyView(TicTacToeBoardDemo()) }
         ),
         ShowcaseEntry(
+            id: "follow-toggle-button",
+            title: "Follow Toggle Button",
+            category: "Profiles",
+            summary: "A follow button that shows a spinner while it saves, morphs into a quieter Following, asks before unfollowing and shakes back when the request fails, with a round badge variant for avatars.",
+            keywords: ["follow button", "following", "unfollow", "subscribe", "social", "loading button", "avatar badge", "toggle", "botón seguir", "siguiendo", "dejar de seguir", "suscribirse", "red social", "botón con carga", "insignia de avatar", "interruptor"],
+            minIOS: "18.0",
+            demo: { AnyView(FollowToggleButtonDemo()) }
+        ),
+        ShowcaseEntry(
             id: "generated-avatar",
             title: "Generated Avatar",
             category: "Profiles",

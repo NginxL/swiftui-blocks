@@ -326,6 +326,10 @@ on `main`.
   with initials on a hashed gradient or a mirrored identicon, as a circle or a
   rounded square. It handles names of several words, emoji and scripts without
   capitals, and picks white or black text to contrast with the background.
+- Follow Toggle Button, a follow button that shows a spinner while it saves,
+  settles into a quieter Following, asks before unfollowing and shakes back
+  when the request fails. It also comes as a small round badge for an avatar
+  that turns into a checkmark and shrinks away.
 
 ### Changed
 
