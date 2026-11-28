@@ -1056,6 +1056,15 @@ enum ComponentRegistry {
             demo: { AnyView(PathTrimDrawOnDemo()) }
         ),
         ShowcaseEntry(
+            id: "pixel-art-canvas",
+            title: "Pixel Art Canvas",
+            category: "Drawing",
+            summary: "A pixel art editor with a palette, eraser, paint bucket, undo and a live thumbnail, whose grid is a Codable value of color indices.",
+            keywords: ["pixel art", "sprite editor", "pixel grid", "paint bucket", "flood fill", "drawing", "palette", "undo", "pixel art", "editor de sprites", "cuadrícula de píxeles", "bote de pintura", "relleno", "dibujo", "paleta", "deshacer"],
+            minIOS: "18.0",
+            demo: { AnyView(PixelArtCanvasDemo()) }
+        ),
+        ShowcaseEntry(
             id: "polygon-morph-shape",
             title: "Polygon Morph Shape",
             category: "Drawing",

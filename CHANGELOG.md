@@ -142,6 +142,9 @@ on `main`.
   pressed out of a matching background with light and dark shadows that follow
   the color scheme. Pressed and on also take the tint, and Increase Contrast
   adds borders.
+- Pixel Art Canvas, a pixel art editor with a palette, an eraser, a paint
+  bucket, undo, clear and a live thumbnail. Its grid is a Codable value of
+  color indices, ready to save.
 
 ### Changed
 

@@ -1,5 +1,5 @@
 {
-  "count": 349,
+  "count": 350,
   "components": [
     {
       "id": "analog-clock-face",
@@ -4869,6 +4869,49 @@
       "path": "Components/Drawing/PathTrimDrawOn/PathTrimDrawOn.swift",
       "preview": "Components/Drawing/PathTrimDrawOn/PathTrimDrawOn.webp",
       "rawURL": "https://raw.githubusercontent.com/magnoscg/swiftui-blocks/HEAD/Components/Drawing/PathTrimDrawOn/PathTrimDrawOn.swift"
+    },
+    {
+      "id": "pixel-art-canvas",
+      "name": "PixelArtCanvas",
+      "title": "Pixel Art Canvas",
+      "category": "Drawing",
+      "summary": "A pixel art editor with a palette, eraser, paint bucket, undo and a live thumbnail, whose grid is a Codable value of color indices.",
+      "keywords": {
+        "en": [
+          "pixel art",
+          "sprite editor",
+          "pixel grid",
+          "paint bucket",
+          "flood fill",
+          "drawing",
+          "palette",
+          "undo"
+        ],
+        "es": [
+          "pixel art",
+          "editor de sprites",
+          "cuadrícula de píxeles",
+          "bote de pintura",
+          "relleno",
+          "dibujo",
+          "paleta",
+          "deshacer"
+        ]
+      },
+      "difficulty": "intermediate",
+      "minIOS": "18.0",
+      "apis": [
+        "Canvas",
+        "DragGesture",
+        "GestureState",
+        "Codable"
+      ],
+      "origin": {
+        "kind": "original"
+      },
+      "path": "Components/Drawing/PixelArtCanvas/PixelArtCanvas.swift",
+      "preview": "Components/Drawing/PixelArtCanvas/PixelArtCanvas.webp",
+      "rawURL": "https://raw.githubusercontent.com/magnoscg/swiftui-blocks/HEAD/Components/Drawing/PixelArtCanvas/PixelArtCanvas.swift"
     },
     {
       "id": "polygon-morph-shape",
