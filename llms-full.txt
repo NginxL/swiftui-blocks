@@ -62545,7 +62545,8 @@ struct ChapteredSeekBar: View {
             track(spans: spans, widths: widths, time: time, index: index)
             labels(title: title, time: time, total: total)
         }
-        .sensoryFeedback(trigger: isScrubbing ? index : nil) { old, new in
+        // Without the parameter types, Swift 6.3 cannot type-check this chain in time.
+        .sensoryFeedback(trigger: isScrubbing ? index : nil) { (old: Int?, new: Int?) in
             old != nil && new != nil && old != new ? .impact(weight: .light) : nil
         }
         .accessibilityElement(children: .ignore)
