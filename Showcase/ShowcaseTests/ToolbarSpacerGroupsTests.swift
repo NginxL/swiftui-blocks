@@ -55,15 +55,4 @@ struct ToolbarSpacerGroupsTests {
 
         #expect(slots == [.action("bold"), .action("list"), .flexibleSpacer, .action("compose")])
     }
-
-    @available(iOS 26, *)
-    @Test func slotIDsAreUniqueAndStayTheSameWhenGroupingToggles() {
-        let groups = [["undo", "redo"], ["share"], ["done"]]
-
-        let grouped = ToolbarSpacerGroupsLogic.slots(groups: groups, primary: "compose", isGrouped: true)
-        let ungrouped = ToolbarSpacerGroupsLogic.slots(groups: groups, primary: "compose", isGrouped: false)
-
-        #expect(Set(grouped.map(\.id)).count == grouped.count)
-        #expect(ungrouped.allSatisfy { slot in grouped.contains { $0.id == slot.id } })
-    }
 }

@@ -18,18 +18,10 @@ struct ToolbarSpacerGroupsAction: Identifiable {
 }
 
 @available(iOS 26, *)
-nonisolated enum ToolbarSpacerGroupsSlot: Hashable, Identifiable {
+nonisolated enum ToolbarSpacerGroupsSlot: Hashable {
     case action(String)
     case fixedSpacer(after: String)
     case flexibleSpacer
-
-    var id: String {
-        switch self {
-        case .action(let id): "action-\(id)"
-        case .fixedSpacer(let id): "fixed-\(id)"
-        case .flexibleSpacer: "flexible"
-        }
-    }
 }
 
 @available(iOS 26, *)
@@ -106,8 +98,21 @@ struct ToolbarSpacerGroups<Content: View>: View {
             isGrouped: isGrouped
         )
 
-        return ForEach(slots) { slot in
+        return ToolbarSpacerGroupsSlotList(slots: slots[...], actions: actions, placement: placement)
+    }
+}
+
+@available(iOS 26, *)
+private struct ToolbarSpacerGroupsSlotList: ToolbarContent {
+    let slots: ArraySlice<ToolbarSpacerGroupsSlot>
+    let actions: [String: ToolbarSpacerGroupsAction]
+    let placement: ToolbarItemPlacement
+
+    // The iOS 26 SDK has no ForEach of toolbar content, so the list draws its first slot and then the rest.
+    var body: some ToolbarContent {
+        if let slot = slots.first {
             ToolbarSpacerGroupsSlotContent(slot: slot, actions: actions, placement: placement)
+            ToolbarSpacerGroupsSlotList(slots: slots.dropFirst(), actions: actions, placement: placement)
         }
     }
 }
