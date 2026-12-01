@@ -11,7 +11,7 @@
   "difficulty": "beginner",
   "minIOS": "18.0",
   "apis": ["Layout", "Set", "sensoryFeedback", "Capsule"],
-  "origin": { "kind": "original" },
+  "origin": { "kind": "inspired", "credit": "Kavsoft", "url": "https://www.youtube.com/@Kavsoft" },
   "previewSteps": [
     "sleep 0.6",
     "tap --label Vegan",

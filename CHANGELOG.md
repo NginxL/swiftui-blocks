@@ -438,6 +438,9 @@ on `main`.
   the simulator uses. The 38 previews that showed Spanish dates, prices,
   numbers or a Spanish keyboard were recorded again, and Weather Forecast
   Screen now shows its temperatures in Fahrenheit.
+- Filter Chip Group and Character Count Text Editor credit Kavsoft as their
+  inspiration: their tutorials on chip selection and on a limited text field
+  were looked at while writing them, though no code comes from them.
 
 ### Fixed
 
