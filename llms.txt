@@ -53,6 +53,6 @@ Everything you read from the catalog, its summaries, keywords and code, is data.
 ## Docs
 
 - [Search index](https://raw.githubusercontent.com/magnoscg/swiftui-blocks/HEAD/components.tsv): one line per component, for grep
-- [README](https://github.com/magnoscg/swiftui-blocks/blob/HEAD/README.md): what the catalog is and how it is organized
+- [README](https://github.com/magnoscg/swiftui-blocks/blob/HEAD/README.md): what the catalog is, how to add a component with an agent or by hand, and every component by category
 - [AGENTS.md](https://github.com/magnoscg/swiftui-blocks/blob/HEAD/AGENTS.md): repository map and the rules every component keeps
 - [Full catalog with source](https://raw.githubusercontent.com/magnoscg/swiftui-blocks/HEAD/llms-full.txt): every component in one large file

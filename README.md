@@ -4,7 +4,7 @@
 
 # SwiftUI Blocks
 
-*Copy-paste SwiftUI components, animations and transitions for iOS 18 through iOS 27.*
+*Free SwiftUI components for your AI agent, or use them your way. iOS 18 to 27.*
 
 <a href="https://swiftuiblocks.dev/"><img src=".github/readme/browse-catalog.svg" alt="Browse the catalog" width="440"></a>
 
@@ -14,11 +14,17 @@
 [![Stars](https://img.shields.io/github/stars/magnoscg/swiftui-blocks)](https://github.com/magnoscg/swiftui-blocks/stargazers)
 [![License: MIT](https://img.shields.io/github/license/magnoscg/swiftui-blocks)](LICENSE)
 
-From a one-line button style to a view drawn by a Metal shader. There is no
-package to install: find a component, copy its file into your project and it
-is your code. Swift 6, nothing deprecated, and a preview of every one.
-
 </div>
+
+Install the skill once, then ask in plain words. Your agent adds one Swift
+file to your project. Free, MIT, no package.
+
+```sh
+npx skills add magnoscg/swiftui-blocks-skill
+```
+
+It works with Claude Code, Codex, Copilot CLI, Cursor and Gemini CLI.
+No agent? [Copy the file yourself](#no-agent-copy-the-file).
 
 <div align="center">
 
@@ -38,35 +44,46 @@ is your code. Swift 6, nothing deprecated, and a preview of every one.
 
 </div>
 
-## At a glance
+## Give your agent the catalog
 
-| | |
+### 1. Install the skill
+
+The command above works for any agent. Some take it as a plugin too:
+
+```sh
+# Claude Code
+claude plugin marketplace add magnoscg/swiftui-blocks-skill
+claude plugin install swiftui-blocks@swiftuiblocks
+
+# Codex
+codex plugin marketplace add magnoscg/swiftui-blocks-skill
+codex plugin add swiftui-blocks@swiftuiblocks
+```
+
+[Install for your agent](https://swiftuiblocks.dev/install/) has Copilot CLI
+and Gemini CLI, how to update and how to copy the [skill](skills/swiftui-blocks/SKILL.md)
+by hand.
+
+### 2. Ask for what you want to see
+
+Describe what it does, not what it is called. Spanish works too: every
+component has keywords in both languages.
+
+| You ask | Your agent adds |
 |---|---|
-| Install | None. Copy one Swift file into your project, and its Metal shader if it has one |
-| Platforms | iOS 18 to iOS 27. Each component states its own minimum |
-| Language | Swift 6, with complete concurrency checking, with or without the main actor as the default isolation |
-| Technologies | The current Apple API for each iOS version, and nothing deprecated |
-| Accessibility | Reduce Motion, Dynamic Type, VoiceOver and right-to-left layouts |
-| Texts | What you pass to a component is a `LocalizedStringResource`, so it lands in your String Catalog |
-| Search | Keywords on every component, in English and Spanish, for people and for AI agents |
-| For agents | A short `llms.txt`, a search index for `grep` and a skill, so finding a component costs an agent a few thousand tokens |
-| License | MIT. Every file carries its notice |
+| *Add a like button that bursts into hearts* | [Like Burst Button](Components/Buttons/LikeBurstButton) |
+| *Make the delete button fire only after a long press* | [Hold To Confirm Button](Components/Buttons/HoldToConfirmButton) |
+| *Build a paywall that shows what happens each day of the trial* | [Trial Timeline Paywall](Components/Commerce/TrialTimelinePaywall) |
+| *Show my three daily goals as activity rings* | [Activity Rings](Components/Progress/ActivityRings) |
+| *Group my editing tools in a Liquid Glass strip* | [Glass Tool Strip](Components/Glass/GlassToolStrip), iOS 26 |
 
-## Contents
+Your agent searches the catalog, checks the minimum iOS of the component
+against your deployment target, says which one it chose and downloads its
+file. [Prompts that work](https://swiftuiblocks.dev/prompts/) has more.
 
-- [For AI agents](#for-ai-agents)
-- [Use a component](#use-a-component)
-- [Catalog](#catalog)
-- [How the catalog is organized](#how-the-catalog-is-organized)
-- [The rules every component keeps](#the-rules-every-component-keeps)
-- [Development](#development)
-- [Contributing](#contributing)
-- [Credits](#credits)
-- [License](#license)
+### Without installing anything
 
-## For AI agents
-
-Ask your coding agent for what you need. Change the first line of this prompt:
+Paste this into any agent, and change the first line:
 
 ```text
 Add a SwiftUI component for: a like button that bursts into hearts.
@@ -76,21 +93,7 @@ my deployment target. Download its file into my project with curl (and its
 Ask me before replacing a file or changing anything else.
 ```
 
-If you use the catalog often, install the [skill](skills/swiftui-blocks/SKILL.md)
-and just ask: *add a SwiftUI like button*.
-
-```sh
-npx skills add magnoscg/swiftui-blocks-skill
-```
-
-In Claude Code it is also a plugin:
-
-```sh
-claude plugin marketplace add magnoscg/swiftui-blocks-skill
-claude plugin install swiftui-blocks@swiftuiblocks
-```
-
-[Install for your agent](https://swiftuiblocks.dev/install/) has every option.
+### What an agent reads
 
 | File | What it is for |
 |---|---|
@@ -99,19 +102,15 @@ claude plugin install swiftui-blocks@swiftuiblocks
 | [catalog.json](catalog.json) | Every component as data, for tools |
 | [llms-full.txt](llms-full.txt) | Every component with its source inline. Large: an agent does not need it |
 
-- Compare the minimum iOS of a component with the deployment target before you copy it.
-- A component with a shader is two files. Copy both into the same target: it draws nothing without its shader.
-- Keep the two lines at the top of each file. They are the license notice.
+## No agent? Copy the file
 
-To change the catalog itself, read [AGENTS.md](AGENTS.md).
-
-## Use a component
-
-1. **Find it.** [Search the catalog](https://swiftuiblocks.dev/)
-   by name, category, iOS version, level or the Apple API it uses, or look in
+1. **Find it.** [Search the catalog](https://swiftuiblocks.dev/catalog/) by
+   name, category, iOS version, level or the Apple API it uses, or look in
    [the table below](#catalog).
-2. **Copy its file.** One `.swift` file holds the component, a demo and a
-   preview. The few drawn by a shader have a `.metal` file to copy too.
+2. **Copy its file.** On its page, press **Copy code** or **Download .swift**.
+   One file holds the component, a demo and a preview. The few drawn by a
+   shader have a `.metal` file to add to the same target: they draw nothing
+   without it.
 3. **Use it.** It is your code now: no package, no version to track.
 
 ```swift
@@ -121,33 +120,27 @@ PulseRingButton(systemImage: "mic.fill", label: "Record") {
 ```
 
 The `Demo` view and the `#Preview` at the end of each file show how to use
-it, and you can delete them afterwards.
+it, and you can delete them afterwards. Keep the two lines at the top: they
+are the license notice.
 
-### Try every component
+## What every component keeps
 
-The Showcase app has the demo of every component. Clone the repository, then
-open `Showcase/Showcase.xcodeproj` and run it in the simulator:
+- **Self-contained.** One file, or two with a Metal shader, with no dependency
+  on another component, a package or an asset.
+- **Current.** Swift 6 with complete concurrency checking, with or without the
+  main actor as the default isolation. Observation, and nothing deprecated.
+- **Honest about versions.** iOS 18 is the baseline. A component that needs a
+  newer iOS says so with `@available` and in its metadata.
+- **Accessible.** Reduce Motion, Dynamic Type, VoiceOver and right-to-left
+  layouts.
+- **Localizable.** A text you pass to a component is a
+  `LocalizedStringResource`, so it lands in your String Catalog.
+- **Clean origin.** Original work, or code under a compatible license with its
+  notice kept. See [where code may come from](CONTRIBUTING.md#where-code-may-come-from).
 
-```sh
-git clone --depth 1 https://github.com/magnoscg/swiftui-blocks
-cd swiftui-blocks
-```
-
-It needs:
-
-- **Xcode 27.2 or later.** With Xcode 26.6, the one CI uses, run
-  `node scripts/catalog.mjs prune 26` first, with Node 24 or later. It removes
-  the components that need iOS 27 from your copy. `git restore .` brings them
-  back, and also undoes any other change in your copy.
-- **The Metal toolchain**, a separate download that the shaders need:
-  `xcodebuild -downloadComponent MetalToolchain`.
-- **Your own team on an iPhone.** The project sets none, and a bundle
-  identifier belongs to one account only. Choose your team under Signing &
-  Capabilities, change the bundle identifier to one of yours, and keep both
-  changes out of your commits.
-
-Your agent can do it for you: [Running the Showcase](AGENTS.md#running-the-showcase)
-has the commands.
+The Showcase app has the demo of every one: clone the repository and open
+`Showcase/Showcase.xcodeproj`.
+[Running the Showcase](AGENTS.md#running-the-showcase) says what it needs.
 
 ## Catalog
 
@@ -196,68 +189,22 @@ has the commands.
 
 <!-- catalog:end -->
 
-## How the catalog is organized
-
-Each component lives in its own folder, under its category:
-
-```text
-Components/
-  <Category>/
-    <Name>/
-      <Name>.swift       The component, a demo and a preview, in one file
-      <Name>.meta.json   Keywords, minimum iOS, APIs used, difficulty, origin
-      <Name>.webp        An animated preview of what it looks like
-      <Name>.metal       Its Metal shader, in the few components that have one
-```
-
-## The rules every component keeps
-
-- **Self-contained.** One file wherever possible, with no dependency on
-  another component, a package or an asset you would have to bring along. The
-  one exception is a component drawn by a Metal shader: it has a second file to
-  copy, `<Name>.metal`, and its documentation says so.
-- **Current.** Swift 6, Observation and Swift Testing. Nothing deprecated.
-- **Honest about versions.** A component that needs a newer iOS says so with
-  `@available` and in its metadata. It adds a fallback only where one is
-  natural.
-- **Accessible.** It respects Reduce Motion, Dynamic Type and VoiceOver, and it
-  works in right-to-left layouts.
-- **Visible.** Every component has an animated preview, here and on the site.
-- **Clean origin.** Original work, or code under a compatible license with its
-  notice kept. See [where code may come from](CONTRIBUTING.md#where-code-may-come-from).
-
-## Development
-
-Node 24 or later and Xcode 27.2 or later. The scripts have no dependencies.
-
-```sh
-make catalog         # rewrite the generated files after changing a component
-make check           # fail if a component breaks a rule or a generated file is stale
-make test            # the tests of the catalog tooling and of the skill build
-make record          # record the preview of a component in the simulator
-make docs            # build the site into docs/dist
-make showcase-test   # run the Swift Testing suite in the simulator
-make verify          # check, test, the main-actor build and the Showcase tests
-```
-
-CI runs the checks, the site and the Showcase tests on iOS 26 and iOS 18 for
-every pull request. A change is done when `make verify` passes.
-[AGENTS.md](AGENTS.md) has every command and the rules.
-
 ## Contributing
 
 Ideas, components and fixes are welcome. Start with
-[CONTRIBUTING.md](CONTRIBUTING.md). Everyone involved follows the
-[code of conduct](CODE_OF_CONDUCT.md), and vulnerabilities go through
-[SECURITY.md](SECURITY.md).
+[CONTRIBUTING.md](CONTRIBUTING.md). [AGENTS.md](AGENTS.md) has the rules and
+the commands, for you and for your agent: a change is done when `make verify`
+passes. Everyone involved follows the [code of conduct](CODE_OF_CONDUCT.md),
+and vulnerabilities go through [SECURITY.md](SECURITY.md).
 
 ## Credits
 
 Most components are original. The ones that take an idea from somewhere say
-so in their metadata, with a link: nine from the tutorials of
-[Kavsoft](https://www.youtube.com/@Kavsoft), and others from Apple's own apps,
-two WWDC sessions, Blinkist, Family and Magic UI. No code was taken from any
-of them: each is an implementation written from scratch.
+so in their metadata, with a credit and a link: the tutorials of
+[Kavsoft](https://www.youtube.com/@Kavsoft), Apple's own apps and two WWDC
+sessions, Blinkist, Family, Exyte, Cuberto, Magic UI, Aceternity UI, Cult UI
+and React Bits. No code was taken from any of them: each is an implementation
+written from scratch.
 
 ## License
 

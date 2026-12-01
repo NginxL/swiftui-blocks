@@ -927,7 +927,7 @@ function renderLLMs(components) {
     '## Docs',
     '',
     `- [Search index](${RAW_BASE}/${SEARCH_INDEX}): one line per component, for grep`,
-    `- [README](${BLOB_BASE}/README.md): what the catalog is and how it is organized`,
+    `- [README](${BLOB_BASE}/README.md): what the catalog is, how to add a component with an agent or by hand, and every component by category`,
     `- [AGENTS.md](${BLOB_BASE}/AGENTS.md): repository map and the rules every component keeps`,
     `- [Full catalog with source](${RAW_BASE}/llms-full.txt): every component in one large file`,
     '',
