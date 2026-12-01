@@ -29,8 +29,10 @@ struct DitherShaderEffectTests {
 
     @Test func theMatrixSpreadsSixteenDifferentThresholdsEvenly() {
         let thresholds = (0..<4).flatMap { row in (0..<4).map { column in DitherShaderEffectLogic.threshold(column: column, row: row, shift: 0) } }
+        let sorted: [Double] = thresholds.sorted()
+        let even: [Double] = (0..<16).map { (Double($0) + 0.5) / 16 }
 
-        #expect(thresholds.sorted() == (0..<16).map { (Double($0) + 0.5) / 16 })
+        #expect(sorted == even)
     }
 
     @Test func theMatrixRepeatsEveryFourDots() {
@@ -67,9 +69,11 @@ struct DitherShaderEffectTests {
     @Test func aColorBetweenTwoLevelsTakesOneOfThem() {
         let low = DitherShaderEffectLogic.level(of: 0.5, levels: 4, threshold: 0.1)
         let high = DitherShaderEffectLogic.level(of: 0.5, levels: 4, threshold: 0.9)
+        let oneThird: Double = 1.0 / 3
+        let twoThirds: Double = 2.0 / 3
 
-        #expect(low == 1.0 / 3)
-        #expect(high == 2.0 / 3)
+        #expect(low == oneThird)
+        #expect(high == twoThirds)
     }
 
     @Test func theShimmerTakesOneOfSixteenPlacesAndWraps() {

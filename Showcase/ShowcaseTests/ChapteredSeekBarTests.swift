@@ -76,9 +76,11 @@ import Testing
 
     @Test func widthsAreProportionalAndLeaveTheGaps() {
         let widths = ChapteredSeekBarLogic.widths(of: spans, width: 210, gap: 5)
+        let gaps: CGFloat = 5 * 2
+        let total: CGFloat = widths.reduce(0, +) + gaps
 
         #expect(widths == [40, 80, 80])
-        #expect(widths.reduce(0, +) + 5 * 2 == 210)
+        #expect(total == 210)
     }
 
     @Test func widthsNeverGoNegative() {
@@ -124,7 +126,9 @@ import Testing
     // MARK: - Fill
 
     @Test func eachSegmentFillsWithTheTimePlayedInIt() {
-        #expect(spans.map { ChapteredSeekBarLogic.fill(of: $0, at: 40) } == [1, 0.5, 0])
+        let fills: [Double] = spans.map { ChapteredSeekBarLogic.fill(of: $0, at: 40) }
+
+        #expect(fills == [1, 0.5, 0])
     }
 
     // MARK: - Chapter actions
