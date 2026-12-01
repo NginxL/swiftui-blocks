@@ -361,7 +361,8 @@ struct StorageUsageBarDemo: View {
                 Text("Storage")
                     .font(.largeTitle.bold())
 
-                Picker("Device", selection: Binding(get: { device }, set: show)) {
+                // A closure, not `show` itself: Swift 6.3 crashes converting the method to this setter.
+                Picker("Device", selection: Binding(get: { device }, set: { show($0) })) {
                     ForEach(StorageUsageBarDemoDevice.allCases) { device in
                         Text(device.title).tag(device)
                     }

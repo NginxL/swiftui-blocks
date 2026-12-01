@@ -384,7 +384,8 @@ struct FunnelChartDemo: View {
                 Text("Sign-ups")
                     .font(.largeTitle.bold())
 
-                Picker("Period", selection: Binding(get: { period }, set: show)) {
+                // A closure, not `show` itself: Swift 6.3 crashes converting the method to this setter.
+                Picker("Period", selection: Binding(get: { period }, set: { show($0) })) {
                     ForEach(FunnelChartDemoPeriod.allCases) { period in
                         Text(period.title).tag(period)
                     }
