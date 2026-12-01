@@ -165,7 +165,7 @@ struct BackgroundExtensionHeroDemo: View {
                 }
             }
         }
-        .simultaneousGesture(DragGesture(minimumDistance: 0).onChanged { _ in isAutoPlaying = false })
+        .gesture(DemoTouchObserver { isAutoPlaying = false })
         .task {
             guard !reduceMotion else {
                 isExtended = true
@@ -209,6 +209,27 @@ private struct BackgroundExtensionHeroDemoArtwork: View {
                 .stroke(.white.opacity(0.5), lineWidth: 3)
                 .frame(width: 120, height: 120)
                 .offset(x: -130, y: -110)
+        }
+    }
+}
+
+/// Only for this demo: it sees every touch begin and lets it through to what was touched.
+private struct DemoTouchObserver: UIGestureRecognizerRepresentable {
+    let onTouch: () -> Void
+
+    func makeUIGestureRecognizer(context: Context) -> Recognizer {
+        let recognizer = Recognizer()
+        recognizer.onTouch = onTouch
+        return recognizer
+    }
+
+    final class Recognizer: UIGestureRecognizer {
+        var onTouch: () -> Void = {}
+
+        override func touchesBegan(_ touches: Set<UITouch>, with event: UIEvent) {
+            super.touchesBegan(touches, with: event)
+            onTouch()
+            state = .failed
         }
     }
 }

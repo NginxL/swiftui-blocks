@@ -453,7 +453,7 @@ struct WindingLevelPathDemo: View {
         .safeAreaInset(edge: .top, spacing: 0) {
             header
         }
-        .simultaneousGesture(DragGesture(minimumDistance: 0).onChanged { _ in isAutoPlaying = false })
+        .gesture(DemoTouchObserver { isAutoPlaying = false })
         .task {
             while isAutoPlaying, progress < levelCount - 1 {
                 try? await Task.sleep(for: .seconds(1.3))
@@ -514,6 +514,27 @@ struct WindingLevelPathDemo: View {
         .padding(.vertical, 12)
         .background(.bar)
         .animation(.snappy, value: progress)
+    }
+}
+
+/// Only for this demo: it sees every touch begin and lets it through to what was touched.
+private struct DemoTouchObserver: UIGestureRecognizerRepresentable {
+    let onTouch: () -> Void
+
+    func makeUIGestureRecognizer(context: Context) -> Recognizer {
+        let recognizer = Recognizer()
+        recognizer.onTouch = onTouch
+        return recognizer
+    }
+
+    final class Recognizer: UIGestureRecognizer {
+        var onTouch: () -> Void = {}
+
+        override func touchesBegan(_ touches: Set<UITouch>, with event: UIEvent) {
+            super.touchesBegan(touches, with: event)
+            onTouch()
+            state = .failed
+        }
     }
 }
 

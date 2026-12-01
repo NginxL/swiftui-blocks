@@ -208,7 +208,7 @@ struct GlassMorphTransitionDemo: View {
             .padding(24)
             .frame(maxHeight: .infinity, alignment: .bottom)
         }
-        .simultaneousGesture(DragGesture(minimumDistance: 0).onChanged { _ in isAutoPlaying = false })
+        .gesture(DemoTouchObserver { isAutoPlaying = false })
         .task(id: reduceMotion) {
             guard !reduceMotion else { return }
 
@@ -226,6 +226,27 @@ struct GlassMorphTransitionDemo: View {
                 guard !Task.isCancelled, isAutoPlaying else { return }
                 style = styles[((styles.firstIndex(of: style) ?? 0) + 1) % styles.count]
             }
+        }
+    }
+}
+
+/// Only for this demo: it sees every touch begin and lets it through to what was touched.
+private struct DemoTouchObserver: UIGestureRecognizerRepresentable {
+    let onTouch: () -> Void
+
+    func makeUIGestureRecognizer(context: Context) -> Recognizer {
+        let recognizer = Recognizer()
+        recognizer.onTouch = onTouch
+        return recognizer
+    }
+
+    final class Recognizer: UIGestureRecognizer {
+        var onTouch: () -> Void = {}
+
+        override func touchesBegan(_ touches: Set<UITouch>, with event: UIEvent) {
+            super.touchesBegan(touches, with: event)
+            onTouch()
+            state = .failed
         }
     }
 }

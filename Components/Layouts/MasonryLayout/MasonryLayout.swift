@@ -120,7 +120,7 @@ struct MasonryLayoutDemo: View {
             }
             .padding(20)
         }
-        .simultaneousGesture(DragGesture(minimumDistance: 0).onChanged { _ in isAutoPlaying = false })
+        .gesture(DemoTouchObserver { isAutoPlaying = false })
         .task(id: isAutoPlaying && !reduceMotion) {
             guard isAutoPlaying, !reduceMotion else { return }
             while isAutoPlaying {
@@ -128,6 +128,27 @@ struct MasonryLayoutDemo: View {
                 guard !Task.isCancelled, isAutoPlaying else { return }
                 withAnimation(.smooth(duration: 0.5)) { columns = columns == 2 ? 3 : 2 }
             }
+        }
+    }
+}
+
+/// Only for this demo: it sees every touch begin and lets it through to what was touched.
+private struct DemoTouchObserver: UIGestureRecognizerRepresentable {
+    let onTouch: () -> Void
+
+    func makeUIGestureRecognizer(context: Context) -> Recognizer {
+        let recognizer = Recognizer()
+        recognizer.onTouch = onTouch
+        return recognizer
+    }
+
+    final class Recognizer: UIGestureRecognizer {
+        var onTouch: () -> Void = {}
+
+        override func touchesBegan(_ touches: Set<UITouch>, with event: UIEvent) {
+            super.touchesBegan(touches, with: event)
+            onTouch()
+            state = .failed
         }
     }
 }

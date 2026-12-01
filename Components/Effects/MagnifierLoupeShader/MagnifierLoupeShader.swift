@@ -275,7 +275,7 @@ struct MagnifierLoupeShaderDemo: View {
                 .onChanged { point = $0.location }
                 .onEnded { _ in point = nil }
         )
-        .simultaneousGesture(DragGesture(minimumDistance: 0).onChanged { _ in isAutoPlaying = false })
+        .gesture(DemoTouchObserver { isAutoPlaying = false })
         .background(Color(.systemBackground).ignoresSafeArea())
         .task {
             var step = 0
@@ -327,6 +327,27 @@ private struct MagnifierLoupeShaderDemoPlate: View {
         .background(.quaternary.opacity(0.5), in: .rect(cornerRadius: 16))
         .accessibilityElement()
         .accessibilityLabel("A plate of tiny leaves, stars, birds and insects in the colors of the seasons")
+    }
+}
+
+/// Only for this demo: it sees every touch begin and lets it through to what was touched.
+private struct DemoTouchObserver: UIGestureRecognizerRepresentable {
+    let onTouch: () -> Void
+
+    func makeUIGestureRecognizer(context: Context) -> Recognizer {
+        let recognizer = Recognizer()
+        recognizer.onTouch = onTouch
+        return recognizer
+    }
+
+    final class Recognizer: UIGestureRecognizer {
+        var onTouch: () -> Void = {}
+
+        override func touchesBegan(_ touches: Set<UITouch>, with event: UIEvent) {
+            super.touchesBegan(touches, with: event)
+            onTouch()
+            state = .failed
+        }
     }
 }
 

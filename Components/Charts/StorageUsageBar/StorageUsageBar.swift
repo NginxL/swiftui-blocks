@@ -385,7 +385,7 @@ struct StorageUsageBarDemo: View {
             .padding(.vertical, 12)
         }
         .background(Color(uiColor: .systemGroupedBackground).ignoresSafeArea())
-        .simultaneousGesture(DragGesture(minimumDistance: 0).onChanged { _ in isAutoPlaying = false })
+        .gesture(DemoTouchObserver { isAutoPlaying = false })
         .task {
             var step = 0
             while isAutoPlaying {
@@ -404,6 +404,27 @@ struct StorageUsageBarDemo: View {
     private func show(_ newDevice: StorageUsageBarDemoDevice) {
         selection = nil
         device = newDevice
+    }
+}
+
+/// Only for this demo: it sees every touch begin and lets it through to what was touched.
+private struct DemoTouchObserver: UIGestureRecognizerRepresentable {
+    let onTouch: () -> Void
+
+    func makeUIGestureRecognizer(context: Context) -> Recognizer {
+        let recognizer = Recognizer()
+        recognizer.onTouch = onTouch
+        return recognizer
+    }
+
+    final class Recognizer: UIGestureRecognizer {
+        var onTouch: () -> Void = {}
+
+        override func touchesBegan(_ touches: Set<UITouch>, with event: UIEvent) {
+            super.touchesBegan(touches, with: event)
+            onTouch()
+            state = .failed
+        }
     }
 }
 

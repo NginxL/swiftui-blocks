@@ -195,7 +195,7 @@ struct CubePagerTransitionDemo: View {
             }
         }
         .ignoresSafeArea()
-        .simultaneousGesture(DragGesture(minimumDistance: 0).onChanged { _ in isAutoPlaying = false })
+        .gesture(DemoTouchObserver { isAutoPlaying = false })
         .task(id: reduceMotion) {
             guard !reduceMotion else { return }
             let order = [1, 2, 3, 2, 1, 0]
@@ -235,6 +235,27 @@ struct CubePagerTransitionDemo: View {
         .padding(.top, 80)
         .padding(.bottom, 110)
         .background(LinearGradient(colors: story.colors, startPoint: .topLeading, endPoint: .bottomTrailing))
+    }
+}
+
+/// Only for this demo: it sees every touch begin and lets it through to what was touched.
+private struct DemoTouchObserver: UIGestureRecognizerRepresentable {
+    let onTouch: () -> Void
+
+    func makeUIGestureRecognizer(context: Context) -> Recognizer {
+        let recognizer = Recognizer()
+        recognizer.onTouch = onTouch
+        return recognizer
+    }
+
+    final class Recognizer: UIGestureRecognizer {
+        var onTouch: () -> Void = {}
+
+        override func touchesBegan(_ touches: Set<UITouch>, with event: UIEvent) {
+            super.touchesBegan(touches, with: event)
+            onTouch()
+            state = .failed
+        }
     }
 }
 

@@ -107,7 +107,7 @@ struct CustomDetentSheetDemo: View {
         ) {
             sheet
         }
-        .simultaneousGesture(stopAutoPlay)
+        .gesture(DemoTouchObserver { isAutoPlaying = false })
         .task { isPresented = true }
         .task(id: isPresented && !reduceMotion) {
             guard isPresented, !reduceMotion else { return }
@@ -132,11 +132,7 @@ struct CustomDetentSheetDemo: View {
             .padding(24)
         }
         // The sheet is its own presentation, so a touch in it does not reach the gesture behind.
-        .simultaneousGesture(stopAutoPlay)
-    }
-
-    private var stopAutoPlay: some Gesture {
-        DragGesture(minimumDistance: 0).onChanged { _ in isAutoPlaying = false }
+        .gesture(DemoTouchObserver { isAutoPlaying = false })
     }
 
     // Only the demo moves the sheet by itself, by changing the selected detent.
@@ -157,6 +153,27 @@ struct CustomDetentSheetDemo: View {
                 selection = expected
             }
             index = (index + 1) % order.count
+        }
+    }
+}
+
+/// Only for this demo: it sees every touch begin and lets it through to what was touched.
+private struct DemoTouchObserver: UIGestureRecognizerRepresentable {
+    let onTouch: () -> Void
+
+    func makeUIGestureRecognizer(context: Context) -> Recognizer {
+        let recognizer = Recognizer()
+        recognizer.onTouch = onTouch
+        return recognizer
+    }
+
+    final class Recognizer: UIGestureRecognizer {
+        var onTouch: () -> Void = {}
+
+        override func touchesBegan(_ touches: Set<UITouch>, with event: UIEvent) {
+            super.touchesBegan(touches, with: event)
+            onTouch()
+            state = .failed
         }
     }
 }

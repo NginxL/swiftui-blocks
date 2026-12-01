@@ -443,6 +443,12 @@ on `main`.
 
 - The clock of the Notification Stack demo stays on one line with a 12-hour
   region.
+- A demo that plays by itself lets the touch that stops it reach what it
+  touched. Under the gesture that stopped it, a segmented picker, a toolbar
+  button with an icon and, on iOS 18, a slider ignored a touch of normal
+  length, as in the demos of Funnel Chart, Masonry Layout and Sorting
+  Visualizer. The 101 demos that stop this way now see the touch begin with
+  a gesture recognizer that lets it through.
 
 ## 0.21.0 - 2026-11-27
 
