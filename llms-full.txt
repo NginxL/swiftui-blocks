@@ -1411,7 +1411,7 @@ struct SortingVisualizerDemo: View {
             .padding(20)
         }
         .scrollBounceBehavior(.basedOnSize)
-        .simultaneousGesture(DragGesture(minimumDistance: 0).onChanged { _ in isAutoPlaying = false })
+        .gesture(DemoTouchObserver { isAutoPlaying = false })
         .task {
             while isAutoPlaying {
                 try? await Task.sleep(for: .seconds(1.3))
@@ -1427,6 +1427,27 @@ struct SortingVisualizerDemo: View {
         let all = SortingVisualizerAlgorithm.allCases
         let index = all.firstIndex(of: run.algorithm) ?? 0
         return all[(index + 1) % all.count]
+    }
+}
+
+/// Only for this demo: it sees every touch begin and lets it through to what was touched.
+private struct DemoTouchObserver: UIGestureRecognizerRepresentable {
+    let onTouch: () -> Void
+
+    func makeUIGestureRecognizer(context: Context) -> Recognizer {
+        let recognizer = Recognizer()
+        recognizer.onTouch = onTouch
+        return recognizer
+    }
+
+    final class Recognizer: UIGestureRecognizer {
+        var onTouch: () -> Void = {}
+
+        override func touchesBegan(_ touches: Set<UITouch>, with event: UIEvent) {
+            super.touchesBegan(touches, with: event)
+            onTouch()
+            state = .failed
+        }
     }
 }
 
@@ -2961,12 +2982,33 @@ struct InteractiveDotGridBackgroundDemo: View {
             .padding(.top, 72)
             .allowsHitTesting(false)
         }
-        .simultaneousGesture(DragGesture(minimumDistance: 0).onChanged { _ in isAutoPlaying = false })
+        .gesture(DemoTouchObserver { isAutoPlaying = false })
     }
 
     private func figureEight(at date: Date) -> UnitPoint {
         let angle = date.timeIntervalSinceReferenceDate / 4 * 2 * .pi
         return UnitPoint(x: 0.5 + 0.3 * sin(angle), y: 0.58 + 0.12 * sin(angle * 2))
+    }
+}
+
+/// Only for this demo: it sees every touch begin and lets it through to what was touched.
+private struct DemoTouchObserver: UIGestureRecognizerRepresentable {
+    let onTouch: () -> Void
+
+    func makeUIGestureRecognizer(context: Context) -> Recognizer {
+        let recognizer = Recognizer()
+        recognizer.onTouch = onTouch
+        return recognizer
+    }
+
+    final class Recognizer: UIGestureRecognizer {
+        var onTouch: () -> Void = {}
+
+        override func touchesBegan(_ touches: Set<UITouch>, with event: UIEvent) {
+            super.touchesBegan(touches, with: event)
+            onTouch()
+            state = .failed
+        }
     }
 }
 
@@ -4630,7 +4672,7 @@ struct WeatherEffectsBackgroundDemo: View {
             .environment(\.colorScheme, .dark)
             .padding(.bottom, 40)
         }
-        .simultaneousGesture(DragGesture(minimumDistance: 0).onChanged { _ in isAutoPlaying = false })
+        .gesture(DemoTouchObserver { isAutoPlaying = false })
         .task {
             while isAutoPlaying {
                 try? await Task.sleep(for: .seconds(1.8))
@@ -4639,6 +4681,27 @@ struct WeatherEffectsBackgroundDemo: View {
                 let next = ((all.firstIndex(of: weather) ?? 0) + 1) % all.count
                 weather = all[next]
             }
+        }
+    }
+}
+
+/// Only for this demo: it sees every touch begin and lets it through to what was touched.
+private struct DemoTouchObserver: UIGestureRecognizerRepresentable {
+    let onTouch: () -> Void
+
+    func makeUIGestureRecognizer(context: Context) -> Recognizer {
+        let recognizer = Recognizer()
+        recognizer.onTouch = onTouch
+        return recognizer
+    }
+
+    final class Recognizer: UIGestureRecognizer {
+        var onTouch: () -> Void = {}
+
+        override func touchesBegan(_ touches: Set<UITouch>, with event: UIEvent) {
+            super.touchesBegan(touches, with: event)
+            onTouch()
+            state = .failed
         }
     }
 }
@@ -4946,7 +5009,7 @@ struct BadgedIconButtonDemo: View {
                 .frame(maxWidth: .infinity, maxHeight: .infinity)
         }
         .background(Color(uiColor: .systemGroupedBackground).ignoresSafeArea())
-        .simultaneousGesture(DragGesture(minimumDistance: 0).onChanged { _ in isAutoPlaying = false })
+        .gesture(DemoTouchObserver { isAutoPlaying = false })
         .task {
             var step = 0
             while isAutoPlaying {
@@ -4959,6 +5022,27 @@ struct BadgedIconButtonDemo: View {
                 }
                 step += 1
             }
+        }
+    }
+}
+
+/// Only for this demo: it sees every touch begin and lets it through to what was touched.
+private struct DemoTouchObserver: UIGestureRecognizerRepresentable {
+    let onTouch: () -> Void
+
+    func makeUIGestureRecognizer(context: Context) -> Recognizer {
+        let recognizer = Recognizer()
+        recognizer.onTouch = onTouch
+        return recognizer
+    }
+
+    final class Recognizer: UIGestureRecognizer {
+        var onTouch: () -> Void = {}
+
+        override func touchesBegan(_ touches: Set<UITouch>, with event: UIEvent) {
+            super.touchesBegan(touches, with: event)
+            onTouch()
+            state = .failed
         }
     }
 }
@@ -5786,7 +5870,7 @@ struct DepthPushButtonStyleDemo: View {
                 .ignoresSafeArea()
         )
         .tint(.orange)
-        .simultaneousGesture(DragGesture(minimumDistance: 0).onChanged { _ in isAutoPlaying = false })
+        .gesture(DemoTouchObserver { isAutoPlaying = false })
         .onChange(of: isAutoPlaying) { autoPressed = nil }
         .task { await autoPlay() }
     }
@@ -5921,6 +6005,27 @@ struct DepthPushButtonStyleDemo: View {
             step += 1
             try? await Task.sleep(for: .seconds(0.75))
             guard !Task.isCancelled, isAutoPlaying else { return }
+        }
+    }
+}
+
+/// Only for this demo: it sees every touch begin and lets it through to what was touched.
+private struct DemoTouchObserver: UIGestureRecognizerRepresentable {
+    let onTouch: () -> Void
+
+    func makeUIGestureRecognizer(context: Context) -> Recognizer {
+        let recognizer = Recognizer()
+        recognizer.onTouch = onTouch
+        return recognizer
+    }
+
+    final class Recognizer: UIGestureRecognizer {
+        var onTouch: () -> Void = {}
+
+        override func touchesBegan(_ touches: Set<UITouch>, with event: UIEvent) {
+            super.touchesBegan(touches, with: event)
+            onTouch()
+            state = .failed
         }
     }
 }
@@ -9614,7 +9719,7 @@ struct StreakCalendarDemo: View {
         }
         .frame(maxWidth: .infinity, maxHeight: .infinity)
         .background(Color(.systemGroupedBackground))
-        .simultaneousGesture(DragGesture(minimumDistance: 0).onChanged { _ in isAutoPlaying = false })
+        .gesture(DemoTouchObserver { isAutoPlaying = false })
         .task {
             while isAutoPlaying {
                 for step in Self.steps {
@@ -9677,6 +9782,27 @@ struct StreakCalendarDemo: View {
         let calendar = Calendar.current
         let anchor = anchor(today: .now, calendar: calendar)
         return Set(offsets.compactMap { calendar.date(byAdding: .day, value: $0, to: anchor) })
+    }
+}
+
+/// Only for this demo: it sees every touch begin and lets it through to what was touched.
+private struct DemoTouchObserver: UIGestureRecognizerRepresentable {
+    let onTouch: () -> Void
+
+    func makeUIGestureRecognizer(context: Context) -> Recognizer {
+        let recognizer = Recognizer()
+        recognizer.onTouch = onTouch
+        return recognizer
+    }
+
+    final class Recognizer: UIGestureRecognizer {
+        var onTouch: () -> Void = {}
+
+        override func touchesBegan(_ touches: Set<UITouch>, with event: UIEvent) {
+            super.touchesBegan(touches, with: event)
+            onTouch()
+            state = .failed
+        }
     }
 }
 
@@ -10588,7 +10714,7 @@ struct YearOverviewCalendarDemo: View {
         .padding(.horizontal, 16)
         .frame(maxWidth: .infinity, maxHeight: .infinity)
         .background(Color(.systemGroupedBackground))
-        .simultaneousGesture(DragGesture(minimumDistance: 0).onChanged { _ in isAutoPlaying = false })
+        .gesture(DemoTouchObserver { isAutoPlaying = false })
         .task {
             while isAutoPlaying {
                 try? await Task.sleep(for: .seconds(0.8))
@@ -10623,6 +10749,27 @@ private struct YearOverviewCalendarDemoLegend: LabelStyle {
                 .font(.system(size: 6))
                 .foregroundStyle(.red)
             configuration.title
+        }
+    }
+}
+
+/// Only for this demo: it sees every touch begin and lets it through to what was touched.
+private struct DemoTouchObserver: UIGestureRecognizerRepresentable {
+    let onTouch: () -> Void
+
+    func makeUIGestureRecognizer(context: Context) -> Recognizer {
+        let recognizer = Recognizer()
+        recognizer.onTouch = onTouch
+        return recognizer
+    }
+
+    final class Recognizer: UIGestureRecognizer {
+        var onTouch: () -> Void = {}
+
+        override func touchesBegan(_ touches: Set<UITouch>, with event: UIEvent) {
+            super.touchesBegan(touches, with: event)
+            onTouch()
+            state = .failed
         }
     }
 }
@@ -11201,7 +11348,7 @@ struct FolderOpenCardDemo: View {
         }
         .scrollBounceBehavior(.basedOnSize)
         .background(Color(.systemGroupedBackground))
-        .simultaneousGesture(DragGesture(minimumDistance: 0).onChanged { _ in isAutoPlaying = false })
+        .gesture(DemoTouchObserver { isAutoPlaying = false })
         .task {
             guard !reduceMotion else { return }
             var folder = 0
@@ -11283,6 +11430,27 @@ private struct FolderOpenCardDemoNote: View {
         }
         .lineLimit(lineLimit)
         .minimumScaleFactor(0.5)
+    }
+}
+
+/// Only for this demo: it sees every touch begin and lets it through to what was touched.
+private struct DemoTouchObserver: UIGestureRecognizerRepresentable {
+    let onTouch: () -> Void
+
+    func makeUIGestureRecognizer(context: Context) -> Recognizer {
+        let recognizer = Recognizer()
+        recognizer.onTouch = onTouch
+        return recognizer
+    }
+
+    final class Recognizer: UIGestureRecognizer {
+        var onTouch: () -> Void = {}
+
+        override func touchesBegan(_ touches: Set<UITouch>, with event: UIEvent) {
+            super.touchesBegan(touches, with: event)
+            onTouch()
+            state = .failed
+        }
     }
 }
 
@@ -12353,7 +12521,7 @@ struct TearOffTicketCardDemo: View {
         .defaultScrollAnchor(.center, for: .alignment)
         .scrollBounceBehavior(.basedOnSize)
         .background(Color(.systemGroupedBackground))
-        .simultaneousGesture(DragGesture(minimumDistance: 0).onChanged { _ in isAutoPlaying = false })
+        .gesture(DemoTouchObserver { isAutoPlaying = false })
         .task {
             while isAutoPlaying {
                 try? await Task.sleep(for: .seconds(isUsed ? 1.0 : 2.2))
@@ -12429,6 +12597,27 @@ struct TearOffTicketCardDemo: View {
         .padding(.horizontal, 12)
         .frame(maxWidth: .infinity, maxHeight: .infinity)
         .background(.black.opacity(0.12))
+    }
+}
+
+/// Only for this demo: it sees every touch begin and lets it through to what was touched.
+private struct DemoTouchObserver: UIGestureRecognizerRepresentable {
+    let onTouch: () -> Void
+
+    func makeUIGestureRecognizer(context: Context) -> Recognizer {
+        let recognizer = Recognizer()
+        recognizer.onTouch = onTouch
+        return recognizer
+    }
+
+    final class Recognizer: UIGestureRecognizer {
+        var onTouch: () -> Void = {}
+
+        override func touchesBegan(_ touches: Set<UITouch>, with event: UIEvent) {
+            super.touchesBegan(touches, with: event)
+            onTouch()
+            state = .failed
+        }
     }
 }
 
@@ -14016,7 +14205,7 @@ struct FunnelChartDemo: View {
             .padding(.vertical, 12)
         }
         .background(Color(uiColor: .systemGroupedBackground).ignoresSafeArea())
-        .simultaneousGesture(DragGesture(minimumDistance: 0).onChanged { _ in isAutoPlaying = false })
+        .gesture(DemoTouchObserver { isAutoPlaying = false })
         .task {
             var step = 0
             while isAutoPlaying {
@@ -14034,6 +14223,27 @@ struct FunnelChartDemo: View {
 
     private func show(_ newPeriod: FunnelChartDemoPeriod) {
         period = newPeriod
+    }
+}
+
+/// Only for this demo: it sees every touch begin and lets it through to what was touched.
+private struct DemoTouchObserver: UIGestureRecognizerRepresentable {
+    let onTouch: () -> Void
+
+    func makeUIGestureRecognizer(context: Context) -> Recognizer {
+        let recognizer = Recognizer()
+        recognizer.onTouch = onTouch
+        return recognizer
+    }
+
+    final class Recognizer: UIGestureRecognizer {
+        var onTouch: () -> Void = {}
+
+        override func touchesBegan(_ touches: Set<UITouch>, with event: UIEvent) {
+            super.touchesBegan(touches, with: event)
+            onTouch()
+            state = .failed
+        }
     }
 }
 
@@ -15124,7 +15334,7 @@ struct RangeBarChartDemo: View {
         .padding(16)
         .frame(maxWidth: .infinity, maxHeight: .infinity)
         .background(Color(.systemGroupedBackground))
-        .simultaneousGesture(DragGesture(minimumDistance: 0).onChanged { _ in isAutoPlaying = false })
+        .gesture(DemoTouchObserver { isAutoPlaying = false })
         .task(id: reduceMotion) {
             guard !reduceMotion else { return }
             let days = [4, 1, 6, 2]
@@ -15164,6 +15374,27 @@ struct RangeBarChartDemo: View {
         }
         .animation(.snappy, value: selection)
         .accessibilityElement(children: .combine)
+    }
+}
+
+/// Only for this demo: it sees every touch begin and lets it through to what was touched.
+private struct DemoTouchObserver: UIGestureRecognizerRepresentable {
+    let onTouch: () -> Void
+
+    func makeUIGestureRecognizer(context: Context) -> Recognizer {
+        let recognizer = Recognizer()
+        recognizer.onTouch = onTouch
+        return recognizer
+    }
+
+    final class Recognizer: UIGestureRecognizer {
+        var onTouch: () -> Void = {}
+
+        override func touchesBegan(_ touches: Set<UITouch>, with event: UIEvent) {
+            super.touchesBegan(touches, with: event)
+            onTouch()
+            state = .failed
+        }
     }
 }
 
@@ -16062,7 +16293,8 @@ struct SleepStagesChartDemo: View {
         }
         .frame(maxWidth: .infinity, maxHeight: .infinity)
         .background(Color(.systemGroupedBackground))
-        .simultaneousGesture(DragGesture(minimumDistance: 0).onChanged { _ in isAutoPlaying = false }.onEnded { _ in selection = nil })
+        .gesture(DemoTouchObserver { isAutoPlaying = false })
+        .onChange(of: isAutoPlaying) { selection = nil }
         .task(id: reduceMotion) {
             guard !reduceMotion else { return }
             let blocks = [2, 9, 13, 16]
@@ -16091,6 +16323,27 @@ struct SleepStagesChartDemo: View {
         .padding(20)
         .background(Color(.secondarySystemGroupedBackground), in: .rect(cornerRadius: 24))
         .padding(16)
+    }
+}
+
+/// Only for this demo: it sees every touch begin and lets it through to what was touched.
+private struct DemoTouchObserver: UIGestureRecognizerRepresentable {
+    let onTouch: () -> Void
+
+    func makeUIGestureRecognizer(context: Context) -> Recognizer {
+        let recognizer = Recognizer()
+        recognizer.onTouch = onTouch
+        return recognizer
+    }
+
+    final class Recognizer: UIGestureRecognizer {
+        var onTouch: () -> Void = {}
+
+        override func touchesBegan(_ touches: Set<UITouch>, with event: UIEvent) {
+            super.touchesBegan(touches, with: event)
+            onTouch()
+            state = .failed
+        }
     }
 }
 
@@ -16680,7 +16933,7 @@ struct StorageUsageBarDemo: View {
             .padding(.vertical, 12)
         }
         .background(Color(uiColor: .systemGroupedBackground).ignoresSafeArea())
-        .simultaneousGesture(DragGesture(minimumDistance: 0).onChanged { _ in isAutoPlaying = false })
+        .gesture(DemoTouchObserver { isAutoPlaying = false })
         .task {
             var step = 0
             while isAutoPlaying {
@@ -16699,6 +16952,27 @@ struct StorageUsageBarDemo: View {
     private func show(_ newDevice: StorageUsageBarDemoDevice) {
         selection = nil
         device = newDevice
+    }
+}
+
+/// Only for this demo: it sees every touch begin and lets it through to what was touched.
+private struct DemoTouchObserver: UIGestureRecognizerRepresentable {
+    let onTouch: () -> Void
+
+    func makeUIGestureRecognizer(context: Context) -> Recognizer {
+        let recognizer = Recognizer()
+        recognizer.onTouch = onTouch
+        return recognizer
+    }
+
+    final class Recognizer: UIGestureRecognizer {
+        var onTouch: () -> Void = {}
+
+        override func touchesBegan(_ touches: Set<UITouch>, with event: UIEvent) {
+            super.touchesBegan(touches, with: event)
+            onTouch()
+            state = .failed
+        }
     }
 }
 
@@ -17075,7 +17349,7 @@ struct SunArcTrackerDemo: View {
         }
         .frame(maxWidth: .infinity, maxHeight: .infinity)
         .background(Color(.systemGroupedBackground))
-        .simultaneousGesture(DragGesture(minimumDistance: 0).onChanged { _ in isAutoPlaying = false })
+        .gesture(DemoTouchObserver { isAutoPlaying = false })
         .task(id: reduceMotion) {
             guard !reduceMotion else {
                 time = Self.at(hour: 14, minute: 20)
@@ -17131,6 +17405,27 @@ struct SunArcTrackerDemo: View {
 
     private static func at(hour: Int, minute: Int) -> Date {
         today.addingTimeInterval(TimeInterval(hour * 3600 + minute * 60))
+    }
+}
+
+/// Only for this demo: it sees every touch begin and lets it through to what was touched.
+private struct DemoTouchObserver: UIGestureRecognizerRepresentable {
+    let onTouch: () -> Void
+
+    func makeUIGestureRecognizer(context: Context) -> Recognizer {
+        let recognizer = Recognizer()
+        recognizer.onTouch = onTouch
+        return recognizer
+    }
+
+    final class Recognizer: UIGestureRecognizer {
+        var onTouch: () -> Void = {}
+
+        override func touchesBegan(_ touches: Set<UITouch>, with event: UIEvent) {
+            super.touchesBegan(touches, with: event)
+            onTouch()
+            state = .failed
+        }
     }
 }
 
@@ -17639,7 +17934,7 @@ struct TreemapChartDemo: View {
         .padding(.horizontal, 20)
         .padding(.vertical, 12)
         .background(Color(uiColor: .systemBackground).ignoresSafeArea())
-        .simultaneousGesture(DragGesture(minimumDistance: 0).onChanged { _ in isAutoPlaying = false })
+        .gesture(DemoTouchObserver { isAutoPlaying = false })
         .task {
             var step = 0
             while isAutoPlaying {
@@ -17653,6 +17948,27 @@ struct TreemapChartDemo: View {
                 }
                 step += 1
             }
+        }
+    }
+}
+
+/// Only for this demo: it sees every touch begin and lets it through to what was touched.
+private struct DemoTouchObserver: UIGestureRecognizerRepresentable {
+    let onTouch: () -> Void
+
+    func makeUIGestureRecognizer(context: Context) -> Recognizer {
+        let recognizer = Recognizer()
+        recognizer.onTouch = onTouch
+        return recognizer
+    }
+
+    final class Recognizer: UIGestureRecognizer {
+        var onTouch: () -> Void = {}
+
+        override func touchesBegan(_ touches: Set<UITouch>, with event: UIEvent) {
+            super.touchesBegan(touches, with: event)
+            onTouch()
+            state = .failed
         }
     }
 }
@@ -18079,7 +18395,7 @@ struct WaterfallChartDemo: View {
         .padding(16)
         .frame(maxWidth: .infinity, maxHeight: .infinity)
         .background(Color(.systemGroupedBackground))
-        .simultaneousGesture(DragGesture(minimumDistance: 0).onChanged { _ in isAutoPlaying = false })
+        .gesture(DemoTouchObserver { isAutoPlaying = false })
         .task(id: reduceMotion) {
             guard !reduceMotion else { return }
             while isAutoPlaying {
@@ -18087,6 +18403,27 @@ struct WaterfallChartDemo: View {
                 guard !Task.isCancelled, isAutoPlaying else { return }
                 quarter = (quarter + 1) % quarters.count
             }
+        }
+    }
+}
+
+/// Only for this demo: it sees every touch begin and lets it through to what was touched.
+private struct DemoTouchObserver: UIGestureRecognizerRepresentable {
+    let onTouch: () -> Void
+
+    func makeUIGestureRecognizer(context: Context) -> Recognizer {
+        let recognizer = Recognizer()
+        recognizer.onTouch = onTouch
+        return recognizer
+    }
+
+    final class Recognizer: UIGestureRecognizer {
+        var onTouch: () -> Void = {}
+
+        override func touchesBegan(_ touches: Set<UITouch>, with event: UIEvent) {
+            super.touchesBegan(touches, with: event)
+            onTouch()
+            state = .failed
         }
     }
 }
@@ -19958,7 +20295,7 @@ struct TypingIndicatorBubbleDemo: View {
         .padding(24)
         .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .topLeading)
         .animation(reduceMotion ? nil : .snappy, value: messages)
-        .simultaneousGesture(DragGesture(minimumDistance: 0).onChanged { _ in isAutoPlaying = false })
+        .gesture(DemoTouchObserver { isAutoPlaying = false })
         .task {
             while isAutoPlaying {
                 try? await Task.sleep(for: .seconds(0.7))
@@ -19972,6 +20309,27 @@ struct TypingIndicatorBubbleDemo: View {
                     ? [messages[0]]
                     : messages + [Self.replies[messages.count - 1]]
             }
+        }
+    }
+}
+
+/// Only for this demo: it sees every touch begin and lets it through to what was touched.
+private struct DemoTouchObserver: UIGestureRecognizerRepresentable {
+    let onTouch: () -> Void
+
+    func makeUIGestureRecognizer(context: Context) -> Recognizer {
+        let recognizer = Recognizer()
+        recognizer.onTouch = onTouch
+        return recognizer
+    }
+
+    final class Recognizer: UIGestureRecognizer {
+        var onTouch: () -> Void = {}
+
+        override func touchesBegan(_ touches: Set<UITouch>, with event: UIEvent) {
+            super.touchesBegan(touches, with: event)
+            onTouch()
+            state = .failed
         }
     }
 }
@@ -21889,7 +22247,7 @@ struct DeliveryTrackerCardDemo: View {
         }
         .defaultScrollAnchor(.center, for: .alignment)
         .background(Color(uiColor: .systemGroupedBackground))
-        .simultaneousGesture(DragGesture(minimumDistance: 0).onChanged { _ in isAutoPlaying = false })
+        .gesture(DemoTouchObserver { isAutoPlaying = false })
         .task {
             guard !reduceMotion else { return }
             var step = 0
@@ -21952,6 +22310,27 @@ struct DeliveryTrackerCardDemo: View {
         status = next
         let stagesLeft = Double(stages.count - 1 - next.stage) - next.progress
         arrival = .now.addingTimeInterval(stagesLeft * 8 * 60)
+    }
+}
+
+/// Only for this demo: it sees every touch begin and lets it through to what was touched.
+private struct DemoTouchObserver: UIGestureRecognizerRepresentable {
+    let onTouch: () -> Void
+
+    func makeUIGestureRecognizer(context: Context) -> Recognizer {
+        let recognizer = Recognizer()
+        recognizer.onTouch = onTouch
+        return recognizer
+    }
+
+    final class Recognizer: UIGestureRecognizer {
+        var onTouch: () -> Void = {}
+
+        override func touchesBegan(_ touches: Set<UITouch>, with event: UIEvent) {
+            super.touchesBegan(touches, with: event)
+            onTouch()
+            state = .failed
+        }
     }
 }
 
@@ -22383,7 +22762,7 @@ struct FeatureComparisonTableDemo: View {
                 chosen = plan
             }
         }
-        .simultaneousGesture(DragGesture(minimumDistance: 0).onChanged { _ in isAutoPlaying = false })
+        .gesture(DemoTouchObserver { isAutoPlaying = false })
         .task {
             guard !reduceMotion else { return }
             while isAutoPlaying {
@@ -22392,6 +22771,27 @@ struct FeatureComparisonTableDemo: View {
                 let index = plans.firstIndex { $0.id == selection } ?? 0
                 selection = plans[(index + 1) % plans.count].id
             }
+        }
+    }
+}
+
+/// Only for this demo: it sees every touch begin and lets it through to what was touched.
+private struct DemoTouchObserver: UIGestureRecognizerRepresentable {
+    let onTouch: () -> Void
+
+    func makeUIGestureRecognizer(context: Context) -> Recognizer {
+        let recognizer = Recognizer()
+        recognizer.onTouch = onTouch
+        return recognizer
+    }
+
+    final class Recognizer: UIGestureRecognizer {
+        var onTouch: () -> Void = {}
+
+        override func touchesBegan(_ touches: Set<UITouch>, with event: UIEvent) {
+            super.touchesBegan(touches, with: event)
+            onTouch()
+            state = .failed
         }
     }
 }
@@ -22921,7 +23321,7 @@ struct ProductVariantPickerDemo: View {
         .animation(reduceMotion ? nil : .smooth, value: colorID)
         .onChange(of: colorID) { isAdded = false }
         .onChange(of: size) { isAdded = false }
-        .simultaneousGesture(DragGesture(minimumDistance: 0).onChanged { _ in isAutoPlaying = false })
+        .gesture(DemoTouchObserver { isAutoPlaying = false })
         .task {
             var step = 0
             while isAutoPlaying {
@@ -22933,6 +23333,27 @@ struct ProductVariantPickerDemo: View {
                 }
                 step += 1
             }
+        }
+    }
+}
+
+/// Only for this demo: it sees every touch begin and lets it through to what was touched.
+private struct DemoTouchObserver: UIGestureRecognizerRepresentable {
+    let onTouch: () -> Void
+
+    func makeUIGestureRecognizer(context: Context) -> Recognizer {
+        let recognizer = Recognizer()
+        recognizer.onTouch = onTouch
+        return recognizer
+    }
+
+    final class Recognizer: UIGestureRecognizer {
+        var onTouch: () -> Void = {}
+
+        override func touchesBegan(_ touches: Set<UITouch>, with event: UIEvent) {
+            super.touchesBegan(touches, with: event)
+            onTouch()
+            state = .failed
         }
     }
 }
@@ -23678,7 +24099,7 @@ struct SeatSelectionMapDemo: View {
                 Text("We are holding \(SeatSelectionMapLogic.summary(of: reserved)) for you for 10 minutes.")
             }
         }
-        .simultaneousGesture(DragGesture(minimumDistance: 0).onChanged { _ in isAutoPlaying = false })
+        .gesture(DemoTouchObserver { isAutoPlaying = false })
         .task {
             var step = 0
             while isAutoPlaying {
@@ -23690,6 +24111,27 @@ struct SeatSelectionMapDemo: View {
                 }
                 step += 1
             }
+        }
+    }
+}
+
+/// Only for this demo: it sees every touch begin and lets it through to what was touched.
+private struct DemoTouchObserver: UIGestureRecognizerRepresentable {
+    let onTouch: () -> Void
+
+    func makeUIGestureRecognizer(context: Context) -> Recognizer {
+        let recognizer = Recognizer()
+        recognizer.onTouch = onTouch
+        return recognizer
+    }
+
+    final class Recognizer: UIGestureRecognizer {
+        var onTouch: () -> Void = {}
+
+        override func touchesBegan(_ touches: Set<UITouch>, with event: UIEvent) {
+            super.touchesBegan(touches, with: event)
+            onTouch()
+            state = .failed
         }
     }
 }
@@ -25896,7 +26338,7 @@ struct NeumorphicControlsDemo: View {
         .scrollBounceBehavior(.basedOnSize)
         .background(NeumorphicControls.base.ignoresSafeArea())
         .tint(.blue)
-        .simultaneousGesture(DragGesture(minimumDistance: 0).onChanged { _ in isAutoPlaying = false })
+        .gesture(DemoTouchObserver { isAutoPlaying = false })
         .task { await autoPlay() }
     }
 
@@ -26032,6 +26474,27 @@ private enum NeumorphicControlsDemoScene: String, CaseIterable {
         case .relax: [.lights, .music]
         case .focus: [.lights, .fan]
         case .away: [.lock]
+        }
+    }
+}
+
+/// Only for this demo: it sees every touch begin and lets it through to what was touched.
+private struct DemoTouchObserver: UIGestureRecognizerRepresentable {
+    let onTouch: () -> Void
+
+    func makeUIGestureRecognizer(context: Context) -> Recognizer {
+        let recognizer = Recognizer()
+        recognizer.onTouch = onTouch
+        return recognizer
+    }
+
+    final class Recognizer: UIGestureRecognizer {
+        var onTouch: () -> Void = {}
+
+        override func touchesBegan(_ touches: Set<UITouch>, with event: UIEvent) {
+            super.touchesBegan(touches, with: event)
+            onTouch()
+            state = .failed
         }
     }
 }
@@ -26617,7 +27080,7 @@ struct RotaryKnobDemo: View {
         }
         .frame(maxWidth: .infinity, maxHeight: .infinity)
         .background(Color(.systemGroupedBackground))
-        .simultaneousGesture(DragGesture(minimumDistance: 0).onChanged { _ in isAutoPlaying = false })
+        .gesture(DemoTouchObserver { isAutoPlaying = false })
         .task {
             while isAutoPlaying {
                 for level in Self.volumes {
@@ -26678,6 +27141,27 @@ struct RotaryKnobDemo: View {
     private func decibels(_ value: Double, digits: Int) -> String {
         let number = value.formatted(.number.precision(.fractionLength(digits)).sign(strategy: .always(includingZero: false)))
         return "\(number) dB"
+    }
+}
+
+/// Only for this demo: it sees every touch begin and lets it through to what was touched.
+private struct DemoTouchObserver: UIGestureRecognizerRepresentable {
+    let onTouch: () -> Void
+
+    func makeUIGestureRecognizer(context: Context) -> Recognizer {
+        let recognizer = Recognizer()
+        recognizer.onTouch = onTouch
+        return recognizer
+    }
+
+    final class Recognizer: UIGestureRecognizer {
+        var onTouch: () -> Void = {}
+
+        override func touchesBegan(_ touches: Set<UITouch>, with event: UIEvent) {
+            super.touchesBegan(touches, with: event)
+            onTouch()
+            state = .failed
+        }
     }
 }
 
@@ -28105,7 +28589,7 @@ struct ThermostatDialDemo: View {
         }
         .frame(maxWidth: .infinity, maxHeight: .infinity)
         .background(Color(.systemGroupedBackground))
-        .simultaneousGesture(DragGesture(minimumDistance: 0).onChanged { _ in isAutoPlaying = false })
+        .gesture(DemoTouchObserver { isAutoPlaying = false })
         .task {
             let unit = ThermostatDialLogic.unit(for: locale)
             while isAutoPlaying {
@@ -28170,6 +28654,27 @@ struct ThermostatDialDemo: View {
         .padding(12)
         .background(.fill.quaternary, in: .rect(cornerRadius: 16))
         .accessibilityElement(children: .combine)
+    }
+}
+
+/// Only for this demo: it sees every touch begin and lets it through to what was touched.
+private struct DemoTouchObserver: UIGestureRecognizerRepresentable {
+    let onTouch: () -> Void
+
+    func makeUIGestureRecognizer(context: Context) -> Recognizer {
+        let recognizer = Recognizer()
+        recognizer.onTouch = onTouch
+        return recognizer
+    }
+
+    final class Recognizer: UIGestureRecognizer {
+        var onTouch: () -> Void = {}
+
+        override func touchesBegan(_ touches: Set<UITouch>, with event: UIEvent) {
+            super.touchesBegan(touches, with: event)
+            onTouch()
+            state = .failed
+        }
     }
 }
 
@@ -28534,7 +29039,7 @@ struct VerticalFillSliderDemo: View {
                 .background(Color(.systemBackground))
                 .ignoresSafeArea()
         }
-        .simultaneousGesture(DragGesture(minimumDistance: 0).onChanged { _ in isAutoPlaying = false })
+        .gesture(DemoTouchObserver { isAutoPlaying = false })
         .task {
             while isAutoPlaying {
                 for step in Self.steps {
@@ -28565,6 +29070,27 @@ struct VerticalFillSliderDemo: View {
                 .font(.subheadline.weight(.medium))
                 .foregroundStyle(.secondary)
                 .accessibilityHidden(true)
+        }
+    }
+}
+
+/// Only for this demo: it sees every touch begin and lets it through to what was touched.
+private struct DemoTouchObserver: UIGestureRecognizerRepresentable {
+    let onTouch: () -> Void
+
+    func makeUIGestureRecognizer(context: Context) -> Recognizer {
+        let recognizer = Recognizer()
+        recognizer.onTouch = onTouch
+        return recognizer
+    }
+
+    final class Recognizer: UIGestureRecognizer {
+        var onTouch: () -> Void = {}
+
+        override func touchesBegan(_ touches: Set<UITouch>, with event: UIEvent) {
+            super.touchesBegan(touches, with: event)
+            onTouch()
+            state = .failed
         }
     }
 }
@@ -29622,7 +30148,7 @@ struct NodeConnectorCanvasDemo: View {
         }
         .padding(16)
         .tint(.indigo)
-        .simultaneousGesture(DragGesture(minimumDistance: 0).onChanged { _ in isAutoPlaying = false })
+        .gesture(DemoTouchObserver { isAutoPlaying = false })
         .task {
             guard !reduceMotion else { return }
             var step = 0
@@ -29644,6 +30170,27 @@ struct NodeConnectorCanvasDemo: View {
             case 2: graph.nodes[1].position = CGPoint(x: 262, y: 240)
             default: graph.connections.remove(notifyWire)
             }
+        }
+    }
+}
+
+/// Only for this demo: it sees every touch begin and lets it through to what was touched.
+private struct DemoTouchObserver: UIGestureRecognizerRepresentable {
+    let onTouch: () -> Void
+
+    func makeUIGestureRecognizer(context: Context) -> Recognizer {
+        let recognizer = Recognizer()
+        recognizer.onTouch = onTouch
+        return recognizer
+    }
+
+    final class Recognizer: UIGestureRecognizer {
+        var onTouch: () -> Void = {}
+
+        override func touchesBegan(_ touches: Set<UITouch>, with event: UIEvent) {
+            super.touchesBegan(touches, with: event)
+            onTouch()
+            state = .failed
         }
     }
 }
@@ -30247,7 +30794,7 @@ struct PixelArtCanvasDemo: View {
             LinearGradient(colors: [.pink.opacity(0.14), .indigo.opacity(0.12)], startPoint: .top, endPoint: .bottom)
                 .ignoresSafeArea()
         )
-        .simultaneousGesture(DragGesture(minimumDistance: 0).onChanged { _ in isAutoPlaying = false })
+        .gesture(DemoTouchObserver { isAutoPlaying = false })
         .task {
             while isAutoPlaying {
                 let (delay, step) = Self.script[stepIndex]
@@ -30263,6 +30810,27 @@ struct PixelArtCanvasDemo: View {
                 }
                 stepIndex = (stepIndex + 1) % Self.script.count
             }
+        }
+    }
+}
+
+/// Only for this demo: it sees every touch begin and lets it through to what was touched.
+private struct DemoTouchObserver: UIGestureRecognizerRepresentable {
+    let onTouch: () -> Void
+
+    func makeUIGestureRecognizer(context: Context) -> Recognizer {
+        let recognizer = Recognizer()
+        recognizer.onTouch = onTouch
+        return recognizer
+    }
+
+    final class Recognizer: UIGestureRecognizer {
+        var onTouch: () -> Void = {}
+
+        override func touchesBegan(_ touches: Set<UITouch>, with event: UIEvent) {
+            super.touchesBegan(touches, with: event)
+            onTouch()
+            state = .failed
         }
     }
 }
@@ -30730,7 +31298,7 @@ struct SignaturePadDemo: View {
         }
         .padding(20)
         .frame(maxHeight: .infinity, alignment: .top)
-        .simultaneousGesture(DragGesture(minimumDistance: 0).onChanged { _ in isAutoPlaying = false })
+        .gesture(DemoTouchObserver { isAutoPlaying = false })
         .onChange(of: isAutoPlaying) {
             strokes.removeFirst(min(sampleStrokes, strokes.count))
             sampleStrokes = 0
@@ -30754,6 +31322,27 @@ struct SignaturePadDemo: View {
                 sampleStrokes = 0
                 try? await Task.sleep(for: .seconds(0.5))
             }
+        }
+    }
+}
+
+/// Only for this demo: it sees every touch begin and lets it through to what was touched.
+private struct DemoTouchObserver: UIGestureRecognizerRepresentable {
+    let onTouch: () -> Void
+
+    func makeUIGestureRecognizer(context: Context) -> Recognizer {
+        let recognizer = Recognizer()
+        recognizer.onTouch = onTouch
+        return recognizer
+    }
+
+    final class Recognizer: UIGestureRecognizer {
+        var onTouch: () -> Void = {}
+
+        override func touchesBegan(_ touches: Set<UITouch>, with event: UIEvent) {
+            super.touchesBegan(touches, with: event)
+            onTouch()
+            state = .failed
         }
     }
 }
@@ -31536,7 +32125,7 @@ struct CRTScreenShaderDemo: View {
         }
         .frame(maxWidth: .infinity, maxHeight: .infinity)
         .background(pageColor.ignoresSafeArea())
-        .simultaneousGesture(DragGesture(minimumDistance: 0).onChanged { _ in isAutoPlaying = false })
+        .gesture(DemoTouchObserver { isAutoPlaying = false })
         .task {
             guard !reduceMotion else { return }
             while isAutoPlaying {
@@ -31731,6 +32320,27 @@ private struct CRTScreenShaderDemoTerminal: View {
             .padding(.horizontal, 8)
             .padding(.vertical, 3)
             .background(color, in: .capsule)
+    }
+}
+
+/// Only for this demo: it sees every touch begin and lets it through to what was touched.
+private struct DemoTouchObserver: UIGestureRecognizerRepresentable {
+    let onTouch: () -> Void
+
+    func makeUIGestureRecognizer(context: Context) -> Recognizer {
+        let recognizer = Recognizer()
+        recognizer.onTouch = onTouch
+        return recognizer
+    }
+
+    final class Recognizer: UIGestureRecognizer {
+        var onTouch: () -> Void = {}
+
+        override func touchesBegan(_ touches: Set<UITouch>, with event: UIEvent) {
+            super.touchesBegan(touches, with: event)
+            onTouch()
+            state = .failed
+        }
     }
 }
 
@@ -31967,7 +32577,7 @@ struct ChromaticGlitchShaderDemo: View {
         .padding(24)
         .frame(maxWidth: .infinity, maxHeight: .infinity)
         .background(Color(red: 0.04, green: 0.04, blue: 0.09).ignoresSafeArea())
-        .simultaneousGesture(DragGesture(minimumDistance: 0).onChanged { _ in isAutoPlaying = false })
+        .gesture(DemoTouchObserver { isAutoPlaying = false })
         .task {
             while isAutoPlaying {
                 try? await Task.sleep(for: .seconds(0.9))
@@ -31978,6 +32588,27 @@ struct ChromaticGlitchShaderDemo: View {
                 guard !Task.isCancelled, isAutoPlaying else { return }
                 withAnimation(reduceMotion ? nil : .easeOut(duration: 0.6)) { amount = 0 }
             }
+        }
+    }
+}
+
+/// Only for this demo: it sees every touch begin and lets it through to what was touched.
+private struct DemoTouchObserver: UIGestureRecognizerRepresentable {
+    let onTouch: () -> Void
+
+    func makeUIGestureRecognizer(context: Context) -> Recognizer {
+        let recognizer = Recognizer()
+        recognizer.onTouch = onTouch
+        return recognizer
+    }
+
+    final class Recognizer: UIGestureRecognizer {
+        var onTouch: () -> Void = {}
+
+        override func touchesBegan(_ touches: Set<UITouch>, with event: UIEvent) {
+            super.touchesBegan(touches, with: event)
+            onTouch()
+            state = .failed
         }
     }
 }
@@ -32790,7 +33421,7 @@ struct DitherShaderEffectDemo: View {
         }
         .defaultScrollAnchor(.center)
         .background(Color(.systemGroupedBackground))
-        .simultaneousGesture(DragGesture(minimumDistance: 0).onChanged { _ in isAutoPlaying = false })
+        .gesture(DemoTouchObserver { isAutoPlaying = false })
         .onChange(of: isAutoPlaying) {
             withAnimation(.easeOut(duration: 0.4)) { amount = 1 }
         }
@@ -32893,6 +33524,27 @@ struct DitherShaderEffectDemo: View {
         }
         .padding(18)
         .background(Color(.secondarySystemGroupedBackground), in: .rect(cornerRadius: 22))
+    }
+}
+
+/// Only for this demo: it sees every touch begin and lets it through to what was touched.
+private struct DemoTouchObserver: UIGestureRecognizerRepresentable {
+    let onTouch: () -> Void
+
+    func makeUIGestureRecognizer(context: Context) -> Recognizer {
+        let recognizer = Recognizer()
+        recognizer.onTouch = onTouch
+        return recognizer
+    }
+
+    final class Recognizer: UIGestureRecognizer {
+        var onTouch: () -> Void = {}
+
+        override func touchesBegan(_ touches: Set<UITouch>, with event: UIEvent) {
+            super.touchesBegan(touches, with: event)
+            onTouch()
+            state = .failed
+        }
     }
 }
 
@@ -34169,7 +34821,7 @@ struct IconCloudSphereDemo: View {
             .padding(.horizontal, 16)
         }
         .environment(\.colorScheme, .dark)
-        .simultaneousGesture(DragGesture(minimumDistance: 0).onChanged { _ in isAutoPlaying = false })
+        .gesture(DemoTouchObserver { isAutoPlaying = false })
         .task {
             var step = 0
             while isAutoPlaying {
@@ -34178,6 +34830,27 @@ struct IconCloudSphereDemo: View {
                 step += 1
                 selection = items[(step * 7) % items.count].id
             }
+        }
+    }
+}
+
+/// Only for this demo: it sees every touch begin and lets it through to what was touched.
+private struct DemoTouchObserver: UIGestureRecognizerRepresentable {
+    let onTouch: () -> Void
+
+    func makeUIGestureRecognizer(context: Context) -> Recognizer {
+        let recognizer = Recognizer()
+        recognizer.onTouch = onTouch
+        return recognizer
+    }
+
+    final class Recognizer: UIGestureRecognizer {
+        var onTouch: () -> Void = {}
+
+        override func touchesBegan(_ touches: Set<UITouch>, with event: UIEvent) {
+            super.touchesBegan(touches, with: event)
+            onTouch()
+            state = .failed
         }
     }
 }
@@ -34813,7 +35486,7 @@ struct MagnifierLoupeShaderDemo: View {
                 .onChanged { point = $0.location }
                 .onEnded { _ in point = nil }
         )
-        .simultaneousGesture(DragGesture(minimumDistance: 0).onChanged { _ in isAutoPlaying = false })
+        .gesture(DemoTouchObserver { isAutoPlaying = false })
         .background(Color(.systemBackground).ignoresSafeArea())
         .task {
             var step = 0
@@ -34865,6 +35538,27 @@ private struct MagnifierLoupeShaderDemoPlate: View {
         .background(.quaternary.opacity(0.5), in: .rect(cornerRadius: 16))
         .accessibilityElement()
         .accessibilityLabel("A plate of tiny leaves, stars, birds and insects in the colors of the seasons")
+    }
+}
+
+/// Only for this demo: it sees every touch begin and lets it through to what was touched.
+private struct DemoTouchObserver: UIGestureRecognizerRepresentable {
+    let onTouch: () -> Void
+
+    func makeUIGestureRecognizer(context: Context) -> Recognizer {
+        let recognizer = Recognizer()
+        recognizer.onTouch = onTouch
+        return recognizer
+    }
+
+    final class Recognizer: UIGestureRecognizer {
+        var onTouch: () -> Void = {}
+
+        override func touchesBegan(_ touches: Set<UITouch>, with event: UIEvent) {
+            super.touchesBegan(touches, with: event)
+            onTouch()
+            state = .failed
+        }
     }
 }
 
@@ -36843,7 +37537,7 @@ struct AchievementBadgeUnlockDemo: View {
         }
         .frame(maxWidth: .infinity, maxHeight: .infinity)
         .background(Color(.systemGroupedBackground))
-        .simultaneousGesture(DragGesture(minimumDistance: 0).onChanged { _ in isAutoPlaying = false })
+        .gesture(DemoTouchObserver { isAutoPlaying = false })
         .task {
             while isAutoPlaying {
                 try? await Task.sleep(for: .seconds(state.isUnlocked ? 3.2 : 0.9))
@@ -36907,6 +37601,27 @@ struct AchievementBadgeUnlockDemo: View {
             .background(Color(.secondarySystemGroupedBackground), in: .rect(cornerRadius: 28))
         }
         .padding(20)
+    }
+}
+
+/// Only for this demo: it sees every touch begin and lets it through to what was touched.
+private struct DemoTouchObserver: UIGestureRecognizerRepresentable {
+    let onTouch: () -> Void
+
+    func makeUIGestureRecognizer(context: Context) -> Recognizer {
+        let recognizer = Recognizer()
+        recognizer.onTouch = onTouch
+        return recognizer
+    }
+
+    final class Recognizer: UIGestureRecognizer {
+        var onTouch: () -> Void = {}
+
+        override func touchesBegan(_ touches: Set<UITouch>, with event: UIEvent) {
+            super.touchesBegan(touches, with: event)
+            onTouch()
+            state = .failed
+        }
     }
 }
 
@@ -38529,7 +39244,7 @@ struct LoadingStateContainerDemo: View {
             }
         }
         .contentShape(.rect)
-        .simultaneousGesture(DragGesture(minimumDistance: 0).onChanged { _ in isAutoPlaying = false })
+        .gesture(DemoTouchObserver { isAutoPlaying = false })
         .task {
             while isAutoPlaying {
                 try? await Task.sleep(for: .seconds(1.8))
@@ -38612,6 +39327,27 @@ struct LoadingStateContainerDemo: View {
             return []
         case .failure:
             throw LoadingStateContainerDemoError()
+        }
+    }
+}
+
+/// Only for this demo: it sees every touch begin and lets it through to what was touched.
+private struct DemoTouchObserver: UIGestureRecognizerRepresentable {
+    let onTouch: () -> Void
+
+    func makeUIGestureRecognizer(context: Context) -> Recognizer {
+        let recognizer = Recognizer()
+        recognizer.onTouch = onTouch
+        return recognizer
+    }
+
+    final class Recognizer: UIGestureRecognizer {
+        var onTouch: () -> Void = {}
+
+        override func touchesBegan(_ touches: Set<UITouch>, with event: UIEvent) {
+            super.touchesBegan(touches, with: event)
+            onTouch()
+            state = .failed
         }
     }
 }
@@ -38869,7 +39605,7 @@ struct NotificationStackDemo: View {
             .padding(.horizontal, 16)
         }
         .background(LinearGradient(colors: [.indigo, .purple, .pink], startPoint: .topLeading, endPoint: .bottomTrailing).ignoresSafeArea())
-        .simultaneousGesture(DragGesture(minimumDistance: 0).onChanged { _ in isAutoPlaying = false })
+        .gesture(DemoTouchObserver { isAutoPlaying = false })
         .task(id: reduceMotion) {
             guard !reduceMotion else { return }
             while isAutoPlaying {
@@ -38909,6 +39645,27 @@ struct NotificationStackDemo: View {
         .background(.regularMaterial, in: .rect(cornerRadius: 22))
         .accessibilityElement(children: .combine)
         .accessibilityLabel("\(note.app), \(note.title), \(note.message)")
+    }
+}
+
+/// Only for this demo: it sees every touch begin and lets it through to what was touched.
+private struct DemoTouchObserver: UIGestureRecognizerRepresentable {
+    let onTouch: () -> Void
+
+    func makeUIGestureRecognizer(context: Context) -> Recognizer {
+        let recognizer = Recognizer()
+        recognizer.onTouch = onTouch
+        return recognizer
+    }
+
+    final class Recognizer: UIGestureRecognizer {
+        var onTouch: () -> Void = {}
+
+        override func touchesBegan(_ touches: Set<UITouch>, with event: UIEvent) {
+            super.touchesBegan(touches, with: event)
+            onTouch()
+            state = .failed
+        }
     }
 }
 
@@ -39206,7 +39963,7 @@ struct PollVotingCardDemo: View {
             .frame(maxWidth: .infinity, minHeight: 760)
         }
         .background(Color(.systemGroupedBackground))
-        .simultaneousGesture(DragGesture(minimumDistance: 0).onChanged { _ in isAutoPlaying = false })
+        .gesture(DemoTouchObserver { isAutoPlaying = false })
         .task(id: reduceMotion) {
             guard !reduceMotion else { return }
             let steps: [Int?] = [1, 0, nil]
@@ -39217,6 +39974,27 @@ struct PollVotingCardDemo: View {
                 choice = steps[step % steps.count]
                 step += 1
             }
+        }
+    }
+}
+
+/// Only for this demo: it sees every touch begin and lets it through to what was touched.
+private struct DemoTouchObserver: UIGestureRecognizerRepresentable {
+    let onTouch: () -> Void
+
+    func makeUIGestureRecognizer(context: Context) -> Recognizer {
+        let recognizer = Recognizer()
+        recognizer.onTouch = onTouch
+        return recognizer
+    }
+
+    final class Recognizer: UIGestureRecognizer {
+        var onTouch: () -> Void = {}
+
+        override func touchesBegan(_ touches: Set<UITouch>, with event: UIEvent) {
+            super.touchesBegan(touches, with: event)
+            onTouch()
+            state = .failed
         }
     }
 }
@@ -39512,7 +40290,7 @@ struct RatingBreakdownSummaryDemo: View {
             .padding(.vertical, 12)
         }
         .background(Color(.systemGroupedBackground))
-        .simultaneousGesture(DragGesture(minimumDistance: 0).onChanged { _ in isAutoPlaying = false })
+        .gesture(DemoTouchObserver { isAutoPlaying = false })
         .task {
             let script: [Int?] = [5, nil, 2, 4, nil]
             var step = 0
@@ -39552,6 +40330,27 @@ struct RatingBreakdownSummaryDemo: View {
         .padding(16)
         .background(Color(.secondarySystemGroupedBackground), in: .rect(cornerRadius: 18))
         .accessibilityElement(children: .combine)
+    }
+}
+
+/// Only for this demo: it sees every touch begin and lets it through to what was touched.
+private struct DemoTouchObserver: UIGestureRecognizerRepresentable {
+    let onTouch: () -> Void
+
+    func makeUIGestureRecognizer(context: Context) -> Recognizer {
+        let recognizer = Recognizer()
+        recognizer.onTouch = onTouch
+        return recognizer
+    }
+
+    final class Recognizer: UIGestureRecognizer {
+        var onTouch: () -> Void = {}
+
+        override func touchesBegan(_ touches: Set<UITouch>, with event: UIEvent) {
+            super.touchesBegan(touches, with: event)
+            onTouch()
+            state = .failed
+        }
     }
 }
 
@@ -40237,7 +41036,7 @@ struct StreakFlameCounterDemo: View {
         }
         .frame(maxWidth: .infinity, maxHeight: .infinity)
         .background(Color(.systemGroupedBackground))
-        .simultaneousGesture(DragGesture(minimumDistance: 0).onChanged { _ in isAutoPlaying = false })
+        .gesture(DemoTouchObserver { isAutoPlaying = false })
         .task {
             var step = 0
             while isAutoPlaying {
@@ -40304,6 +41103,27 @@ struct StreakFlameCounterDemo: View {
     private func goToNextDay() {
         withAnimation(.snappy) {
             today = calendar.date(byAdding: .day, value: 1, to: today).map(calendar.startOfDay) ?? today
+        }
+    }
+}
+
+/// Only for this demo: it sees every touch begin and lets it through to what was touched.
+private struct DemoTouchObserver: UIGestureRecognizerRepresentable {
+    let onTouch: () -> Void
+
+    func makeUIGestureRecognizer(context: Context) -> Recognizer {
+        let recognizer = Recognizer()
+        recognizer.onTouch = onTouch
+        return recognizer
+    }
+
+    final class Recognizer: UIGestureRecognizer {
+        var onTouch: () -> Void = {}
+
+        override func touchesBegan(_ touches: Set<UITouch>, with event: UIEvent) {
+            super.touchesBegan(touches, with: event)
+            onTouch()
+            state = .failed
         }
     }
 }
@@ -41785,7 +42605,7 @@ struct CornerPeelRevealDemo: View {
             }
             .padding(24)
         }
-        .simultaneousGesture(DragGesture(minimumDistance: 0).onChanged { _ in isAutoPlaying = false })
+        .gesture(DemoTouchObserver { isAutoPlaying = false })
         .onChange(of: isAutoPlaying) {
             withAnimation(.spring(duration: 0.4, bounce: 0)) { lift = 0 }
         }
@@ -41850,6 +42670,27 @@ struct CornerPeelRevealDemo: View {
                 .padding(10)
         }
         .accessibilityElement(children: .combine)
+    }
+}
+
+/// Only for this demo: it sees every touch begin and lets it through to what was touched.
+private struct DemoTouchObserver: UIGestureRecognizerRepresentable {
+    let onTouch: () -> Void
+
+    func makeUIGestureRecognizer(context: Context) -> Recognizer {
+        let recognizer = Recognizer()
+        recognizer.onTouch = onTouch
+        return recognizer
+    }
+
+    final class Recognizer: UIGestureRecognizer {
+        var onTouch: () -> Void = {}
+
+        override func touchesBegan(_ touches: Set<UITouch>, with event: UIEvent) {
+            super.touchesBegan(touches, with: event)
+            onTouch()
+            state = .failed
+        }
     }
 }
 
@@ -42035,7 +42876,7 @@ struct DoubleTapHeartOverlayDemo: View {
             .clipShape(.rect(cornerRadius: 24, style: .continuous))
             .padding(20)
         }
-        .simultaneousGesture(DragGesture(minimumDistance: 0).onChanged { _ in isAutoPlaying = false })
+        .gesture(DemoTouchObserver { isAutoPlaying = false })
         .task(id: reduceMotion) {
             guard !reduceMotion else { return }
             await playHearts()
@@ -42076,6 +42917,27 @@ struct DoubleTapHeartOverlayDemo: View {
             }
             .accessibilityElement()
             .accessibilityLabel("Photo of mountains at sunset")
+    }
+}
+
+/// Only for this demo: it sees every touch begin and lets it through to what was touched.
+private struct DemoTouchObserver: UIGestureRecognizerRepresentable {
+    let onTouch: () -> Void
+
+    func makeUIGestureRecognizer(context: Context) -> Recognizer {
+        let recognizer = Recognizer()
+        recognizer.onTouch = onTouch
+        return recognizer
+    }
+
+    final class Recognizer: UIGestureRecognizer {
+        var onTouch: () -> Void = {}
+
+        override func touchesBegan(_ touches: Set<UITouch>, with event: UIEvent) {
+            super.touchesBegan(touches, with: event)
+            onTouch()
+            state = .failed
+        }
     }
 }
 
@@ -44144,7 +45006,7 @@ struct TransformableStickerBoardDemo: View {
         .padding(16)
         .frame(maxWidth: .infinity, maxHeight: .infinity)
         .background(Color(.systemGroupedBackground))
-        .simultaneousGesture(DragGesture(minimumDistance: 0).onChanged { _ in isAutoPlaying = false })
+        .gesture(DemoTouchObserver { isAutoPlaying = false })
         .task { await autoPlay() }
     }
 
@@ -44199,6 +45061,27 @@ struct TransformableStickerBoardDemo: View {
                 stickers[index].rotation = pose.2
             }
             step += 1
+        }
+    }
+}
+
+/// Only for this demo: it sees every touch begin and lets it through to what was touched.
+private struct DemoTouchObserver: UIGestureRecognizerRepresentable {
+    let onTouch: () -> Void
+
+    func makeUIGestureRecognizer(context: Context) -> Recognizer {
+        let recognizer = Recognizer()
+        recognizer.onTouch = onTouch
+        return recognizer
+    }
+
+    final class Recognizer: UIGestureRecognizer {
+        var onTouch: () -> Void = {}
+
+        override func touchesBegan(_ touches: Set<UITouch>, with event: UIEvent) {
+            super.touchesBegan(touches, with: event)
+            onTouch()
+            state = .failed
         }
     }
 }
@@ -44696,7 +45579,7 @@ struct GlassMorphTransitionDemo: View {
             .padding(24)
             .frame(maxHeight: .infinity, alignment: .bottom)
         }
-        .simultaneousGesture(DragGesture(minimumDistance: 0).onChanged { _ in isAutoPlaying = false })
+        .gesture(DemoTouchObserver { isAutoPlaying = false })
         .task(id: reduceMotion) {
             guard !reduceMotion else { return }
 
@@ -44714,6 +45597,27 @@ struct GlassMorphTransitionDemo: View {
                 guard !Task.isCancelled, isAutoPlaying else { return }
                 style = styles[((styles.firstIndex(of: style) ?? 0) + 1) % styles.count]
             }
+        }
+    }
+}
+
+/// Only for this demo: it sees every touch begin and lets it through to what was touched.
+private struct DemoTouchObserver: UIGestureRecognizerRepresentable {
+    let onTouch: () -> Void
+
+    func makeUIGestureRecognizer(context: Context) -> Recognizer {
+        let recognizer = Recognizer()
+        recognizer.onTouch = onTouch
+        return recognizer
+    }
+
+    final class Recognizer: UIGestureRecognizer {
+        var onTouch: () -> Void = {}
+
+        override func touchesBegan(_ touches: Set<UITouch>, with event: UIEvent) {
+            super.touchesBegan(touches, with: event)
+            onTouch()
+            state = .failed
         }
     }
 }
@@ -46277,7 +47181,7 @@ struct DoubleTapZoomImageDemo: View {
         }
         .padding(16)
         .frame(maxWidth: .infinity, maxHeight: .infinity)
-        .simultaneousGesture(DragGesture(minimumDistance: 0).onChanged { _ in isAutoPlaying = false })
+        .gesture(DemoTouchObserver { isAutoPlaying = false })
         .task(id: reduceMotion) {
             guard !reduceMotion else { return }
             await playZooms()
@@ -46317,6 +47221,27 @@ private func demoPhoto() -> Image {
                     context.fill(Path(CGRect(x: x + offset, y: row, width: 32, height: 34)), with: .color(.yellow.opacity(0.8)))
                 }
             }
+        }
+    }
+}
+
+/// Only for this demo: it sees every touch begin and lets it through to what was touched.
+private struct DemoTouchObserver: UIGestureRecognizerRepresentable {
+    let onTouch: () -> Void
+
+    func makeUIGestureRecognizer(context: Context) -> Recognizer {
+        let recognizer = Recognizer()
+        recognizer.onTouch = onTouch
+        return recognizer
+    }
+
+    final class Recognizer: UIGestureRecognizer {
+        var onTouch: () -> Void = {}
+
+        override func touchesBegan(_ touches: Set<UITouch>, with event: UIEvent) {
+            super.touchesBegan(touches, with: event)
+            onTouch()
+            state = .failed
         }
     }
 }
@@ -46813,7 +47738,7 @@ struct PhotoCollageGridDemo: View {
             stepper
         }
         .background(Color(.systemBackground))
-        .simultaneousGesture(DragGesture(minimumDistance: 0).onChanged { _ in isAutoPlaying = false })
+        .gesture(DemoTouchObserver { isAutoPlaying = false })
         .task {
             guard !reduceMotion else { return }
             try? await Task.sleep(for: .seconds(1))
@@ -46886,6 +47811,27 @@ struct PhotoCollageGridDemo: View {
         .padding(.horizontal, 16)
         .padding(.vertical, 12)
         .background(.bar)
+    }
+}
+
+/// Only for this demo: it sees every touch begin and lets it through to what was touched.
+private struct DemoTouchObserver: UIGestureRecognizerRepresentable {
+    let onTouch: () -> Void
+
+    func makeUIGestureRecognizer(context: Context) -> Recognizer {
+        let recognizer = Recognizer()
+        recognizer.onTouch = onTouch
+        return recognizer
+    }
+
+    final class Recognizer: UIGestureRecognizer {
+        var onTouch: () -> Void = {}
+
+        override func touchesBegan(_ touches: Set<UITouch>, with event: UIEvent) {
+            super.touchesBegan(touches, with: event)
+            onTouch()
+            state = .failed
+        }
     }
 }
 
@@ -47739,7 +48685,7 @@ struct QRCodeCardDemo: View {
         .scrollDismissesKeyboard(.interactively)
         .background(Color(.systemGroupedBackground))
         .animation(reduceMotion ? nil : .easeInOut(duration: 0.3), value: swatch)
-        .simultaneousGesture(DragGesture(minimumDistance: 0).onChanged { _ in isAutoPlaying = false })
+        .gesture(DemoTouchObserver { isAutoPlaying = false })
         .task {
             var step = 0
             while isAutoPlaying {
@@ -47842,6 +48788,27 @@ struct QRCodeCardDemo: View {
         .buttonStyle(.plain)
         .accessibilityLabel(Text(Self.swatches[index].name))
         .accessibilityAddTraits(isSelected ? .isSelected : [])
+    }
+}
+
+/// Only for this demo: it sees every touch begin and lets it through to what was touched.
+private struct DemoTouchObserver: UIGestureRecognizerRepresentable {
+    let onTouch: () -> Void
+
+    func makeUIGestureRecognizer(context: Context) -> Recognizer {
+        let recognizer = Recognizer()
+        recognizer.onTouch = onTouch
+        return recognizer
+    }
+
+    final class Recognizer: UIGestureRecognizer {
+        var onTouch: () -> Void = {}
+
+        override func touchesBegan(_ touches: Set<UITouch>, with event: UIEvent) {
+            super.touchesBegan(touches, with: event)
+            onTouch()
+            state = .failed
+        }
     }
 }
 
@@ -48328,7 +49295,7 @@ struct ThumbnailStripGalleryDemo: View {
                 .padding(.horizontal, 20)
             }
         }
-        .simultaneousGesture(DragGesture(minimumDistance: 0).onChanged { _ in isAutoPlaying = false })
+        .gesture(DemoTouchObserver { isAutoPlaying = false })
         .task {
             guard !reduceMotion else { return }
             while isAutoPlaying {
@@ -48349,6 +49316,27 @@ struct ThumbnailStripGalleryDemo: View {
                 .rotationEffect(.degrees(shot.tilt))
         }
         .accessibilityHidden(true)
+    }
+}
+
+/// Only for this demo: it sees every touch begin and lets it through to what was touched.
+private struct DemoTouchObserver: UIGestureRecognizerRepresentable {
+    let onTouch: () -> Void
+
+    func makeUIGestureRecognizer(context: Context) -> Recognizer {
+        let recognizer = Recognizer()
+        recognizer.onTouch = onTouch
+        return recognizer
+    }
+
+    final class Recognizer: UIGestureRecognizer {
+        var onTouch: () -> Void = {}
+
+        override func touchesBegan(_ touches: Set<UITouch>, with event: UIEvent) {
+            super.touchesBegan(touches, with: event)
+            onTouch()
+            state = .failed
+        }
     }
 }
 
@@ -51123,7 +52111,7 @@ struct PatternLockGridDemo: View {
                 .ignoresSafeArea()
         }
         .animation(.easeInOut(duration: 0.3), value: isUnlocked)
-        .simultaneousGesture(DragGesture(minimumDistance: 0).onChanged { _ in isAutoPlaying = false })
+        .gesture(DemoTouchObserver { isAutoPlaying = false })
         .onChange(of: isAutoPlaying) {
             if entry.phase == .drawing {
                 entry.finger = nil
@@ -51179,6 +52167,27 @@ struct PatternLockGridDemo: View {
         guard !Task.isCancelled, isAutoPlaying else { return false }
         entry.finish(minimumLength: 4, accepts: Self.isSecret)
         return true
+    }
+}
+
+/// Only for this demo: it sees every touch begin and lets it through to what was touched.
+private struct DemoTouchObserver: UIGestureRecognizerRepresentable {
+    let onTouch: () -> Void
+
+    func makeUIGestureRecognizer(context: Context) -> Recognizer {
+        let recognizer = Recognizer()
+        recognizer.onTouch = onTouch
+        return recognizer
+    }
+
+    final class Recognizer: UIGestureRecognizer {
+        var onTouch: () -> Void = {}
+
+        override func touchesBegan(_ touches: Set<UITouch>, with event: UIEvent) {
+            super.touchesBegan(touches, with: event)
+            onTouch()
+            state = .failed
+        }
     }
 }
 
@@ -53468,7 +54477,7 @@ struct AdaptiveColumnsGridDemo: View {
             }
             .padding(20)
         }
-        .simultaneousGesture(DragGesture(minimumDistance: 0).onChanged { _ in isAutoPlaying = false })
+        .gesture(DemoTouchObserver { isAutoPlaying = false })
         .task(id: isAutoPlaying && !reduceMotion) {
             guard isAutoPlaying, !reduceMotion else { return }
             while isAutoPlaying {
@@ -53478,6 +54487,27 @@ struct AdaptiveColumnsGridDemo: View {
                 let next = ((all.firstIndex(of: size) ?? 0) + 1) % all.count
                 withAnimation(.smooth(duration: 0.4)) { size = all[next] }
             }
+        }
+    }
+}
+
+/// Only for this demo: it sees every touch begin and lets it through to what was touched.
+private struct DemoTouchObserver: UIGestureRecognizerRepresentable {
+    let onTouch: () -> Void
+
+    func makeUIGestureRecognizer(context: Context) -> Recognizer {
+        let recognizer = Recognizer()
+        recognizer.onTouch = onTouch
+        return recognizer
+    }
+
+    final class Recognizer: UIGestureRecognizer {
+        var onTouch: () -> Void = {}
+
+        override func touchesBegan(_ touches: Set<UITouch>, with event: UIEvent) {
+            super.touchesBegan(touches, with: event)
+            onTouch()
+            state = .failed
         }
     }
 }
@@ -54087,7 +55117,7 @@ struct CardFanHandDemo: View {
         .padding(.horizontal, 16)
         .frame(maxWidth: .infinity, maxHeight: .infinity)
         .background(Color(.systemGroupedBackground))
-        .simultaneousGesture(DragGesture(minimumDistance: 0).onChanged { _ in isAutoPlaying = false })
+        .gesture(DemoTouchObserver { isAutoPlaying = false })
         .task(id: reduceMotion) {
             guard !reduceMotion else { return }
             var playsNext = true
@@ -54170,6 +55200,27 @@ struct CardFanHandDemo: View {
         withAnimation(reduceMotion ? nil : .spring(duration: 0.45, bounce: 0.2)) {
             hand.append(CardFanHandDemoCard(id: nextID))
             nextID += 1
+        }
+    }
+}
+
+/// Only for this demo: it sees every touch begin and lets it through to what was touched.
+private struct DemoTouchObserver: UIGestureRecognizerRepresentable {
+    let onTouch: () -> Void
+
+    func makeUIGestureRecognizer(context: Context) -> Recognizer {
+        let recognizer = Recognizer()
+        recognizer.onTouch = onTouch
+        return recognizer
+    }
+
+    final class Recognizer: UIGestureRecognizer {
+        var onTouch: () -> Void = {}
+
+        override func touchesBegan(_ touches: Set<UITouch>, with event: UIEvent) {
+            super.touchesBegan(touches, with: event)
+            onTouch()
+            state = .failed
         }
     }
 }
@@ -54585,7 +55636,7 @@ struct HoneycombLayoutDemo: View {
             LinearGradient(colors: [.indigo.opacity(0.16), .teal.opacity(0.12)], startPoint: .top, endPoint: .bottom)
                 .ignoresSafeArea()
         }
-        .simultaneousGesture(DragGesture(minimumDistance: 0).onChanged { _ in isAutoPlaying = false })
+        .gesture(DemoTouchObserver { isAutoPlaying = false })
         .task(id: reduceMotion) {
             guard !reduceMotion else { return }
             await autoScroll()
@@ -54604,6 +55655,27 @@ struct HoneycombLayoutDemo: View {
                 direction = -direction
             }
             position.scrollTo(y: offset)
+        }
+    }
+}
+
+/// Only for this demo: it sees every touch begin and lets it through to what was touched.
+private struct DemoTouchObserver: UIGestureRecognizerRepresentable {
+    let onTouch: () -> Void
+
+    func makeUIGestureRecognizer(context: Context) -> Recognizer {
+        let recognizer = Recognizer()
+        recognizer.onTouch = onTouch
+        return recognizer
+    }
+
+    final class Recognizer: UIGestureRecognizer {
+        var onTouch: () -> Void = {}
+
+        override func touchesBegan(_ touches: Set<UITouch>, with event: UIEvent) {
+            super.touchesBegan(touches, with: event)
+            onTouch()
+            state = .failed
         }
     }
 }
@@ -54877,7 +55949,7 @@ struct JustifiedPhotoGridDemo: View {
             .padding(.horizontal, 24)
             .padding(.bottom, 8)
         }
-        .simultaneousGesture(DragGesture(minimumDistance: 0).onChanged { _ in isAutoPlaying = false })
+        .gesture(DemoTouchObserver { isAutoPlaying = false })
         .task(id: isAutoPlaying && !reduceMotion) {
             guard isAutoPlaying, !reduceMotion else { return }
             while isAutoPlaying {
@@ -54906,6 +55978,27 @@ struct JustifiedPhotoGridDemo: View {
             .accessibilityElement()
             .accessibilityLabel(Text("\(picture.title), \(picture.shape)"))
             .accessibilityAddTraits(.isImage)
+    }
+}
+
+/// Only for this demo: it sees every touch begin and lets it through to what was touched.
+private struct DemoTouchObserver: UIGestureRecognizerRepresentable {
+    let onTouch: () -> Void
+
+    func makeUIGestureRecognizer(context: Context) -> Recognizer {
+        let recognizer = Recognizer()
+        recognizer.onTouch = onTouch
+        return recognizer
+    }
+
+    final class Recognizer: UIGestureRecognizer {
+        var onTouch: () -> Void = {}
+
+        override func touchesBegan(_ touches: Set<UITouch>, with event: UIEvent) {
+            super.touchesBegan(touches, with: event)
+            onTouch()
+            state = .failed
+        }
     }
 }
 
@@ -55223,7 +56316,7 @@ struct MasonryLayoutDemo: View {
             }
             .padding(20)
         }
-        .simultaneousGesture(DragGesture(minimumDistance: 0).onChanged { _ in isAutoPlaying = false })
+        .gesture(DemoTouchObserver { isAutoPlaying = false })
         .task(id: isAutoPlaying && !reduceMotion) {
             guard isAutoPlaying, !reduceMotion else { return }
             while isAutoPlaying {
@@ -55231,6 +56324,27 @@ struct MasonryLayoutDemo: View {
                 guard !Task.isCancelled, isAutoPlaying else { return }
                 withAnimation(.smooth(duration: 0.5)) { columns = columns == 2 ? 3 : 2 }
             }
+        }
+    }
+}
+
+/// Only for this demo: it sees every touch begin and lets it through to what was touched.
+private struct DemoTouchObserver: UIGestureRecognizerRepresentable {
+    let onTouch: () -> Void
+
+    func makeUIGestureRecognizer(context: Context) -> Recognizer {
+        let recognizer = Recognizer()
+        recognizer.onTouch = onTouch
+        return recognizer
+    }
+
+    final class Recognizer: UIGestureRecognizer {
+        var onTouch: () -> Void = {}
+
+        override func touchesBegan(_ touches: Set<UITouch>, with event: UIEvent) {
+            super.touchesBegan(touches, with: event)
+            onTouch()
+            state = .failed
         }
     }
 }
@@ -56879,7 +57993,7 @@ struct PodiumLeaderboardDemo: View {
                         .background(.bar)
                 }
         }
-        .simultaneousGesture(DragGesture(minimumDistance: 0).onChanged { _ in isAutoPlaying = false })
+        .gesture(DemoTouchObserver { isAutoPlaying = false })
         .task {
             while isAutoPlaying {
                 try? await Task.sleep(for: .seconds(1.3))
@@ -56896,6 +58010,27 @@ struct PodiumLeaderboardDemo: View {
                     round += 1
                 }
             }
+        }
+    }
+}
+
+/// Only for this demo: it sees every touch begin and lets it through to what was touched.
+private struct DemoTouchObserver: UIGestureRecognizerRepresentable {
+    let onTouch: () -> Void
+
+    func makeUIGestureRecognizer(context: Context) -> Recognizer {
+        let recognizer = Recognizer()
+        recognizer.onTouch = onTouch
+        return recognizer
+    }
+
+    final class Recognizer: UIGestureRecognizer {
+        var onTouch: () -> Void = {}
+
+        override func touchesBegan(_ touches: Set<UITouch>, with event: UIEvent) {
+            super.touchesBegan(touches, with: event)
+            onTouch()
+            state = .failed
         }
     }
 }
@@ -58372,7 +59507,7 @@ struct TodoChecklistDemo: View {
                 .navigationTitle("Weekend trip")
         }
         .tint(.teal)
-        .simultaneousGesture(DragGesture(minimumDistance: 0).onChanged { _ in isAutoPlaying = false })
+        .gesture(DemoTouchObserver { isAutoPlaying = false })
         .task {
             try? await Task.sleep(for: .seconds(0.6))
             while isAutoPlaying {
@@ -58388,6 +59523,27 @@ struct TodoChecklistDemo: View {
                 try? await Task.sleep(for: .seconds(1.3))
                 guard !Task.isCancelled, isAutoPlaying else { return }
             }
+        }
+    }
+}
+
+/// Only for this demo: it sees every touch begin and lets it through to what was touched.
+private struct DemoTouchObserver: UIGestureRecognizerRepresentable {
+    let onTouch: () -> Void
+
+    func makeUIGestureRecognizer(context: Context) -> Recognizer {
+        let recognizer = Recognizer()
+        recognizer.onTouch = onTouch
+        return recognizer
+    }
+
+    final class Recognizer: UIGestureRecognizer {
+        var onTouch: () -> Void = {}
+
+        override func touchesBegan(_ touches: Set<UITouch>, with event: UIEvent) {
+            super.touchesBegan(touches, with: event)
+            onTouch()
+            state = .failed
         }
     }
 }
@@ -59071,7 +60227,7 @@ struct HourglassLoaderDemo: View {
         .defaultScrollAnchor(.center, for: .alignment)
         .scrollBounceBehavior(.basedOnSize)
         .background(Color(.systemGroupedBackground))
-        .simultaneousGesture(DragGesture(minimumDistance: 0).onChanged { _ in isAutoPlaying = false })
+        .gesture(DemoTouchObserver { isAutoPlaying = false })
         .task {
             while isAutoPlaying {
                 try? await Task.sleep(for: .seconds(0.9))
@@ -59082,6 +60238,27 @@ struct HourglassLoaderDemo: View {
                     withAnimation(.easeInOut(duration: 0.6)) { upload = min(1, upload + 0.2) }
                 }
             }
+        }
+    }
+}
+
+/// Only for this demo: it sees every touch begin and lets it through to what was touched.
+private struct DemoTouchObserver: UIGestureRecognizerRepresentable {
+    let onTouch: () -> Void
+
+    func makeUIGestureRecognizer(context: Context) -> Recognizer {
+        let recognizer = Recognizer()
+        recognizer.onTouch = onTouch
+        return recognizer
+    }
+
+    final class Recognizer: UIGestureRecognizer {
+        var onTouch: () -> Void = {}
+
+        override func touchesBegan(_ touches: Set<UITouch>, with event: UIEvent) {
+            super.touchesBegan(touches, with: event)
+            onTouch()
+            state = .failed
         }
     }
 }
@@ -59539,7 +60716,7 @@ struct ImageResolveLoaderDemo: View {
             .frame(maxWidth: .infinity)
         }
         .scrollBounceBehavior(.basedOnSize)
-        .simultaneousGesture(DragGesture(minimumDistance: 0).onChanged { _ in isAutoPlaying = false })
+        .gesture(DemoTouchObserver { isAutoPlaying = false })
         .task {
             while isAutoPlaying {
                 try? await Task.sleep(for: .seconds(4.4))
@@ -59553,6 +60730,27 @@ struct ImageResolveLoaderDemo: View {
         index = (index + 1) % artworks.count
         generation += 1
         isGenerating = true
+    }
+}
+
+/// Only for this demo: it sees every touch begin and lets it through to what was touched.
+private struct DemoTouchObserver: UIGestureRecognizerRepresentable {
+    let onTouch: () -> Void
+
+    func makeUIGestureRecognizer(context: Context) -> Recognizer {
+        let recognizer = Recognizer()
+        recognizer.onTouch = onTouch
+        return recognizer
+    }
+
+    final class Recognizer: UIGestureRecognizer {
+        var onTouch: () -> Void = {}
+
+        override func touchesBegan(_ touches: Set<UITouch>, with event: UIEvent) {
+            super.touchesBegan(touches, with: event)
+            onTouch()
+            state = .failed
+        }
     }
 }
 
@@ -59816,7 +61014,7 @@ struct MultiStepLoaderDemo: View {
         }
         .animation(reduceMotion ? nil : .snappy, value: isPlaced)
         .sensoryFeedback(.success, trigger: finishes)
-        .simultaneousGesture(DragGesture(minimumDistance: 0).onChanged { _ in isAutoPlaying = false })
+        .gesture(DemoTouchObserver { isAutoPlaying = false })
         .task(id: isPlaced) {
             while isAutoPlaying, isPlaced {
                 try? await Task.sleep(for: .seconds(2))
@@ -59918,6 +61116,27 @@ struct MultiStepLoaderDemo: View {
 
             Text(price, format: .currency(code: "USD"))
                 .foregroundStyle(.secondary)
+        }
+    }
+}
+
+/// Only for this demo: it sees every touch begin and lets it through to what was touched.
+private struct DemoTouchObserver: UIGestureRecognizerRepresentable {
+    let onTouch: () -> Void
+
+    func makeUIGestureRecognizer(context: Context) -> Recognizer {
+        let recognizer = Recognizer()
+        recognizer.onTouch = onTouch
+        return recognizer
+    }
+
+    final class Recognizer: UIGestureRecognizer {
+        var onTouch: () -> Void = {}
+
+        override func touchesBegan(_ touches: Set<UITouch>, with event: UIEvent) {
+            super.touchesBegan(touches, with: event)
+            onTouch()
+            state = .failed
         }
     }
 }
@@ -60824,7 +62043,7 @@ struct MapCardsCarouselDemo: View {
                 .background(.regularMaterial, in: .rect(cornerRadius: 20))
                 .padding(.top, 8)
             }
-            .simultaneousGesture(DragGesture(minimumDistance: 0).onChanged { _ in isAutoPlaying = false })
+            .gesture(DemoTouchObserver { isAutoPlaying = false })
             .task {
                 guard !reduceMotion else { return }
                 while isAutoPlaying {
@@ -60834,6 +62053,27 @@ struct MapCardsCarouselDemo: View {
                     selection = places[(index + 1) % places.count].id
                 }
             }
+    }
+}
+
+/// Only for this demo: it sees every touch begin and lets it through to what was touched.
+private struct DemoTouchObserver: UIGestureRecognizerRepresentable {
+    let onTouch: () -> Void
+
+    func makeUIGestureRecognizer(context: Context) -> Recognizer {
+        let recognizer = Recognizer()
+        recognizer.onTouch = onTouch
+        return recognizer
+    }
+
+    final class Recognizer: UIGestureRecognizer {
+        var onTouch: () -> Void = {}
+
+        override func touchesBegan(_ touches: Set<UITouch>, with event: UIEvent) {
+            super.touchesBegan(touches, with: event)
+            onTouch()
+            state = .failed
+        }
     }
 }
 
@@ -62307,7 +63547,7 @@ struct CameraZoomDialDemo: View {
             .accessibilityHidden(true)
         }
         .background(Color.black.ignoresSafeArea())
-        .simultaneousGesture(DragGesture(minimumDistance: 0).onChanged { _ in isAutoPlaying = false })
+        .gesture(DemoTouchObserver { isAutoPlaying = false })
         .task {
             while isAutoPlaying {
                 for level in Self.zooms {
@@ -62363,6 +63603,27 @@ nonisolated private struct CameraZoomDialDemoPolygon: Shape {
         return Path { path in
             path.addLines(corners)
             path.closeSubpath()
+        }
+    }
+}
+
+/// Only for this demo: it sees every touch begin and lets it through to what was touched.
+private struct DemoTouchObserver: UIGestureRecognizerRepresentable {
+    let onTouch: () -> Void
+
+    func makeUIGestureRecognizer(context: Context) -> Recognizer {
+        let recognizer = Recognizer()
+        recognizer.onTouch = onTouch
+        return recognizer
+    }
+
+    final class Recognizer: UIGestureRecognizer {
+        var onTouch: () -> Void = {}
+
+        override func touchesBegan(_ touches: Set<UITouch>, with event: UIEvent) {
+            super.touchesBegan(touches, with: event)
+            onTouch()
+            state = .failed
         }
     }
 }
@@ -62747,7 +64008,7 @@ struct ChapteredSeekBarDemo: View {
         .padding(20)
         .frame(maxWidth: .infinity, maxHeight: .infinity)
         .background(Color(.systemBackground))
-        .simultaneousGesture(DragGesture(minimumDistance: 0).onChanged { _ in isAutoPlaying = false })
+        .gesture(DemoTouchObserver { isAutoPlaying = false })
         .task(id: isPlaying) {
             guard isPlaying else { return }
             if currentTime >= duration { currentTime = 0 }
@@ -62790,6 +64051,27 @@ struct ChapteredSeekBarDemo: View {
                 .buttonStyle(.plain)
                 .accessibilityLabel(isPlaying ? "Pause" : "Play")
             }
+    }
+}
+
+/// Only for this demo: it sees every touch begin and lets it through to what was touched.
+private struct DemoTouchObserver: UIGestureRecognizerRepresentable {
+    let onTouch: () -> Void
+
+    func makeUIGestureRecognizer(context: Context) -> Recognizer {
+        let recognizer = Recognizer()
+        recognizer.onTouch = onTouch
+        return recognizer
+    }
+
+    final class Recognizer: UIGestureRecognizer {
+        var onTouch: () -> Void = {}
+
+        override func touchesBegan(_ touches: Set<UITouch>, with event: UIEvent) {
+            super.touchesBegan(touches, with: event)
+            onTouch()
+            state = .failed
+        }
     }
 }
 
@@ -63488,7 +64770,7 @@ struct NowPlayingBarsDemo: View {
         }
         .safeAreaInset(edge: .bottom) { miniPlayer }
         .tint(.pink)
-        .simultaneousGesture(DragGesture(minimumDistance: 0).onChanged { _ in isAutoPlaying = false })
+        .gesture(DemoTouchObserver { isAutoPlaying = false })
         .task {
             var step = 0
             while isAutoPlaying {
@@ -63610,6 +64892,27 @@ struct NowPlayingBarsDemo: View {
             .frame(width: size, height: size)
             .clipShape(.rect(cornerRadius: size * 0.2))
             .accessibilityHidden(true)
+    }
+}
+
+/// Only for this demo: it sees every touch begin and lets it through to what was touched.
+private struct DemoTouchObserver: UIGestureRecognizerRepresentable {
+    let onTouch: () -> Void
+
+    func makeUIGestureRecognizer(context: Context) -> Recognizer {
+        let recognizer = Recognizer()
+        recognizer.onTouch = onTouch
+        return recognizer
+    }
+
+    final class Recognizer: UIGestureRecognizer {
+        var onTouch: () -> Void = {}
+
+        override func touchesBegan(_ touches: Set<UITouch>, with event: UIEvent) {
+            super.touchesBegan(touches, with: event)
+            onTouch()
+            state = .failed
+        }
     }
 }
 
@@ -63958,7 +65261,7 @@ struct SpinningVinylArtDemo: View {
                 .accessibilityLabel(isPlaying ? "Pause" : "Play")
             }
         }
-        .simultaneousGesture(DragGesture(minimumDistance: 0).onChanged { _ in isAutoPlaying = false })
+        .gesture(DemoTouchObserver { isAutoPlaying = false })
         .task(id: reduceMotion) {
             guard !reduceMotion else { return }
             while isAutoPlaying {
@@ -63966,6 +65269,27 @@ struct SpinningVinylArtDemo: View {
                 guard !Task.isCancelled, isAutoPlaying else { return }
                 isPlaying.toggle()
             }
+        }
+    }
+}
+
+/// Only for this demo: it sees every touch begin and lets it through to what was touched.
+private struct DemoTouchObserver: UIGestureRecognizerRepresentable {
+    let onTouch: () -> Void
+
+    func makeUIGestureRecognizer(context: Context) -> Recognizer {
+        let recognizer = Recognizer()
+        recognizer.onTouch = onTouch
+        return recognizer
+    }
+
+    final class Recognizer: UIGestureRecognizer {
+        var onTouch: () -> Void = {}
+
+        override func touchesBegan(_ touches: Set<UITouch>, with event: UIEvent) {
+            super.touchesBegan(touches, with: event)
+            onTouch()
+            state = .failed
         }
     }
 }
@@ -66249,7 +67573,7 @@ struct BackgroundExtensionHeroDemo: View {
                 }
             }
         }
-        .simultaneousGesture(DragGesture(minimumDistance: 0).onChanged { _ in isAutoPlaying = false })
+        .gesture(DemoTouchObserver { isAutoPlaying = false })
         .task {
             guard !reduceMotion else {
                 isExtended = true
@@ -66293,6 +67617,27 @@ private struct BackgroundExtensionHeroDemoArtwork: View {
                 .stroke(.white.opacity(0.5), lineWidth: 3)
                 .frame(width: 120, height: 120)
                 .offset(x: -130, y: -110)
+        }
+    }
+}
+
+/// Only for this demo: it sees every touch begin and lets it through to what was touched.
+private struct DemoTouchObserver: UIGestureRecognizerRepresentable {
+    let onTouch: () -> Void
+
+    func makeUIGestureRecognizer(context: Context) -> Recognizer {
+        let recognizer = Recognizer()
+        recognizer.onTouch = onTouch
+        return recognizer
+    }
+
+    final class Recognizer: UIGestureRecognizer {
+        var onTouch: () -> Void = {}
+
+        override func touchesBegan(_ touches: Set<UITouch>, with event: UIEvent) {
+            super.touchesBegan(touches, with: event)
+            onTouch()
+            state = .failed
         }
     }
 }
@@ -69660,7 +71005,7 @@ struct WindingLevelPathDemo: View {
         .safeAreaInset(edge: .top, spacing: 0) {
             header
         }
-        .simultaneousGesture(DragGesture(minimumDistance: 0).onChanged { _ in isAutoPlaying = false })
+        .gesture(DemoTouchObserver { isAutoPlaying = false })
         .task {
             while isAutoPlaying, progress < levelCount - 1 {
                 try? await Task.sleep(for: .seconds(1.3))
@@ -69721,6 +71066,27 @@ struct WindingLevelPathDemo: View {
         .padding(.vertical, 12)
         .background(.bar)
         .animation(.snappy, value: progress)
+    }
+}
+
+/// Only for this demo: it sees every touch begin and lets it through to what was touched.
+private struct DemoTouchObserver: UIGestureRecognizerRepresentable {
+    let onTouch: () -> Void
+
+    func makeUIGestureRecognizer(context: Context) -> Recognizer {
+        let recognizer = Recognizer()
+        recognizer.onTouch = onTouch
+        return recognizer
+    }
+
+    final class Recognizer: UIGestureRecognizer {
+        var onTouch: () -> Void = {}
+
+        override func touchesBegan(_ touches: Set<UITouch>, with event: UIEvent) {
+            super.touchesBegan(touches, with: event)
+            onTouch()
+            state = .failed
+        }
     }
 }
 
@@ -71213,7 +72579,7 @@ struct PaymentSuccessScreenDemo: View {
             .background(Color(.systemGroupedBackground))
         }
         .onChange(of: isFailed) { replays += 1 }
-        .simultaneousGesture(DragGesture(minimumDistance: 0).onChanged { _ in isAutoPlaying = false })
+        .gesture(DemoTouchObserver { isAutoPlaying = false })
         .task {
             guard !reduceMotion else { return }
             while isAutoPlaying {
@@ -71221,6 +72587,27 @@ struct PaymentSuccessScreenDemo: View {
                 guard !Task.isCancelled, isAutoPlaying else { return }
                 replays += 1
             }
+        }
+    }
+}
+
+/// Only for this demo: it sees every touch begin and lets it through to what was touched.
+private struct DemoTouchObserver: UIGestureRecognizerRepresentable {
+    let onTouch: () -> Void
+
+    func makeUIGestureRecognizer(context: Context) -> Recognizer {
+        let recognizer = Recognizer()
+        recognizer.onTouch = onTouch
+        return recognizer
+    }
+
+    final class Recognizer: UIGestureRecognizer {
+        var onTouch: () -> Void = {}
+
+        override func touchesBegan(_ touches: Set<UITouch>, with event: UIEvent) {
+            super.touchesBegan(touches, with: event)
+            onTouch()
+            state = .failed
         }
     }
 }
@@ -72911,7 +74298,7 @@ struct WeatherForecastScreenDemo: View {
 
     var body: some View {
         WeatherForecastScreen(forecast: forecast(for: skies[step]))
-            .simultaneousGesture(DragGesture(minimumDistance: 0).onChanged { _ in isAutoPlaying = false })
+            .gesture(DemoTouchObserver { isAutoPlaying = false })
             // A scroll view keeps the drag to itself, so the first scroll stops the demo too.
             .onScrollPhaseChange { _, phase in
                 if phase != .idle { isAutoPlaying = false }
@@ -72966,6 +74353,27 @@ struct WeatherForecastScreenDemo: View {
             hours: hours,
             days: days
         )
+    }
+}
+
+/// Only for this demo: it sees every touch begin and lets it through to what was touched.
+private struct DemoTouchObserver: UIGestureRecognizerRepresentable {
+    let onTouch: () -> Void
+
+    func makeUIGestureRecognizer(context: Context) -> Recognizer {
+        let recognizer = Recognizer()
+        recognizer.onTouch = onTouch
+        return recognizer
+    }
+
+    final class Recognizer: UIGestureRecognizer {
+        var onTouch: () -> Void = {}
+
+        override func touchesBegan(_ touches: Set<UITouch>, with event: UIEvent) {
+            super.touchesBegan(touches, with: event)
+            onTouch()
+            state = .failed
+        }
     }
 }
 
@@ -73482,7 +74890,7 @@ struct AnalogClockTimePickerDemo: View {
         .background(Color(.systemGroupedBackground))
         .tint(.orange)
         .animation(reduceMotion ? nil : .snappy, value: isOn)
-        .simultaneousGesture(DragGesture(minimumDistance: 0).onChanged { _ in isAutoPlaying = false })
+        .gesture(DemoTouchObserver { isAutoPlaying = false })
         .task {
             guard !reduceMotion else { return }
             var index = 0
@@ -73497,6 +74905,27 @@ struct AnalogClockTimePickerDemo: View {
 
     private var ringTime: Date {
         calendar.date(from: DateComponents(hour: hour, minute: minute)) ?? .now
+    }
+}
+
+/// Only for this demo: it sees every touch begin and lets it through to what was touched.
+private struct DemoTouchObserver: UIGestureRecognizerRepresentable {
+    let onTouch: () -> Void
+
+    func makeUIGestureRecognizer(context: Context) -> Recognizer {
+        let recognizer = Recognizer()
+        recognizer.onTouch = onTouch
+        return recognizer
+    }
+
+    final class Recognizer: UIGestureRecognizer {
+        var onTouch: () -> Void = {}
+
+        override func touchesBegan(_ touches: Set<UITouch>, with event: UIEvent) {
+            super.touchesBegan(touches, with: event)
+            onTouch()
+            state = .failed
+        }
     }
 }
 
@@ -73952,7 +75381,7 @@ struct ColorWheelPickerDemo: View {
         }
         .scrollBounceBehavior(.basedOnSize)
         .background(Color(.systemGroupedBackground))
-        .simultaneousGesture(DragGesture(minimumDistance: 0).onChanged { _ in isAutoPlaying = false })
+        .gesture(DemoTouchObserver { isAutoPlaying = false })
         .task {
             guard !reduceMotion else { return }
             var index = 0
@@ -74016,6 +75445,27 @@ struct ColorWheelPickerDemo: View {
                     }
                 }
             }
+        }
+    }
+}
+
+/// Only for this demo: it sees every touch begin and lets it through to what was touched.
+private struct DemoTouchObserver: UIGestureRecognizerRepresentable {
+    let onTouch: () -> Void
+
+    func makeUIGestureRecognizer(context: Context) -> Recognizer {
+        let recognizer = Recognizer()
+        recognizer.onTouch = onTouch
+        return recognizer
+    }
+
+    final class Recognizer: UIGestureRecognizer {
+        var onTouch: () -> Void = {}
+
+        override func touchesBegan(_ touches: Set<UITouch>, with event: UIEvent) {
+            super.touchesBegan(touches, with: event)
+            onTouch()
+            state = .failed
         }
     }
 }
@@ -74905,7 +76355,7 @@ struct FloatingBubblePickerDemo: View {
                 .ignoresSafeArea()
         }
         .onChange(of: selection) { isSaved = false }
-        .simultaneousGesture(DragGesture(minimumDistance: 0).onChanged { _ in isAutoPlaying = false })
+        .gesture(DemoTouchObserver { isAutoPlaying = false })
         .task {
             let picks = ["music", "science"]
             var next = 0
@@ -74939,6 +76389,27 @@ struct FloatingBubblePickerDemo: View {
             }
         }
         .padding(20)
+    }
+}
+
+/// Only for this demo: it sees every touch begin and lets it through to what was touched.
+private struct DemoTouchObserver: UIGestureRecognizerRepresentable {
+    let onTouch: () -> Void
+
+    func makeUIGestureRecognizer(context: Context) -> Recognizer {
+        let recognizer = Recognizer()
+        recognizer.onTouch = onTouch
+        return recognizer
+    }
+
+    final class Recognizer: UIGestureRecognizer {
+        var onTouch: () -> Void = {}
+
+        override func touchesBegan(_ touches: Set<UITouch>, with event: UIEvent) {
+            super.touchesBegan(touches, with: event)
+            onTouch()
+            state = .failed
+        }
     }
 }
 
@@ -75409,7 +76880,7 @@ struct MonthYearPickerDemo: View {
         .defaultScrollAnchor(.center, for: .alignment)
         .background(Color(uiColor: .systemGroupedBackground))
         .animation(reduceMotion ? nil : .snappy, value: expiry)
-        .simultaneousGesture(DragGesture(minimumDistance: 0).onChanged { _ in isAutoPlaying = false })
+        .gesture(DemoTouchObserver { isAutoPlaying = false })
         .task {
             guard !reduceMotion else { return }
             while isAutoPlaying {
@@ -75424,6 +76895,27 @@ struct MonthYearPickerDemo: View {
         guard let date = value.date(in: calendar), let next = calendar.date(byAdding: .month, value: 1, to: date) else { return range.lowerBound }
         let month = MonthYearPickerValue(containing: next, calendar: calendar)
         return range.contains(month) ? month : range.lowerBound
+    }
+}
+
+/// Only for this demo: it sees every touch begin and lets it through to what was touched.
+private struct DemoTouchObserver: UIGestureRecognizerRepresentable {
+    let onTouch: () -> Void
+
+    func makeUIGestureRecognizer(context: Context) -> Recognizer {
+        let recognizer = Recognizer()
+        recognizer.onTouch = onTouch
+        return recognizer
+    }
+
+    final class Recognizer: UIGestureRecognizer {
+        var onTouch: () -> Void = {}
+
+        override func touchesBegan(_ touches: Set<UITouch>, with event: UIEvent) {
+            super.touchesBegan(touches, with: event)
+            onTouch()
+            state = .failed
+        }
     }
 }
 
@@ -75858,7 +77350,7 @@ struct MoodFlowerPickerDemo: View {
         .padding(.horizontal, 28)
         .frame(maxWidth: .infinity, maxHeight: .infinity)
         .background(Color(.systemBackground))
-        .simultaneousGesture(DragGesture(minimumDistance: 0).onChanged { _ in isAutoPlaying = false })
+        .gesture(DemoTouchObserver { isAutoPlaying = false })
         .animation(.snappy, value: isSaved)
         .task(id: isSaved) {
             guard isSaved else { return }
@@ -75876,6 +77368,27 @@ struct MoodFlowerPickerDemo: View {
                 if !MoodFlowerPickerLogic.steps.contains(mood + direction) { direction = -direction }
                 mood += direction
             }
+        }
+    }
+}
+
+/// Only for this demo: it sees every touch begin and lets it through to what was touched.
+private struct DemoTouchObserver: UIGestureRecognizerRepresentable {
+    let onTouch: () -> Void
+
+    func makeUIGestureRecognizer(context: Context) -> Recognizer {
+        let recognizer = Recognizer()
+        recognizer.onTouch = onTouch
+        return recognizer
+    }
+
+    final class Recognizer: UIGestureRecognizer {
+        var onTouch: () -> Void = {}
+
+        override func touchesBegan(_ touches: Set<UITouch>, with event: UIEvent) {
+            super.touchesBegan(touches, with: event)
+            onTouch()
+            state = .failed
         }
     }
 }
@@ -77098,13 +78611,34 @@ struct DiceRollerDemo: View {
             .padding(20)
         }
         .scrollBounceBehavior(.basedOnSize)
-        .simultaneousGesture(DragGesture(minimumDistance: 0).onChanged { _ in isAutoPlaying = false })
+        .gesture(DemoTouchObserver { isAutoPlaying = false })
         .task {
             while isAutoPlaying {
                 try? await Task.sleep(for: .seconds(game.rolls == 0 ? 0.4 : 2.2))
                 guard !Task.isCancelled, isAutoPlaying else { return }
                 game.roll()
             }
+        }
+    }
+}
+
+/// Only for this demo: it sees every touch begin and lets it through to what was touched.
+private struct DemoTouchObserver: UIGestureRecognizerRepresentable {
+    let onTouch: () -> Void
+
+    func makeUIGestureRecognizer(context: Context) -> Recognizer {
+        let recognizer = Recognizer()
+        recognizer.onTouch = onTouch
+        return recognizer
+    }
+
+    final class Recognizer: UIGestureRecognizer {
+        var onTouch: () -> Void = {}
+
+        override func touchesBegan(_ touches: Set<UITouch>, with event: UIEvent) {
+            super.touchesBegan(touches, with: event)
+            onTouch()
+            state = .failed
         }
     }
 }
@@ -77656,7 +79190,7 @@ struct GameOfLifeGridDemo: View {
                 content
             }
         }
-        .simultaneousGesture(DragGesture(minimumDistance: 0).onChanged { _ in isAutoPlaying = false })
+        .gesture(DemoTouchObserver { isAutoPlaying = false })
         .task {
             isPlaying = !reduceMotion
             while isAutoPlaying {
@@ -77682,6 +79216,27 @@ struct GameOfLifeGridDemo: View {
         }
         .padding(20)
         .frame(maxHeight: .infinity, alignment: .top)
+    }
+}
+
+/// Only for this demo: it sees every touch begin and lets it through to what was touched.
+private struct DemoTouchObserver: UIGestureRecognizerRepresentable {
+    let onTouch: () -> Void
+
+    func makeUIGestureRecognizer(context: Context) -> Recognizer {
+        let recognizer = Recognizer()
+        recognizer.onTouch = onTouch
+        return recognizer
+    }
+
+    final class Recognizer: UIGestureRecognizer {
+        var onTouch: () -> Void = {}
+
+        override func touchesBegan(_ touches: Set<UITouch>, with event: UIEvent) {
+            super.touchesBegan(touches, with: event)
+            onTouch()
+            state = .failed
+        }
     }
 }
 
@@ -77940,7 +79495,7 @@ struct MemoryMatchGameDemo: View {
         .padding(20)
         .frame(maxHeight: .infinity, alignment: .top)
         .animation(reduceMotion ? nil : .smooth, value: board.isFinished)
-        .simultaneousGesture(DragGesture(minimumDistance: 0).onChanged { _ in isAutoPlaying = false })
+        .gesture(DemoTouchObserver { isAutoPlaying = false })
         .onChange(of: isAutoPlaying) {
             board.hide(board.cards.filter { $0.isFaceUp && !$0.isMatched }.map(\.id))
         }
@@ -77979,6 +79534,27 @@ struct MemoryMatchGameDemo: View {
         case "bolt.fill": .red
         case "moon.fill": .indigo
         default: .pink
+        }
+    }
+}
+
+/// Only for this demo: it sees every touch begin and lets it through to what was touched.
+private struct DemoTouchObserver: UIGestureRecognizerRepresentable {
+    let onTouch: () -> Void
+
+    func makeUIGestureRecognizer(context: Context) -> Recognizer {
+        let recognizer = Recognizer()
+        recognizer.onTouch = onTouch
+        return recognizer
+    }
+
+    final class Recognizer: UIGestureRecognizer {
+        var onTouch: () -> Void = {}
+
+        override func touchesBegan(_ touches: Set<UITouch>, with event: UIEvent) {
+            super.touchesBegan(touches, with: event)
+            onTouch()
+            state = .failed
         }
     }
 }
@@ -78548,7 +80124,7 @@ struct QuizQuestionFlowDemo: View {
                 .ignoresSafeArea()
         }
         .tint(.indigo)
-        .simultaneousGesture(DragGesture(minimumDistance: 0).onChanged { _ in isAutoPlaying = false })
+        .gesture(DemoTouchObserver { isAutoPlaying = false })
         .task {
             while isAutoPlaying {
                 try? await Task.sleep(for: .seconds(0.9))
@@ -78574,6 +80150,27 @@ private struct QuizQuestionFlowDemoTitleStyle: LabelStyle {
             configuration.icon
                 .foregroundStyle(.green)
             configuration.title
+        }
+    }
+}
+
+/// Only for this demo: it sees every touch begin and lets it through to what was touched.
+private struct DemoTouchObserver: UIGestureRecognizerRepresentable {
+    let onTouch: () -> Void
+
+    func makeUIGestureRecognizer(context: Context) -> Recognizer {
+        let recognizer = Recognizer()
+        recognizer.onTouch = onTouch
+        return recognizer
+    }
+
+    final class Recognizer: UIGestureRecognizer {
+        var onTouch: () -> Void = {}
+
+        override func touchesBegan(_ touches: Set<UITouch>, with event: UIEvent) {
+            super.touchesBegan(touches, with: event)
+            onTouch()
+            state = .failed
         }
     }
 }
@@ -78984,7 +80581,7 @@ struct SlidingTilePuzzleDemo: View {
             }
             .scrollBounceBehavior(.basedOnSize)
         }
-        .simultaneousGesture(DragGesture(minimumDistance: 0).onChanged { _ in isAutoPlaying = false })
+        .gesture(DemoTouchObserver { isAutoPlaying = false })
         .task {
             while isAutoPlaying {
                 try? await Task.sleep(for: .seconds(board.isSolved ? 2.4 : 0.6))
@@ -79016,6 +80613,27 @@ struct SlidingTilePuzzleDemo: View {
         .padding(20)
         .frame(maxWidth: 520)
         .frame(maxWidth: .infinity)
+    }
+}
+
+/// Only for this demo: it sees every touch begin and lets it through to what was touched.
+private struct DemoTouchObserver: UIGestureRecognizerRepresentable {
+    let onTouch: () -> Void
+
+    func makeUIGestureRecognizer(context: Context) -> Recognizer {
+        let recognizer = Recognizer()
+        recognizer.onTouch = onTouch
+        return recognizer
+    }
+
+    final class Recognizer: UIGestureRecognizer {
+        var onTouch: () -> Void = {}
+
+        override func touchesBegan(_ touches: Set<UITouch>, with event: UIEvent) {
+            super.touchesBegan(touches, with: event)
+            onTouch()
+            state = .failed
+        }
     }
 }
 
@@ -79958,7 +81576,7 @@ struct TicTacToeBoardDemo: View {
             LinearGradient(colors: [.indigo.opacity(0.18), .pink.opacity(0.12)], startPoint: .top, endPoint: .bottom)
                 .ignoresSafeArea()
         }
-        .simultaneousGesture(DragGesture(minimumDistance: 0).onChanged { _ in isAutoPlaying = false })
+        .gesture(DemoTouchObserver { isAutoPlaying = false })
         .task {
             var opening = Self.openingMoves
             while isAutoPlaying {
@@ -79978,6 +81596,27 @@ struct TicTacToeBoardDemo: View {
                     game.play(move)
                 }
             }
+        }
+    }
+}
+
+/// Only for this demo: it sees every touch begin and lets it through to what was touched.
+private struct DemoTouchObserver: UIGestureRecognizerRepresentable {
+    let onTouch: () -> Void
+
+    func makeUIGestureRecognizer(context: Context) -> Recognizer {
+        let recognizer = Recognizer()
+        recognizer.onTouch = onTouch
+        return recognizer
+    }
+
+    final class Recognizer: UIGestureRecognizer {
+        var onTouch: () -> Void = {}
+
+        override func touchesBegan(_ touches: Set<UITouch>, with event: UIEvent) {
+            super.touchesBegan(touches, with: event)
+            onTouch()
+            state = .failed
         }
     }
 }
@@ -80705,7 +82344,7 @@ struct GeneratedAvatarDemo: View {
             }
             .navigationTitle("People")
         }
-        .simultaneousGesture(DragGesture(minimumDistance: 0).onChanged { _ in isAutoPlaying = false })
+        .gesture(DemoTouchObserver { isAutoPlaying = false })
         .task {
             guard !reduceMotion else { return }
             var step = 0
@@ -80747,6 +82386,27 @@ struct GeneratedAvatarDemo: View {
             }
         }
         .accessibilityElement(children: .combine)
+    }
+}
+
+/// Only for this demo: it sees every touch begin and lets it through to what was touched.
+private struct DemoTouchObserver: UIGestureRecognizerRepresentable {
+    let onTouch: () -> Void
+
+    func makeUIGestureRecognizer(context: Context) -> Recognizer {
+        let recognizer = Recognizer()
+        recognizer.onTouch = onTouch
+        return recognizer
+    }
+
+    final class Recognizer: UIGestureRecognizer {
+        var onTouch: () -> Void = {}
+
+        override func touchesBegan(_ touches: Set<UITouch>, with event: UIEvent) {
+            super.touchesBegan(touches, with: event)
+            onTouch()
+            state = .failed
+        }
     }
 }
 
@@ -81029,7 +82689,7 @@ struct PresenceStatusAvatarDemo: View {
                 }
             }
         }
-        .simultaneousGesture(DragGesture(minimumDistance: 0).onChanged { _ in isAutoPlaying = false })
+        .gesture(DemoTouchObserver { isAutoPlaying = false })
         .task {
             while isAutoPlaying {
                 try? await Task.sleep(for: .seconds(1.3))
@@ -81106,6 +82766,27 @@ struct PresenceStatusAvatarDemo: View {
         case .away: "moon.fill"
         case .busy: "minus.circle.fill"
         case .offline: "circle"
+        }
+    }
+}
+
+/// Only for this demo: it sees every touch begin and lets it through to what was touched.
+private struct DemoTouchObserver: UIGestureRecognizerRepresentable {
+    let onTouch: () -> Void
+
+    func makeUIGestureRecognizer(context: Context) -> Recognizer {
+        let recognizer = Recognizer()
+        recognizer.onTouch = onTouch
+        return recognizer
+    }
+
+    final class Recognizer: UIGestureRecognizer {
+        var onTouch: () -> Void = {}
+
+        override func touchesBegan(_ touches: Set<UITouch>, with event: UIEvent) {
+            super.touchesBegan(touches, with: event)
+            onTouch()
+            state = .failed
         }
     }
 }
@@ -82771,7 +84452,7 @@ struct FlightProgressArcDemo: View {
         }
         .frame(maxWidth: .infinity, maxHeight: .infinity)
         .background(Color(.systemGroupedBackground))
-        .simultaneousGesture(DragGesture(minimumDistance: 0).onChanged { _ in isAutoPlaying = false })
+        .gesture(DemoTouchObserver { isAutoPlaying = false })
         .task(id: reduceMotion) {
             guard !reduceMotion else {
                 progress = 0.62
@@ -82849,6 +84530,27 @@ struct FlightProgressArcDemo: View {
         .padding(14)
         .background(Color(uiColor: .secondarySystemGroupedBackground), in: .rect(cornerRadius: 16))
         .accessibilityElement(children: .combine)
+    }
+}
+
+/// Only for this demo: it sees every touch begin and lets it through to what was touched.
+private struct DemoTouchObserver: UIGestureRecognizerRepresentable {
+    let onTouch: () -> Void
+
+    func makeUIGestureRecognizer(context: Context) -> Recognizer {
+        let recognizer = Recognizer()
+        recognizer.onTouch = onTouch
+        return recognizer
+    }
+
+    final class Recognizer: UIGestureRecognizer {
+        var onTouch: () -> Void = {}
+
+        override func touchesBegan(_ touches: Set<UITouch>, with event: UIEvent) {
+            super.touchesBegan(touches, with: event)
+            onTouch()
+            state = .failed
+        }
     }
 }
 
@@ -84075,7 +85777,7 @@ struct StopwatchWithLapsDemo: View {
         .padding(.horizontal, 20)
         .padding(.top, 24)
         .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .top)
-        .simultaneousGesture(DragGesture(minimumDistance: 0).onChanged { _ in isAutoPlaying = false })
+        .gesture(DemoTouchObserver { isAutoPlaying = false })
         .task {
             guard !reduceMotion else { return }
             var step = 0
@@ -84085,6 +85787,27 @@ struct StopwatchWithLapsDemo: View {
                 stopwatch.lap()
                 step += 1
             }
+        }
+    }
+}
+
+/// Only for this demo: it sees every touch begin and lets it through to what was touched.
+private struct DemoTouchObserver: UIGestureRecognizerRepresentable {
+    let onTouch: () -> Void
+
+    func makeUIGestureRecognizer(context: Context) -> Recognizer {
+        let recognizer = Recognizer()
+        recognizer.onTouch = onTouch
+        return recognizer
+    }
+
+    final class Recognizer: UIGestureRecognizer {
+        var onTouch: () -> Void = {}
+
+        override func touchesBegan(_ touches: Set<UITouch>, with event: UIEvent) {
+            super.touchesBegan(touches, with: event)
+            onTouch()
+            state = .failed
         }
     }
 }
@@ -84559,7 +86282,7 @@ struct CircleExpandOnboardingDemo: View {
 
     var body: some View {
         CircleExpandOnboarding(pages: pages, selection: $page, onFinish: { page = 0 })
-            .simultaneousGesture(DragGesture(minimumDistance: 0).onChanged { _ in isAutoPlaying = false })
+            .gesture(DemoTouchObserver { isAutoPlaying = false })
             .task {
                 guard !reduceMotion else { return }
                 while isAutoPlaying {
@@ -84568,6 +86291,27 @@ struct CircleExpandOnboardingDemo: View {
                     page = page < pages.count - 1 ? page + 1 : 0
                 }
             }
+    }
+}
+
+/// Only for this demo: it sees every touch begin and lets it through to what was touched.
+private struct DemoTouchObserver: UIGestureRecognizerRepresentable {
+    let onTouch: () -> Void
+
+    func makeUIGestureRecognizer(context: Context) -> Recognizer {
+        let recognizer = Recognizer()
+        recognizer.onTouch = onTouch
+        return recognizer
+    }
+
+    final class Recognizer: UIGestureRecognizer {
+        var onTouch: () -> Void = {}
+
+        override func touchesBegan(_ touches: Set<UITouch>, with event: UIEvent) {
+            super.touchesBegan(touches, with: event)
+            onTouch()
+            state = .failed
+        }
     }
 }
 
@@ -84703,7 +86447,7 @@ struct CoverFlowCarouselDemo: View {
         }
         .frame(maxWidth: .infinity, maxHeight: .infinity)
         .background(.black)
-        .simultaneousGesture(DragGesture(minimumDistance: 0).onChanged { _ in isAutoPlaying = false })
+        .gesture(DemoTouchObserver { isAutoPlaying = false })
         .task(id: reduceMotion) {
             guard !reduceMotion else { return }
             let order = [3, 4, 3, 2, 1, 0, 1, 2]
@@ -84735,6 +86479,27 @@ struct CoverFlowCarouselDemo: View {
                 width: iconSize.width,
                 height: iconSize.height
             ))
+        }
+    }
+}
+
+/// Only for this demo: it sees every touch begin and lets it through to what was touched.
+private struct DemoTouchObserver: UIGestureRecognizerRepresentable {
+    let onTouch: () -> Void
+
+    func makeUIGestureRecognizer(context: Context) -> Recognizer {
+        let recognizer = Recognizer()
+        recognizer.onTouch = onTouch
+        return recognizer
+    }
+
+    final class Recognizer: UIGestureRecognizer {
+        var onTouch: () -> Void = {}
+
+        override func touchesBegan(_ touches: Set<UITouch>, with event: UIEvent) {
+            super.touchesBegan(touches, with: event)
+            onTouch()
+            state = .failed
         }
     }
 }
@@ -84873,7 +86638,7 @@ struct HideOnScrollBarDemo: View {
                 .padding(.horizontal, 28)
                 .padding(.bottom, 4)
             }
-            .simultaneousGesture(DragGesture(minimumDistance: 0).onChanged { _ in isAutoPlaying = false })
+            .gesture(DemoTouchObserver { isAutoPlaying = false })
             .task(id: reduceMotion) {
                 guard !reduceMotion else { return }
                 var target = 0
@@ -84921,6 +86686,27 @@ struct HideOnScrollBarDemo: View {
         .foregroundStyle(selected == title ? AnyShapeStyle(.tint) : AnyShapeStyle(.secondary))
         .accessibilityLabel(title)
         .accessibilityAddTraits(selected == title ? .isSelected : [])
+    }
+}
+
+/// Only for this demo: it sees every touch begin and lets it through to what was touched.
+private struct DemoTouchObserver: UIGestureRecognizerRepresentable {
+    let onTouch: () -> Void
+
+    func makeUIGestureRecognizer(context: Context) -> Recognizer {
+        let recognizer = Recognizer()
+        recognizer.onTouch = onTouch
+        return recognizer
+    }
+
+    final class Recognizer: UIGestureRecognizer {
+        var onTouch: () -> Void = {}
+
+        override func touchesBegan(_ touches: Set<UITouch>, with event: UIEvent) {
+            super.touchesBegan(touches, with: event)
+            onTouch()
+            state = .failed
+        }
     }
 }
 
@@ -86051,7 +87837,7 @@ struct PagedGridLauncherDemo: View {
         PagedGridLauncher(items: items, page: $page)
             .padding(.vertical, 12)
             .background(LinearGradient(colors: [.indigo.opacity(0.35), .teal.opacity(0.25)], startPoint: .top, endPoint: .bottom))
-            .simultaneousGesture(DragGesture(minimumDistance: 0).onChanged { _ in isAutoPlaying = false })
+            .gesture(DemoTouchObserver { isAutoPlaying = false })
             .task(id: reduceMotion) {
                 guard !reduceMotion else { return }
                 while isAutoPlaying {
@@ -86060,6 +87846,27 @@ struct PagedGridLauncherDemo: View {
                     page = (page + 1) % 3
                 }
             }
+    }
+}
+
+/// Only for this demo: it sees every touch begin and lets it through to what was touched.
+private struct DemoTouchObserver: UIGestureRecognizerRepresentable {
+    let onTouch: () -> Void
+
+    func makeUIGestureRecognizer(context: Context) -> Recognizer {
+        let recognizer = Recognizer()
+        recognizer.onTouch = onTouch
+        return recognizer
+    }
+
+    final class Recognizer: UIGestureRecognizer {
+        var onTouch: () -> Void = {}
+
+        override func touchesBegan(_ touches: Set<UITouch>, with event: UIEvent) {
+            super.touchesBegan(touches, with: event)
+            onTouch()
+            state = .failed
+        }
     }
 }
 
@@ -86702,7 +88509,7 @@ struct ScrollProgressBarDemo: View {
         } action: { _, newValue in
             maxOffset = newValue
         }
-        .simultaneousGesture(DragGesture(minimumDistance: 0).onChanged { _ in isAutoPlaying = false })
+        .gesture(DemoTouchObserver { isAutoPlaying = false })
         .task(id: reduceMotion) {
             guard !reduceMotion else { return }
             await autoScroll()
@@ -86718,6 +88525,27 @@ struct ScrollProgressBarDemo: View {
             time = (time + 0.016).truncatingRemainder(dividingBy: 3)
             let fraction = time < 2.4 ? time / 2.4 : (3 - time) / 0.6
             position.scrollTo(y: maxOffset * fraction)
+        }
+    }
+}
+
+/// Only for this demo: it sees every touch begin and lets it through to what was touched.
+private struct DemoTouchObserver: UIGestureRecognizerRepresentable {
+    let onTouch: () -> Void
+
+    func makeUIGestureRecognizer(context: Context) -> Recognizer {
+        let recognizer = Recognizer()
+        recognizer.onTouch = onTouch
+        return recognizer
+    }
+
+    final class Recognizer: UIGestureRecognizer {
+        var onTouch: () -> Void = {}
+
+        override func touchesBegan(_ touches: Set<UITouch>, with event: UIEvent) {
+            super.touchesBegan(touches, with: event)
+            onTouch()
+            state = .failed
         }
     }
 }
@@ -86913,7 +88741,7 @@ struct ScrollTiltHeroDemo: View {
                 .background(Color(.systemBackground))
                 .ignoresSafeArea()
         }
-        .simultaneousGesture(DragGesture(minimumDistance: 0).onChanged { _ in isAutoPlaying = false })
+        .gesture(DemoTouchObserver { isAutoPlaying = false })
         .task(id: reduceMotion) {
             guard !reduceMotion else { return }
             await autoScroll()
@@ -87024,6 +88852,27 @@ private struct ScrollTiltHeroDemoScreen: View {
     }
 }
 
+/// Only for this demo: it sees every touch begin and lets it through to what was touched.
+private struct DemoTouchObserver: UIGestureRecognizerRepresentable {
+    let onTouch: () -> Void
+
+    func makeUIGestureRecognizer(context: Context) -> Recognizer {
+        let recognizer = Recognizer()
+        recognizer.onTouch = onTouch
+        return recognizer
+    }
+
+    final class Recognizer: UIGestureRecognizer {
+        var onTouch: () -> Void = {}
+
+        override func touchesBegan(_ touches: Set<UITouch>, with event: UIEvent) {
+            super.touchesBegan(touches, with: event)
+            onTouch()
+            state = .failed
+        }
+    }
+}
+
 #Preview {
     ScrollTiltHeroDemo()
 }
@@ -87125,7 +88974,7 @@ struct ScrollVisibilityRevealDemo: View {
         } action: { _, newValue in
             maxOffset = newValue
         }
-        .simultaneousGesture(DragGesture(minimumDistance: 0).onChanged { _ in isAutoPlaying = false })
+        .gesture(DemoTouchObserver { isAutoPlaying = false })
         .task(id: reduceMotion) {
             guard !reduceMotion else { return }
             await replay()
@@ -87158,6 +89007,27 @@ struct ScrollVisibilityRevealDemo: View {
                 cycle += 1
             }
             position.scrollTo(y: maxOffset * min(time / 3.6, 1))
+        }
+    }
+}
+
+/// Only for this demo: it sees every touch begin and lets it through to what was touched.
+private struct DemoTouchObserver: UIGestureRecognizerRepresentable {
+    let onTouch: () -> Void
+
+    func makeUIGestureRecognizer(context: Context) -> Recognizer {
+        let recognizer = Recognizer()
+        recognizer.onTouch = onTouch
+        return recognizer
+    }
+
+    final class Recognizer: UIGestureRecognizer {
+        var onTouch: () -> Void = {}
+
+        override func touchesBegan(_ touches: Set<UITouch>, with event: UIEvent) {
+            super.touchesBegan(touches, with: event)
+            onTouch()
+            state = .failed
         }
     }
 }
@@ -87419,7 +89289,7 @@ struct StickyStackedCardsDemo: View {
         } action: { _, newValue in
             maxOffset = newValue
         }
-        .simultaneousGesture(DragGesture(minimumDistance: 0).onChanged { _ in isAutoPlaying = false })
+        .gesture(DemoTouchObserver { isAutoPlaying = false })
         .task(id: reduceMotion) {
             guard !reduceMotion else { return }
             await autoScroll()
@@ -87455,6 +89325,27 @@ struct StickyStackedCardsDemo: View {
             time = (time + 0.016).truncatingRemainder(dividingBy: 5)
             let fraction = time < 4 ? time / 4 : 5 - time
             position.scrollTo(y: maxOffset * fraction)
+        }
+    }
+}
+
+/// Only for this demo: it sees every touch begin and lets it through to what was touched.
+private struct DemoTouchObserver: UIGestureRecognizerRepresentable {
+    let onTouch: () -> Void
+
+    func makeUIGestureRecognizer(context: Context) -> Recognizer {
+        let recognizer = Recognizer()
+        recognizer.onTouch = onTouch
+        return recognizer
+    }
+
+    final class Recognizer: UIGestureRecognizer {
+        var onTouch: () -> Void = {}
+
+        override func touchesBegan(_ touches: Set<UITouch>, with event: UIEvent) {
+            super.touchesBegan(touches, with: event)
+            onTouch()
+            state = .failed
         }
     }
 }
@@ -87567,7 +89458,7 @@ struct VerticalFullScreenFeedDemo: View {
 
     var body: some View {
         VerticalFullScreenFeed(items: items, selection: $selection)
-            .simultaneousGesture(DragGesture(minimumDistance: 0).onChanged { _ in isAutoPlaying = false })
+            .gesture(DemoTouchObserver { isAutoPlaying = false })
             .task(id: reduceMotion) {
                 guard !reduceMotion else { return }
                 await autoAdvance()
@@ -87602,6 +89493,27 @@ struct VerticalFullScreenFeedDemo: View {
         renderer.scale = 2
         let image = renderer.uiImage.map(Image.init(uiImage:)) ?? Image(systemName: symbol)
         return VerticalFullScreenFeedItem(id: title, image: image, title: title, subtitle: "A placeholder drawn with a gradient and a symbol.", imageLabel: imageLabel)
+    }
+}
+
+/// Only for this demo: it sees every touch begin and lets it through to what was touched.
+private struct DemoTouchObserver: UIGestureRecognizerRepresentable {
+    let onTouch: () -> Void
+
+    func makeUIGestureRecognizer(context: Context) -> Recognizer {
+        let recognizer = Recognizer()
+        recognizer.onTouch = onTouch
+        return recognizer
+    }
+
+    final class Recognizer: UIGestureRecognizer {
+        var onTouch: () -> Void = {}
+
+        override func touchesBegan(_ touches: Set<UITouch>, with event: UIEvent) {
+            super.touchesBegan(touches, with: event)
+            onTouch()
+            state = .failed
+        }
     }
 }
 
@@ -88126,7 +90038,7 @@ struct CustomDetentSheetDemo: View {
         ) {
             sheet
         }
-        .simultaneousGesture(stopAutoPlay)
+        .gesture(DemoTouchObserver { isAutoPlaying = false })
         .task { isPresented = true }
         .task(id: isPresented && !reduceMotion) {
             guard isPresented, !reduceMotion else { return }
@@ -88151,11 +90063,7 @@ struct CustomDetentSheetDemo: View {
             .padding(24)
         }
         // The sheet is its own presentation, so a touch in it does not reach the gesture behind.
-        .simultaneousGesture(stopAutoPlay)
-    }
-
-    private var stopAutoPlay: some Gesture {
-        DragGesture(minimumDistance: 0).onChanged { _ in isAutoPlaying = false }
+        .gesture(DemoTouchObserver { isAutoPlaying = false })
     }
 
     // Only the demo moves the sheet by itself, by changing the selected detent.
@@ -88176,6 +90084,27 @@ struct CustomDetentSheetDemo: View {
                 selection = expected
             }
             index = (index + 1) % order.count
+        }
+    }
+}
+
+/// Only for this demo: it sees every touch begin and lets it through to what was touched.
+private struct DemoTouchObserver: UIGestureRecognizerRepresentable {
+    let onTouch: () -> Void
+
+    func makeUIGestureRecognizer(context: Context) -> Recognizer {
+        let recognizer = Recognizer()
+        recognizer.onTouch = onTouch
+        return recognizer
+    }
+
+    final class Recognizer: UIGestureRecognizer {
+        var onTouch: () -> Void = {}
+
+        override func touchesBegan(_ touches: Set<UITouch>, with event: UIEvent) {
+            super.touchesBegan(touches, with: event)
+            onTouch()
+            state = .failed
         }
     }
 }
@@ -92806,7 +94735,7 @@ struct HandDrawnHighlightTextDemo: View {
         }
         .frame(maxWidth: .infinity, maxHeight: .infinity)
         .background(paper, ignoresSafeAreaEdges: .all)
-        .simultaneousGesture(DragGesture(minimumDistance: 0).onChanged { _ in isAutoPlaying = false })
+        .gesture(DemoTouchObserver { isAutoPlaying = false })
         .task { await play() }
     }
 
@@ -92892,6 +94821,27 @@ struct HandDrawnHighlightTextDemo: View {
             try? await Task.sleep(for: .seconds(6))
             guard !Task.isCancelled, isAutoPlaying else { return }
             await redraw()
+        }
+    }
+}
+
+/// Only for this demo: it sees every touch begin and lets it through to what was touched.
+private struct DemoTouchObserver: UIGestureRecognizerRepresentable {
+    let onTouch: () -> Void
+
+    func makeUIGestureRecognizer(context: Context) -> Recognizer {
+        let recognizer = Recognizer()
+        recognizer.onTouch = onTouch
+        return recognizer
+    }
+
+    final class Recognizer: UIGestureRecognizer {
+        var onTouch: () -> Void = {}
+
+        override func touchesBegan(_ touches: Set<UITouch>, with event: UIEvent) {
+            super.touchesBegan(touches, with: event)
+            onTouch()
+            state = .failed
         }
     }
 }
@@ -94037,7 +95987,7 @@ struct MarkdownBlocksViewDemo: View {
             .padding(.horizontal, 16)
             .padding(.bottom, 8)
         }
-        .simultaneousGesture(DragGesture(minimumDistance: 0).onChanged { _ in isAutoPlaying = false })
+        .gesture(DemoTouchObserver { isAutoPlaying = false })
         .task {
             guard !reduceMotion else { return }
             while isAutoPlaying {
@@ -94047,6 +95997,27 @@ struct MarkdownBlocksViewDemo: View {
                 guard !Task.isCancelled, isAutoPlaying else { return }
                 withAnimation(.smooth) { streamedLines = isComplete ? openingLines : streamedLines + 3 }
             }
+        }
+    }
+}
+
+/// Only for this demo: it sees every touch begin and lets it through to what was touched.
+private struct DemoTouchObserver: UIGestureRecognizerRepresentable {
+    let onTouch: () -> Void
+
+    func makeUIGestureRecognizer(context: Context) -> Recognizer {
+        let recognizer = Recognizer()
+        recognizer.onTouch = onTouch
+        return recognizer
+    }
+
+    final class Recognizer: UIGestureRecognizer {
+        var onTouch: () -> Void = {}
+
+        override func touchesBegan(_ touches: Set<UITouch>, with event: UIEvent) {
+            super.touchesBegan(touches, with: event)
+            onTouch()
+            state = .failed
         }
     }
 }
@@ -94942,7 +96913,7 @@ struct SpoilerDustTextDemo: View {
             composer
         }
         .background(Color(.systemBackground))
-        .simultaneousGesture(DragGesture(minimumDistance: 0).onChanged { _ in isAutoPlaying = false })
+        .gesture(DemoTouchObserver { isAutoPlaying = false })
         .task {
             while isAutoPlaying {
                 try? await Task.sleep(for: .seconds(firstRevealed ? 1.5 : 1.9))
@@ -95003,6 +96974,27 @@ struct SpoilerDustTextDemo: View {
         .accessibilityElement(children: .contain)
         .frame(maxWidth: 300, alignment: isMine ? .trailing : .leading)
         .frame(maxWidth: .infinity, alignment: isMine ? .trailing : .leading)
+    }
+}
+
+/// Only for this demo: it sees every touch begin and lets it through to what was touched.
+private struct DemoTouchObserver: UIGestureRecognizerRepresentable {
+    let onTouch: () -> Void
+
+    func makeUIGestureRecognizer(context: Context) -> Recognizer {
+        let recognizer = Recognizer()
+        recognizer.onTouch = onTouch
+        return recognizer
+    }
+
+    final class Recognizer: UIGestureRecognizer {
+        var onTouch: () -> Void = {}
+
+        override func touchesBegan(_ touches: Set<UITouch>, with event: UIEvent) {
+            super.touchesBegan(touches, with: event)
+            onTouch()
+            state = .failed
+        }
     }
 }
 
@@ -96231,7 +98223,7 @@ struct ToolbarSpacerGroupsDemo: View {
                 .padding(20)
             }
         }
-        .simultaneousGesture(DragGesture(minimumDistance: 0).onChanged { _ in isAutoPlaying = false })
+        .gesture(DemoTouchObserver { isAutoPlaying = false })
         .task {
             guard !reduceMotion else { return }
             while isAutoPlaying {
@@ -96287,6 +98279,27 @@ struct ToolbarSpacerGroupsDemo: View {
         }
         .padding(16)
         .background(.fill.quaternary, in: .rect(cornerRadius: 20))
+    }
+}
+
+/// Only for this demo: it sees every touch begin and lets it through to what was touched.
+private struct DemoTouchObserver: UIGestureRecognizerRepresentable {
+    let onTouch: () -> Void
+
+    func makeUIGestureRecognizer(context: Context) -> Recognizer {
+        let recognizer = Recognizer()
+        recognizer.onTouch = onTouch
+        return recognizer
+    }
+
+    final class Recognizer: UIGestureRecognizer {
+        var onTouch: () -> Void = {}
+
+        override func touchesBegan(_ touches: Set<UITouch>, with event: UIEvent) {
+            super.touchesBegan(touches, with: event)
+            onTouch()
+            state = .failed
+        }
     }
 }
 
@@ -96726,7 +98739,7 @@ struct ClockWipeTransitionDemo: View {
             .scrollBounceBehavior(.basedOnSize)
         }
         .background(Color(.systemGroupedBackground).ignoresSafeArea())
-        .simultaneousGesture(DragGesture(minimumDistance: 0).onChanged { _ in isAutoPlaying = false })
+        .gesture(DemoTouchObserver { isAutoPlaying = false })
         .task {
             while isAutoPlaying {
                 try? await Task.sleep(for: .seconds(1.3))
@@ -96819,6 +98832,27 @@ private struct ClockWipeTransitionDemoPicture: View {
         }
         .accessibilityElement(children: .ignore)
         .accessibilityLabel(isNight ? "Mountain ridge at night" : "Mountain ridge at sunrise")
+    }
+}
+
+/// Only for this demo: it sees every touch begin and lets it through to what was touched.
+private struct DemoTouchObserver: UIGestureRecognizerRepresentable {
+    let onTouch: () -> Void
+
+    func makeUIGestureRecognizer(context: Context) -> Recognizer {
+        let recognizer = Recognizer()
+        recognizer.onTouch = onTouch
+        return recognizer
+    }
+
+    final class Recognizer: UIGestureRecognizer {
+        var onTouch: () -> Void = {}
+
+        override func touchesBegan(_ touches: Set<UITouch>, with event: UIEvent) {
+            super.touchesBegan(touches, with: event)
+            onTouch()
+            state = .failed
+        }
     }
 }
 
@@ -97260,7 +99294,7 @@ struct CubePagerTransitionDemo: View {
             }
         }
         .ignoresSafeArea()
-        .simultaneousGesture(DragGesture(minimumDistance: 0).onChanged { _ in isAutoPlaying = false })
+        .gesture(DemoTouchObserver { isAutoPlaying = false })
         .task(id: reduceMotion) {
             guard !reduceMotion else { return }
             let order = [1, 2, 3, 2, 1, 0]
@@ -97300,6 +99334,27 @@ struct CubePagerTransitionDemo: View {
         .padding(.top, 80)
         .padding(.bottom, 110)
         .background(LinearGradient(colors: story.colors, startPoint: .topLeading, endPoint: .bottomTrailing))
+    }
+}
+
+/// Only for this demo: it sees every touch begin and lets it through to what was touched.
+private struct DemoTouchObserver: UIGestureRecognizerRepresentable {
+    let onTouch: () -> Void
+
+    func makeUIGestureRecognizer(context: Context) -> Recognizer {
+        let recognizer = Recognizer()
+        recognizer.onTouch = onTouch
+        return recognizer
+    }
+
+    final class Recognizer: UIGestureRecognizer {
+        var onTouch: () -> Void = {}
+
+        override func touchesBegan(_ touches: Set<UITouch>, with event: UIEvent) {
+            super.touchesBegan(touches, with: event)
+            onTouch()
+            state = .failed
+        }
     }
 }
 
@@ -98188,7 +100243,7 @@ struct LiquidSwipePagerDemo: View {
         LiquidSwipePager(pages: slides, index: $index) { slide in
             page(slide)
         }
-        .simultaneousGesture(DragGesture(minimumDistance: 0).onChanged { _ in isAutoPlaying = false })
+        .gesture(DemoTouchObserver { isAutoPlaying = false })
         .task {
             guard !reduceMotion else { return }
             while isAutoPlaying {
@@ -98269,6 +100324,27 @@ struct LiquidSwipePagerDemo: View {
             .foregroundStyle(.white)
             .padding(.horizontal, 32)
             .padding(.bottom, 12)
+        }
+    }
+}
+
+/// Only for this demo: it sees every touch begin and lets it through to what was touched.
+private struct DemoTouchObserver: UIGestureRecognizerRepresentable {
+    let onTouch: () -> Void
+
+    func makeUIGestureRecognizer(context: Context) -> Recognizer {
+        let recognizer = Recognizer()
+        recognizer.onTouch = onTouch
+        return recognizer
+    }
+
+    final class Recognizer: UIGestureRecognizer {
+        var onTouch: () -> Void = {}
+
+        override func touchesBegan(_ touches: Set<UITouch>, with event: UIEvent) {
+            super.touchesBegan(touches, with: event)
+            onTouch()
+            state = .failed
         }
     }
 }
@@ -98548,7 +100624,7 @@ struct LogoMaskRevealDemo: View {
         } content: {
             home
         }
-        .simultaneousGesture(DragGesture(minimumDistance: 0).onChanged { _ in isAutoPlaying = false })
+        .gesture(DemoTouchObserver { isAutoPlaying = false })
         .task {
             try? await Task.sleep(for: .seconds(2.4))
             guard !Task.isCancelled else { return }
@@ -98661,6 +100737,27 @@ struct LogoMaskRevealDemo: View {
         }
         .padding(16)
         .accessibilityElement(children: .combine)
+    }
+}
+
+/// Only for this demo: it sees every touch begin and lets it through to what was touched.
+private struct DemoTouchObserver: UIGestureRecognizerRepresentable {
+    let onTouch: () -> Void
+
+    func makeUIGestureRecognizer(context: Context) -> Recognizer {
+        let recognizer = Recognizer()
+        recognizer.onTouch = onTouch
+        return recognizer
+    }
+
+    final class Recognizer: UIGestureRecognizer {
+        var onTouch: () -> Void = {}
+
+        override func touchesBegan(_ touches: Set<UITouch>, with event: UIEvent) {
+            super.touchesBegan(touches, with: event)
+            onTouch()
+            state = .failed
+        }
     }
 }
 
@@ -99251,7 +101348,7 @@ struct ShatterTransitionDemo: View {
         .padding(.horizontal, 28)
         .frame(maxWidth: .infinity, maxHeight: .infinity)
         .background(Color(.systemGroupedBackground).ignoresSafeArea())
-        .simultaneousGesture(DragGesture(minimumDistance: 0).onChanged { _ in isAutoPlaying = false })
+        .gesture(DemoTouchObserver { isAutoPlaying = false })
         .task {
             while isAutoPlaying {
                 try? await Task.sleep(for: .seconds(1.3))
@@ -99315,6 +101412,27 @@ struct ShatterTransitionDemo: View {
                 .opacity(0.7)
             Text(value)
                 .font(.subheadline.weight(.semibold).monospacedDigit())
+        }
+    }
+}
+
+/// Only for this demo: it sees every touch begin and lets it through to what was touched.
+private struct DemoTouchObserver: UIGestureRecognizerRepresentable {
+    let onTouch: () -> Void
+
+    func makeUIGestureRecognizer(context: Context) -> Recognizer {
+        let recognizer = Recognizer()
+        recognizer.onTouch = onTouch
+        return recognizer
+    }
+
+    final class Recognizer: UIGestureRecognizer {
+        var onTouch: () -> Void = {}
+
+        override func touchesBegan(_ touches: Set<UITouch>, with event: UIEvent) {
+            super.touchesBegan(touches, with: event)
+            onTouch()
+            state = .failed
         }
     }
 }

@@ -250,7 +250,7 @@ struct SignaturePadDemo: View {
         }
         .padding(20)
         .frame(maxHeight: .infinity, alignment: .top)
-        .simultaneousGesture(DragGesture(minimumDistance: 0).onChanged { _ in isAutoPlaying = false })
+        .gesture(DemoTouchObserver { isAutoPlaying = false })
         .onChange(of: isAutoPlaying) {
             strokes.removeFirst(min(sampleStrokes, strokes.count))
             sampleStrokes = 0
@@ -274,6 +274,27 @@ struct SignaturePadDemo: View {
                 sampleStrokes = 0
                 try? await Task.sleep(for: .seconds(0.5))
             }
+        }
+    }
+}
+
+/// Only for this demo: it sees every touch begin and lets it through to what was touched.
+private struct DemoTouchObserver: UIGestureRecognizerRepresentable {
+    let onTouch: () -> Void
+
+    func makeUIGestureRecognizer(context: Context) -> Recognizer {
+        let recognizer = Recognizer()
+        recognizer.onTouch = onTouch
+        return recognizer
+    }
+
+    final class Recognizer: UIGestureRecognizer {
+        var onTouch: () -> Void = {}
+
+        override func touchesBegan(_ touches: Set<UITouch>, with event: UIEvent) {
+            super.touchesBegan(touches, with: event)
+            onTouch()
+            state = .failed
         }
     }
 }

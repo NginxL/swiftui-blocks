@@ -608,7 +608,7 @@ struct WeatherForecastScreenDemo: View {
 
     var body: some View {
         WeatherForecastScreen(forecast: forecast(for: skies[step]))
-            .simultaneousGesture(DragGesture(minimumDistance: 0).onChanged { _ in isAutoPlaying = false })
+            .gesture(DemoTouchObserver { isAutoPlaying = false })
             // A scroll view keeps the drag to itself, so the first scroll stops the demo too.
             .onScrollPhaseChange { _, phase in
                 if phase != .idle { isAutoPlaying = false }
@@ -663,6 +663,27 @@ struct WeatherForecastScreenDemo: View {
             hours: hours,
             days: days
         )
+    }
+}
+
+/// Only for this demo: it sees every touch begin and lets it through to what was touched.
+private struct DemoTouchObserver: UIGestureRecognizerRepresentable {
+    let onTouch: () -> Void
+
+    func makeUIGestureRecognizer(context: Context) -> Recognizer {
+        let recognizer = Recognizer()
+        recognizer.onTouch = onTouch
+        return recognizer
+    }
+
+    final class Recognizer: UIGestureRecognizer {
+        var onTouch: () -> Void = {}
+
+        override func touchesBegan(_ touches: Set<UITouch>, with event: UIEvent) {
+            super.touchesBegan(touches, with: event)
+            onTouch()
+            state = .failed
+        }
     }
 }
 

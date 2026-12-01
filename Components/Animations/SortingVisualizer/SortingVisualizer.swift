@@ -489,7 +489,7 @@ struct SortingVisualizerDemo: View {
             .padding(20)
         }
         .scrollBounceBehavior(.basedOnSize)
-        .simultaneousGesture(DragGesture(minimumDistance: 0).onChanged { _ in isAutoPlaying = false })
+        .gesture(DemoTouchObserver { isAutoPlaying = false })
         .task {
             while isAutoPlaying {
                 try? await Task.sleep(for: .seconds(1.3))
@@ -505,6 +505,27 @@ struct SortingVisualizerDemo: View {
         let all = SortingVisualizerAlgorithm.allCases
         let index = all.firstIndex(of: run.algorithm) ?? 0
         return all[(index + 1) % all.count]
+    }
+}
+
+/// Only for this demo: it sees every touch begin and lets it through to what was touched.
+private struct DemoTouchObserver: UIGestureRecognizerRepresentable {
+    let onTouch: () -> Void
+
+    func makeUIGestureRecognizer(context: Context) -> Recognizer {
+        let recognizer = Recognizer()
+        recognizer.onTouch = onTouch
+        return recognizer
+    }
+
+    final class Recognizer: UIGestureRecognizer {
+        var onTouch: () -> Void = {}
+
+        override func touchesBegan(_ touches: Set<UITouch>, with event: UIEvent) {
+            super.touchesBegan(touches, with: event)
+            onTouch()
+            state = .failed
+        }
     }
 }
 

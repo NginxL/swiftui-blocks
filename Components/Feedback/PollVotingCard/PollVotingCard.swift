@@ -280,7 +280,7 @@ struct PollVotingCardDemo: View {
             .frame(maxWidth: .infinity, minHeight: 760)
         }
         .background(Color(.systemGroupedBackground))
-        .simultaneousGesture(DragGesture(minimumDistance: 0).onChanged { _ in isAutoPlaying = false })
+        .gesture(DemoTouchObserver { isAutoPlaying = false })
         .task(id: reduceMotion) {
             guard !reduceMotion else { return }
             let steps: [Int?] = [1, 0, nil]
@@ -291,6 +291,27 @@ struct PollVotingCardDemo: View {
                 choice = steps[step % steps.count]
                 step += 1
             }
+        }
+    }
+}
+
+/// Only for this demo: it sees every touch begin and lets it through to what was touched.
+private struct DemoTouchObserver: UIGestureRecognizerRepresentable {
+    let onTouch: () -> Void
+
+    func makeUIGestureRecognizer(context: Context) -> Recognizer {
+        let recognizer = Recognizer()
+        recognizer.onTouch = onTouch
+        return recognizer
+    }
+
+    final class Recognizer: UIGestureRecognizer {
+        var onTouch: () -> Void = {}
+
+        override func touchesBegan(_ touches: Set<UITouch>, with event: UIEvent) {
+            super.touchesBegan(touches, with: event)
+            onTouch()
+            state = .failed
         }
     }
 }

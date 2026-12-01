@@ -228,7 +228,7 @@ struct QRCodeCardDemo: View {
         .scrollDismissesKeyboard(.interactively)
         .background(Color(.systemGroupedBackground))
         .animation(reduceMotion ? nil : .easeInOut(duration: 0.3), value: swatch)
-        .simultaneousGesture(DragGesture(minimumDistance: 0).onChanged { _ in isAutoPlaying = false })
+        .gesture(DemoTouchObserver { isAutoPlaying = false })
         .task {
             var step = 0
             while isAutoPlaying {
@@ -331,6 +331,27 @@ struct QRCodeCardDemo: View {
         .buttonStyle(.plain)
         .accessibilityLabel(Text(Self.swatches[index].name))
         .accessibilityAddTraits(isSelected ? .isSelected : [])
+    }
+}
+
+/// Only for this demo: it sees every touch begin and lets it through to what was touched.
+private struct DemoTouchObserver: UIGestureRecognizerRepresentable {
+    let onTouch: () -> Void
+
+    func makeUIGestureRecognizer(context: Context) -> Recognizer {
+        let recognizer = Recognizer()
+        recognizer.onTouch = onTouch
+        return recognizer
+    }
+
+    final class Recognizer: UIGestureRecognizer {
+        var onTouch: () -> Void = {}
+
+        override func touchesBegan(_ touches: Set<UITouch>, with event: UIEvent) {
+            super.touchesBegan(touches, with: event)
+            onTouch()
+            state = .failed
+        }
     }
 }
 

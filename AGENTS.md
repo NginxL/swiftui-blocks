@@ -260,20 +260,47 @@ rest are on you.
     launched with `-AppleLanguages "(es)"`.
 14. **A demo stops playing when it is touched.** A demo may move by itself, so
     it looks alive and its preview records without touches, but never against
-    the person trying it. Every demo that does uses the same piece:
+    the person trying it. The first touch anywhere stops it for good, and
+    still does what it touched. Every demo that does uses the same piece: a
+    gesture recognizer that sees each touch begin and lets it through. A
+    `DragGesture(minimumDistance: 0)` on the root does not let it through.
+    Under it, a segmented `Picker`, a toolbar button with an icon and, on
+    iOS 18, a `Slider` ignore the touch.
 
     ```swift
     /// Only for this demo: it plays by itself until someone touches it.
     @State private var isAutoPlaying = true
 
-    // on the root of the demo, and inside a sheet it presents
-    .simultaneousGesture(DragGesture(minimumDistance: 0).onChanged { _ in isAutoPlaying = false })
+    // on the root of the demo, outside its NavigationStack, and on the root of a sheet it presents
+    .gesture(DemoTouchObserver { isAutoPlaying = false })
 
     // in the task that plays it
     while isAutoPlaying {
         try? await Task.sleep(for: .seconds(1.3))
         guard !Task.isCancelled, isAutoPlaying else { return }
         // the next step
+    }
+
+    // last in the demo section, just before the #Preview
+    /// Only for this demo: it sees every touch begin and lets it through to what was touched.
+    private struct DemoTouchObserver: UIGestureRecognizerRepresentable {
+        let onTouch: () -> Void
+
+        func makeUIGestureRecognizer(context: Context) -> Recognizer {
+            let recognizer = Recognizer()
+            recognizer.onTouch = onTouch
+            return recognizer
+        }
+
+        final class Recognizer: UIGestureRecognizer {
+            var onTouch: () -> Void = {}
+
+            override func touchesBegan(_ touches: Set<UITouch>, with event: UIEvent) {
+                super.touchesBegan(touches, with: event)
+                onTouch()
+                state = .failed
+            }
+        }
     }
     ```
 
