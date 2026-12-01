@@ -1,0 +1,49 @@
+{
+  "id": "sortable-data-table",
+  "name": "SortableDataTable",
+  "title": "Sortable Data Table",
+  "category": "Lists",
+  "summary": "A data table for a phone whose headers sort the rows up or down, with striped rows, a pinned header and a pinned first column while the rest scrolls sideways.",
+  "keywords": {
+    "en": [
+      "data table",
+      "sortable table",
+      "sort by column",
+      "spreadsheet",
+      "grid",
+      "frozen column",
+      "sticky header",
+      "zebra stripes"
+    ],
+    "es": [
+      "tabla de datos",
+      "tabla ordenable",
+      "ordenar por columna",
+      "hoja de cálculo",
+      "cuadrícula",
+      "columna fija",
+      "cabecera fija",
+      "filas alternas"
+    ]
+  },
+  "difficulty": "intermediate",
+  "minIOS": "18.0",
+  "apis": [
+    "LazyVStack",
+    "pinnedViews",
+    "ScrollView",
+    "visualEffect",
+    "FormatStyle"
+  ],
+  "origin": {
+    "kind": "original"
+  },
+  "previewSteps": [
+    "tap -x 320 -y 138",
+    "sleep 0.6",
+    "swipe --start-x 330 --start-y 500 --end-x 90 --end-y 500 --duration 1.0 --delta 3",
+    "sleep 0.1",
+    "tap -x 354 -y 138",
+    "sleep 1.1"
+  ]
+}

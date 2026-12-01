@@ -1,0 +1,15 @@
+{
+  "id": "multi-step-loader",
+  "name": "MultiStepLoader",
+  "title": "Multi Step Loader",
+  "category": "Loaders",
+  "summary": "A vertical list of named steps that checks each one off with a drawn checkmark while a spinner marks the current one, advancing by itself or through a binding.",
+  "keywords": {
+    "en": ["multi step loader", "progress steps", "checklist", "loading steps", "stepper", "order progress", "spinner", "checkmark"],
+    "es": ["cargador por pasos", "pasos de progreso", "lista de comprobación", "pasos de carga", "progreso del pedido", "indicador de actividad", "marca de verificación"]
+  },
+  "difficulty": "beginner",
+  "minIOS": "18.0",
+  "apis": ["ScrollPosition", "onGeometryChange", "ProgressView", "AccessibilityNotification", "Shape"],
+  "origin": { "kind": "inspired", "credit": "Aceternity UI Multi Step Loader", "url": "https://ui.aceternity.com/components/multi-step-loader" }
+}

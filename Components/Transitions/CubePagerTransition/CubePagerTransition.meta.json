@@ -1,0 +1,15 @@
+{
+  "id": "cube-pager-transition",
+  "name": "CubePagerTransition",
+  "title": "Cube Pager Transition",
+  "category": "Transitions",
+  "summary": "A horizontal pager whose pages turn like the faces of a cube, following the finger and settling on the nearest page.",
+  "keywords": {
+    "en": ["cube", "pager", "3d transition", "stories", "paging scroll view", "rotation", "perspective", "swipe pages"],
+    "es": ["cubo", "paginador", "transición 3d", "historias", "scroll paginado", "rotación", "perspectiva", "deslizar páginas"]
+  },
+  "difficulty": "intermediate",
+  "minIOS": "18.0",
+  "apis": ["ScrollView", "scrollTargetBehavior", "scrollPosition", "onScrollPhaseChange", "visualEffect", "rotation3DEffect", "Group(subviews:)"],
+  "origin": { "kind": "original" }
+}

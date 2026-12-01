@@ -1,0 +1,41 @@
+{
+  "id": "neumorphic-controls",
+  "name": "NeumorphicControls",
+  "title": "Neumorphic Controls",
+  "category": "Controls",
+  "summary": "Soft UI controls on a matching background: a button style, a toggle style and a round icon button, drawn with light and dark shadows that follow the color scheme.",
+  "keywords": {
+    "en": [
+      "neumorphism",
+      "neumorphic",
+      "soft ui",
+      "button style",
+      "toggle style",
+      "inner shadow",
+      "smart home",
+      "icon button"
+    ],
+    "es": [
+      "neumorfismo",
+      "neumórfico",
+      "interfaz suave",
+      "estilo de botón",
+      "estilo de interruptor",
+      "sombra interior",
+      "casa inteligente",
+      "botón de icono"
+    ]
+  },
+  "difficulty": "beginner",
+  "minIOS": "18.0",
+  "apis": [
+    "ButtonStyle",
+    "ToggleStyle",
+    "ShadowStyle",
+    "colorSchemeContrast",
+    "Color.Resolved"
+  ],
+  "origin": {
+    "kind": "original"
+  }
+}

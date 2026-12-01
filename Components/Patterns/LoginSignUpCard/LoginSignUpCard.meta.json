@@ -1,0 +1,51 @@
+{
+  "id": "login-sign-up-card",
+  "name": "LoginSignUpCard",
+  "title": "Login Sign Up Card",
+  "category": "Patterns",
+  "summary": "One card that switches between logging in and signing up, with autofill, a show-password eye, inline validation after the first attempt and a submit button that waits for an async closure.",
+  "keywords": {
+    "en": [
+      "login",
+      "sign up",
+      "sign in",
+      "authentication",
+      "register",
+      "password",
+      "email",
+      "form validation",
+      "onboarding"
+    ],
+    "es": [
+      "inicio de sesión",
+      "registro",
+      "iniciar sesión",
+      "autenticación",
+      "contraseña",
+      "correo electrónico",
+      "validación de formulario",
+      "crear cuenta"
+    ]
+  },
+  "difficulty": "beginner",
+  "minIOS": "18.0",
+  "apis": [
+    "SecureField",
+    "FocusState",
+    "textContentType",
+    "submitLabel",
+    "AccessibilityNotification"
+  ],
+  "origin": {
+    "kind": "original"
+  },
+  "previewSteps": [
+    "sleep 0.5",
+    "tap -x 279 -y 403",
+    "sleep 1.1",
+    "tap -x 201 -y 642",
+    "sleep 1.6",
+    "tap -x 123 -y 301",
+    "sleep 1.0"
+  ]
+}

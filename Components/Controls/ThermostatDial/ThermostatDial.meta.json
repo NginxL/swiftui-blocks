@@ -1,0 +1,15 @@
+{
+  "id": "thermostat-dial",
+  "name": "ThermostatDial",
+  "title": "Thermostat Dial",
+  "category": "Controls",
+  "summary": "A thermostat dial with a blue-to-orange arc, a draggable thumb in half-degree steps, plus and minus buttons, the room temperature and a heating or cooling glow.",
+  "keywords": {
+    "en": ["thermostat", "temperature dial", "smart home", "heating", "cooling", "climate control", "circular slider", "hvac"],
+    "es": ["termostato", "dial de temperatura", "casa inteligente", "calefacción", "refrigeración", "climatización", "control circular", "temperatura"]
+  },
+  "difficulty": "intermediate",
+  "minIOS": "18.0",
+  "apis": ["DragGesture", "AngularGradient", "Measurement", "phaseAnimator", "accessibilityAdjustableAction"],
+  "origin": { "kind": "original" }
+}

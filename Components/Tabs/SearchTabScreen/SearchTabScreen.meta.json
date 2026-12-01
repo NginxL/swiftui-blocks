@@ -1,0 +1,24 @@
+{
+  "id": "search-tab-screen",
+  "name": "SearchTabScreen",
+  "title": "Search Tab Screen",
+  "category": "Tabs",
+  "summary": "A tab view with a search tab set apart by the system that filters a list ignoring case and accents, and remembers recent searches.",
+  "keywords": {
+    "en": ["search tab", "tab bar", "search", "recent searches", "filter list", "searchable", "liquid glass", "tabs"],
+    "es": ["pestaña de búsqueda", "barra de pestañas", "búsqueda", "búsquedas recientes", "filtrar lista", "buscador", "cristal líquido", "pestañas"]
+  },
+  "difficulty": "beginner",
+  "minIOS": "26.0",
+  "apis": ["TabView", "Tab", "TabRole", "searchable", "tabViewSearchActivation", "NavigationStack", "ContentUnavailableView"],
+  "origin": { "kind": "original" },
+  "previewSteps": [
+    "sleep 0.5",
+    "tap -x 349 -y 821",
+    "sleep 0.9",
+    "type 'cafe'",
+    "sleep 1.1",
+    "tap -x 199 -y 135",
+    "sleep 1.3"
+  ]
+}

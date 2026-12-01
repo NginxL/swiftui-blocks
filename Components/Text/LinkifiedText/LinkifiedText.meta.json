@@ -1,0 +1,50 @@
+{
+  "id": "linkified-text",
+  "name": "LinkifiedText",
+  "title": "Linkified Text",
+  "category": "Text",
+  "summary": "Text that finds its mentions, hashtags and web addresses, colors them and reports each tap to a closure instead of opening the browser.",
+  "keywords": {
+    "en": [
+      "mentions",
+      "hashtags",
+      "links",
+      "detect urls",
+      "tappable text",
+      "attributed string",
+      "social feed",
+      "open url"
+    ],
+    "es": [
+      "menciones",
+      "hashtags",
+      "enlaces",
+      "detectar direcciones",
+      "texto pulsable",
+      "texto con atributos",
+      "feed social",
+      "abrir enlace"
+    ]
+  },
+  "difficulty": "beginner",
+  "minIOS": "18.0",
+  "apis": [
+    "AttributedString",
+    "OpenURLAction",
+    "EnvironmentValues.openURL"
+  ],
+  "origin": {
+    "kind": "original"
+  },
+  "previewSteps": [
+    "sleep 0.3",
+    "tap -x 116 -y 439",
+    "sleep 0.9",
+    "tap -x 213 -y 559",
+    "sleep 0.9",
+    "tap -x 167 -y 459",
+    "sleep 0.9",
+    "tap -x 103 -y 299",
+    "sleep 0.9"
+  ]
+}

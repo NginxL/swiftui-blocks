@@ -1,0 +1,20 @@
+{
+  "id": "liquid-pull-to-refresh",
+  "name": "LiquidPullToRefresh",
+  "title": "Liquid Pull To Refresh",
+  "category": "Scrolling",
+  "summary": "A pull to refresh whose liquid drop stretches from the top edge, snaps off past a threshold, spins as a ring while the refresh runs and melts back up.",
+  "keywords": {
+    "en": ["pull to refresh", "liquid", "drop", "blob", "refresh", "gooey", "spinner", "scroll", "reload"],
+    "es": ["deslizar para actualizar", "líquido", "gota", "actualizar", "recargar", "indicador de carga", "desplazamiento", "tirar para refrescar"]
+  },
+  "difficulty": "advanced",
+  "minIOS": "18.0",
+  "apis": ["Shape", "animatableData", "onScrollGeometryChange", "onScrollPhaseChange", "TimelineView", "sensoryFeedback"],
+  "origin": { "kind": "original" },
+  "previewSteps": [
+    "sleep 0.5",
+    "swipe --start-x 201 --start-y 260 --end-x 201 --end-y 680 --duration 1.6 --delta 3",
+    "sleep 2.6"
+  ]
+}

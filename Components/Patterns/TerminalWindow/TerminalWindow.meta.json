@@ -1,0 +1,45 @@
+{
+  "id": "terminal-window",
+  "name": "TerminalWindow",
+  "title": "Terminal Window",
+  "category": "Patterns",
+  "summary": "A terminal window that plays a script, typing each command after a blinking cursor and printing its output, with checkmarks, auto scroll, looping and tap to replay.",
+  "keywords": {
+    "en": [
+      "terminal",
+      "command line",
+      "console",
+      "typing animation",
+      "cli",
+      "code demo",
+      "landing page",
+      "shell"
+    ],
+    "es": [
+      "terminal",
+      "línea de comandos",
+      "consola",
+      "animación de escritura",
+      "cli",
+      "demo de código",
+      "página de inicio",
+      "shell"
+    ]
+  },
+  "difficulty": "beginner",
+  "minIOS": "18.0",
+  "apis": [
+    "TimelineView",
+    "AttributedString",
+    "ScrollPosition",
+    "AccessibilityNotification"
+  ],
+  "origin": {
+    "kind": "inspired",
+    "credit": "Magic UI Terminal",
+    "url": "https://magicui.design/docs/components/terminal"
+  },
+  "previewSteps": [
+    "sleep 4.9"
+  ]
+}

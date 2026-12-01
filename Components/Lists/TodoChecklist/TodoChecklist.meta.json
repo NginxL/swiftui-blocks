@@ -1,0 +1,42 @@
+{
+  "id": "todo-checklist",
+  "name": "TodoChecklist",
+  "title": "Todo Checklist",
+  "category": "Lists",
+  "summary": "A to-do checklist that strikes a task through, moves it to a collapsible Completed section and tracks progress with a slim bar.",
+  "keywords": {
+    "en": [
+      "todo",
+      "to-do list",
+      "checklist",
+      "checkbox",
+      "strikethrough",
+      "tasks",
+      "progress",
+      "completed",
+      "shopping list"
+    ],
+    "es": [
+      "lista de tareas",
+      "checklist",
+      "casilla",
+      "tachado",
+      "tareas",
+      "progreso",
+      "completadas",
+      "lista de la compra"
+    ]
+  },
+  "difficulty": "beginner",
+  "minIOS": "18.0",
+  "apis": [
+    "List",
+    "swipeActions",
+    "TextField",
+    "ProgressView",
+    "strikethrough"
+  ],
+  "origin": {
+    "kind": "original"
+  }
+}

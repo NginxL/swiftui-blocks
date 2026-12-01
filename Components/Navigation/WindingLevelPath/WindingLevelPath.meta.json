@@ -1,0 +1,15 @@
+{
+  "id": "winding-level-path",
+  "name": "WindingLevelPath",
+  "title": "Winding Level Path",
+  "category": "Navigation",
+  "summary": "A level map that scrolls up a path winding from side to side, with finished, current and locked levels grouped in units.",
+  "keywords": {
+    "en": ["level map", "level select", "learning path", "game map", "progress path", "course map", "units", "gamification"],
+    "es": ["mapa de niveles", "selector de niveles", "ruta de aprendizaje", "mapa de juego", "camino de progreso", "mapa del curso", "unidades", "gamificación"]
+  },
+  "difficulty": "advanced",
+  "minIOS": "18.0",
+  "apis": ["ScrollPosition", "onGeometryChange", "phaseAnimator", "keyframeAnimator", "Shape"],
+  "origin": { "kind": "original" }
+}

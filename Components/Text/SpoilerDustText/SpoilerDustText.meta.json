@@ -1,0 +1,41 @@
+{
+  "id": "spoiler-dust-text",
+  "name": "SpoilerDustText",
+  "title": "Spoiler Dust Text",
+  "category": "Text",
+  "summary": "Text hidden as a spoiler under drifting, twinkling dust that follows each wrapped line and scatters away from the finger to reveal it.",
+  "keywords": {
+    "en": [
+      "spoiler",
+      "hidden text",
+      "dust",
+      "particles",
+      "reveal text",
+      "chat",
+      "blur spoiler",
+      "tap to reveal"
+    ],
+    "es": [
+      "spoiler",
+      "texto oculto",
+      "polvo",
+      "partículas",
+      "revelar texto",
+      "chat",
+      "destripe",
+      "tocar para revelar"
+    ]
+  },
+  "difficulty": "advanced",
+  "minIOS": "18.0",
+  "apis": [
+    "Canvas",
+    "TimelineView",
+    "Text.LayoutKey",
+    "overlayPreferenceValue",
+    "Animatable"
+  ],
+  "origin": {
+    "kind": "original"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "pendulum-wave",
+  "name": "PendulumWave",
+  "title": "Pendulum Wave",
+  "category": "Animations",
+  "summary": "A row of pendulums of increasing length that drift in and out of step, drawing travelling waves before lining up again after a full cycle.",
+  "keywords": {
+    "en": ["pendulum", "wave", "physics", "oscillation", "harmonic", "swing", "hypnotic", "animated"],
+    "es": ["péndulo", "onda", "física", "oscilación", "armónico", "balanceo", "hipnótico", "animado"]
+  },
+  "difficulty": "intermediate",
+  "minIOS": "18.0",
+  "apis": ["Canvas", "TimelineView", "GraphicsContext"],
+  "origin": { "kind": "original" }
+}

@@ -1,0 +1,52 @@
+{
+  "id": "prompt-composer-bar",
+  "name": "PromptComposerBar",
+  "title": "Prompt Composer Bar",
+  "category": "Chat",
+  "summary": "The composer of an assistant chat, with attachment chips, a mode menu and a button that turns from a microphone into send and then stop while the answer streams.",
+  "keywords": {
+    "en": [
+      "prompt",
+      "composer",
+      "assistant chat",
+      "ai chat",
+      "attachments",
+      "send button",
+      "stop generating",
+      "microphone",
+      "mode picker"
+    ],
+    "es": [
+      "prompt",
+      "compositor",
+      "chat de asistente",
+      "chat con ia",
+      "adjuntos",
+      "botón de enviar",
+      "detener respuesta",
+      "micrófono",
+      "selector de modo"
+    ]
+  },
+  "difficulty": "intermediate",
+  "minIOS": "18.0",
+  "apis": [
+    "TextField",
+    "Menu",
+    "Picker",
+    "symbolEffect",
+    "Task"
+  ],
+  "origin": {
+    "kind": "original"
+  },
+  "previewSteps": [
+    "tap --label 'Ask anything'",
+    "type 'by the sea'",
+    "tap --label Send",
+    "sleep 1.8",
+    "tap --label 'Stop answer'",
+    "sleep 0.2",
+    "tap --label Dictate"
+  ]
+}

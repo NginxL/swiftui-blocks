@@ -1,0 +1,43 @@
+{
+  "id": "glass-morph-transition",
+  "name": "GlassMorphTransition",
+  "title": "Glass Morph Transition",
+  "category": "Glass",
+  "summary": "A row of Liquid Glass tools that merges into one capsule and splits apart, with a matched geometry, materialize or identity transition to compare.",
+  "keywords": {
+    "en": [
+      "liquid glass",
+      "glass",
+      "glass effect transition",
+      "morph",
+      "merge",
+      "split",
+      "toolbar",
+      "matched geometry"
+    ],
+    "es": [
+      "cristal líquido",
+      "cristal",
+      "transición",
+      "transformación",
+      "fusionar",
+      "dividir",
+      "barra de herramientas",
+      "materializar"
+    ]
+  },
+  "difficulty": "intermediate",
+  "minIOS": "26.0",
+  "apis": [
+    "glassEffectTransition",
+    "GlassEffectContainer",
+    "glassEffectID",
+    "glassEffect"
+  ],
+  "origin": {
+    "kind": "original"
+  },
+  "previewSteps": [
+    "sleep 6.2"
+  ]
+}

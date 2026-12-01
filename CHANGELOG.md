@@ -7,6 +7,431 @@ on `main`.
 
 ## Unreleased
 
+### Added
+
+- Treemap Chart, a treemap whose tiles are sized by their values with the
+  squarified algorithm: a tap selects a tile into a caption with its value and
+  share, and the tiles glide to their new places when the data changes.
+- Copy Feedback Button, a button that copies a text to the pasteboard and
+  confirms it: its symbol becomes a checkmark and its title Copied for a
+  moment, with a haptic and an announcement for VoiceOver.
+- Plasma Shader Background, a full-screen plasma that flows slowly in three
+  colors you choose, drawn by a Metal shader, with its speed and the scale of
+  its shapes as parameters. It comes with a `.metal` file to copy.
+- Inline Banner Alert, a banner in four tones that sits in the layout with an
+  optional action and close button. Dismissing it, by hand or after a duration,
+  collapses it and moves the content up.
+- Streak Calendar, a month grid for habits where completed days in a row join
+  into a rounded band, with the current and longest streaks. Tap a day to
+  toggle it; future days are dimmed, and it follows the calendar of the
+  environment and right-to-left.
+- Glass Morph Transition, a row of Liquid Glass tools that merges into one
+  capsule and splits into circles, with the glass transition of your choice:
+  matched geometry, materialize or identity. Its demo switches between the
+  three to compare them.
+- Loading State Container, a view that shows a shimmering placeholder, the
+  loaded content, an empty state or a failure with Retry from one phase,
+  crossfading between them. It can also run an async load for you, turning an
+  empty collection into the empty state and a thrown error into the failure.
+- Split Action Button, a button with a main action and a chevron that opens a
+  menu of alternatives. A choice from the menu either runs or becomes the new
+  main action, and the button comes filled, tinted or bordered.
+- Countdown Resend Button, a Resend Code button for verification screens that
+  locks itself after each send and counts down to when it works again, with
+  waits that grow with every attempt.
+- Depth Push Button Style, a button style with physical depth: the face sits on
+  a darker edge of its color and presses down onto it like a key. It follows
+  the tint or takes a color, picks a readable label color, and stays flat and
+  dimmed when disabled.
+- Analog Clock Face, a live analog clock for any time zone with a sweeping
+  second hand and minimal, railway and dark faces. It ticks instead of sweeping
+  with Reduce Motion and reads the time to VoiceOver.
+- Meteor Shower Background, a dark sky crossed by meteors with fading tails
+  that fall at an angle forever. Count, angle, color, speed range and seed are
+  yours to set, and Reduce Motion shows a still sky.
+- Glassmorphism Card, a frosted glass container with a gradient border, a soft
+  inner highlight and a shadow, for iOS 18 without Liquid Glass. It takes any
+  content, a corner radius, a material and an optional tint, and turns opaque
+  with Reduce Transparency.
+- Range Bar Chart, a health-style chart of daily ranges with a capsule from low
+  to high, an average marker and a callout for the day you tap or drag to.
+- Storage Usage Bar, a rounded bar split into colored categories with the free
+  space left empty and a legend of sizes. Its segments grow in one after
+  another, and tapping one highlights it with its share.
+- Alert Dialog Card, a custom alert presented with a binding: a dimmed backdrop
+  and a card with a symbol, a title, a message and one or two buttons, one of
+  them destructive. It springs in, fades out, stacks its buttons with large
+  text and keeps VoiceOver inside.
+- Rating Breakdown Summary, a store-style review summary with the average in
+  half stars and five bars that fill in sequence. A tap on a bar filters by
+  that rating through a binding.
+- Poll Voting Card, a poll whose results stay hidden until you vote, then grow
+  in as bars with rolling percentages, a checkmark on your choice and the
+  leader in bold. The vote can be changed or taken back.
+- QR Code Card, a card that turns any text into a crisp QR code in the color
+  you choose, with a quiet zone and an optional symbol badge at the center. It
+  shows a placeholder when the text is empty or too long to encode.
+- Username Availability Field, a lowercase username field that checks the local
+  rules and then availability after a pause in typing, with a spinner, a
+  checkmark or the reason a name cannot be used.
+- Todo Checklist, a to-do list whose checked tasks are struck through from the
+  leading edge and then move to a collapsible Completed section. It has a field
+  to add tasks, swipe to delete, and a slim progress bar with a count.
+- Multi Step Loader, a list of named steps that checks each one off with a
+  drawn checkmark while a spinner marks the current one. It advances by itself
+  or through a binding and keeps the current step in view when the list is
+  long.
+- Settings Screen Grouped, a settings screen like the system one, with a
+  profile row and grouped rows that hold switches, values that push a detail,
+  pickers, buttons and a destructive action. A search field filters the rows by
+  title, ignoring case and accents.
+- Login Sign Up Card, a card that switches between logging in and signing up
+  and grows to show the name and the password confirmation. Its fields autofill
+  and reveal the password, validate inline after the first attempt and move on
+  with Return, and its button waits for your async check and shows why it
+  failed.
+- Vertical Fill Slider, a tall rounded control center style slider that fills
+  from the bottom as you drag it from anywhere on it. Its symbol follows the
+  level and changes color as the fill passes under it, and it stretches a
+  little past either end.
+- Credit Card Form, a payment card form with a live card preview: the number
+  groups itself as it is typed and is checked with Luhn, the expiry is checked
+  against the current month, and the card turns over while the security code is
+  entered.
+- Pendulum Wave, a row of pendulums of increasing length that drift in and out
+  of step, drawing travelling waves and splits before they line up again after
+  each cycle. Tap to restart, and with Reduce Motion it shows one still wave.
+- Sorting Visualizer, bars that bubble, insertion, selection or quick sort put
+  in order one step at a time, with the compared pair highlighted, sliding
+  swaps, and controls to play, step, shuffle and change the speed.
+- Interactive Dot Grid Background, a grid of dots that parts around the finger
+  like a lens, glows in an accent color and springs back on release. A tap
+  sends a ripple across it, and at rest a slow wave of light keeps it alive.
+- Year Overview Calendar, a year at a glance in twelve small month grids, with
+  today circled and dots on marked days. Tapping a month zooms it into a full
+  month view and back, following the calendar of the environment.
+- Tear Off Ticket Card, a notched ticket with a dotted perforation and a
+  barcode stub you drag to tear off. The stub leans, falls away and stamps the
+  ticket as used through a binding, with a Use ticket action for VoiceOver.
+- Folder Open Card, a folder drawn in code whose flap tilts open as the papers
+  inside rise and fan out. Tapping a paper brings it forward, and the folder
+  reads to VoiceOver as a button with its state.
+- Sleep Stages Chart, a hypnogram of one night with a block per stretch of
+  Awake, REM, Core and Deep sleep joined by thin lines. Drag across it to read
+  a stage with its times, and read the total of each stage in the legend below.
+- Funnel Chart, a conversion funnel whose stages narrow in proportion to their
+  values and show their count, their share of the first stage and the drop from
+  the one before. Tapping a stage highlights it, and the stages reshape
+  smoothly when the data changes.
+- Waterfall Chart, a bridge chart from a starting total to a closing one, with
+  floating green and red bars for each change, connector lines, signed labels
+  and the running total of the bar you tap.
+- Prompt Composer Bar, the composer of an assistant chat with removable
+  attachment chips, a mode menu and a button that turns from a microphone into
+  send and then stop while the answer streams.
+- Feature Comparison Table, a paywall table that compares plans feature by
+  feature, with a pinned header, a highlight that slides to the chosen plan and
+  a price and button for each plan.
+- Product Variant Picker, color dots and size chips for a product page. Sizes
+  that are out of stock for the chosen color are struck through and cannot be
+  picked, and a line shows the selection and how many are left.
+- Rotary Knob, a round control turned by dragging around it, with tick marks,
+  an arc for the value, optional detents with a haptic tick and a readout, in a
+  flat or raised style.
+- Neumorphic Controls, a soft button style, toggle style and round icon button
+  pressed out of a matching background with light and dark shadows that follow
+  the color scheme. Pressed and on also take the tint, and Increase Contrast
+  adds borders.
+- Pixel Art Canvas, a pixel art editor with a palette, an eraser, a paint
+  bucket, undo, clear and a live thumbnail. Its grid is a Codable value of
+  color indices, ready to save.
+- Animated Beam Connector, curved lines that join any views by id with a bright
+  pulse of gradient travelling along each one, for diagrams of services
+  connected to a hub. Each connection has its own delay, direction and bend,
+  and the lines stay still under Reduce Motion.
+- Streak Flame Counter, a daily streak counter with a flame drawn in code that
+  sways, swells and throws sparks when the count goes up, pales and flickers
+  when the streak is at risk and turns grey when it is lost, over a row of the
+  last seven days. Its logic works out the state, the count and the week from
+  the days completed.
+- Photo Collage Grid, a message-style collage that lays out any views as photo
+  tiles in a mosaic chosen by their count and shows a plus-N label for the ones
+  it leaves out. It reports the tapped tile and reads each tile's position to
+  VoiceOver.
+- Week Schedule Grid, a week of a calendar with seven day columns and hour
+  rows, where events sit by their times, overlapping ones side by side, and a
+  line marks the current time. It follows the calendar and the locale for the
+  first weekday and the hour format, and reports the tapped event.
+- Node Connector Canvas, a small node editor where you drag nodes on a dotted
+  grid and draw bezier wires from an output to an input. It refuses cycles and
+  repeated wires, and its graph is a plain value with positions and a set of
+  connections.
+- Voice Message Recorder, a chat composer microphone that records while held.
+  Slide toward the leading side to drop the recording in a bin, slide up to
+  lock it hands-free with stop, delete and send, or let go to send it as a
+  waveform message.
+- Dither Shader Effect, a view modifier that draws any view through an ordered
+  Bayer dither in a Metal shader, as one-bit pairs like black and white or
+  amber terminal, or a few levels per channel. It has chunky dots, an amount
+  that animates in and out, and an optional slow shimmer that stands still
+  under Reduce Motion.
+- Realtime Line Chart, a live line chart for streaming values like heart rate
+  or processor load. It slides smoothly between samples, marks the newest value
+  with a pulsing dot and a readout, rescales to the visible window and can be
+  paused.
+- Sun Arc Tracker, a sunrise to sunset arc with a glowing sun at the current
+  time, the daylight left and the length of the day. Drag along the arc to
+  explore the day; below the horizon the sun carries on through the night.
+- Delivery Tracker Card, an order tracking card whose line of stages fills as
+  the order advances, with a vehicle riding to the current stage and an arrival
+  time that counts down. It turns vertical with large text and reads as one
+  summary in VoiceOver.
+- Seat Selection Map, a cinema seat map with a curved screen, aisles and row
+  letters, where taken seats are crossed out, chosen seats bounce up to a
+  limit, and a bar lists them with their total.
+- Histogram Range Slider, a two-thumb range slider over a histogram of how many
+  items fall at each value, like a shop's price filter. The bars in range take
+  the tint, a caption counts the results, and the track takes taps as well as
+  drags.
+- Thermostat Dial, a round thermostat with a blue-to-orange arc, a thumb you
+  drag in half-degree steps and plus and minus buttons. It shows the room
+  temperature and whether it is heating or cooling, in the locale's unit.
+- Icon Cloud Sphere, a cloud of symbols on a slowly turning 3D sphere drawn
+  with perspective in one Canvas. Drag it in any direction and it coasts; tap a
+  symbol and the sphere turns it to the front.
+- Achievement Badge Unlock, a scalloped medal on a ribbon that flips from grey
+  to color when an achievement unlocks, with a sweep of shine and a burst of
+  sparks. It shows a ring of progress on the way there, announces the unlock to
+  VoiceOver and crossfades under Reduce Motion.
+- Transformable Sticker Board, a board of stickers you drag with one finger and
+  pinch and twist with two, with a dashed selection frame whose handles delete
+  a sticker or resize and rotate it with a single finger, and a tray that adds
+  more. Stickers are any view, and VoiceOver can resize, rotate, raise and
+  delete them.
+- Thumbnail Strip Gallery, a paged picture gallery with a strip of thumbnails
+  under it. Swiping slides a ring along the strip and keeps it centered,
+  tapping a thumbnail jumps to its picture, and a counter reads "3 of 8".
+- Amount Entry Keypad, a money entry with a large currency amount that shrinks
+  as it grows, a springy keypad that follows the locale's separator and the
+  decimals of the currency, quick-add chips, and a maximum that shakes away
+  extra digits. Holding delete clears it, and VoiceOver reads the amount as
+  currency after each key.
+- Sortable Data Table, a phone data table whose headers sort the rows up or
+  down with an arrow, keeping missing values last. The header and the first
+  column stay pinned while the rows scroll down and the other columns scroll
+  sideways.
+- Magnifier Loupe Shader, a round magnifying glass that floats above the finger
+  and enlarges whatever is under it, with a lens bulge, a glass rim and a soft
+  shadow, drawn by a Metal shader.
+- Corner Peel Reveal, a card whose corner peels back like a sticker as you drag
+  it, with a shaded paper curl and a shadow, to reveal what lies beneath. It
+  peels off past a threshold, springs back before it, and fades instead with
+  Reduce Motion.
+- Camera Zoom Dial, a camera zoom control whose lens buttons jump to a factor
+  and whose curved dial opens on drag, turning on a logarithmic scale with a
+  snap and a haptic at each lens.
+- Winding Level Path, a level map that scrolls up a path winding from side to
+  side, with finished, current and locked levels grouped in units. The current
+  level bounces under a Start bubble, locked ones shake, and a floating button
+  brings the current level back.
+- CRT Screen Shader, a view modifier that turns any view into an old tube
+  screen with curved glass, scanlines, an RGB grille, dark corners and a faint
+  flicker, switched on and off with a power-on sweep, drawn by a Metal shader.
+- Pattern Lock Grid, a three by three grid of dots joined with a drag to
+  unlock. The line follows the finger, fills in skipped dots, turns green on
+  the right pattern and red with a shake on a wrong one, and VoiceOver can
+  enter it dot by dot.
+- Honeycomb Layout, a custom layout that packs any views as rounded hexagons in
+  interlocking rows, with an optional focus that grows the cells near the
+  middle of a scroll view, like a launcher of bubbles.
+- Justified Photo Grid, a custom layout that fills each row with photos of one
+  height, keeping every aspect ratio and scaling the row to span the width,
+  like the grid of a photo library. Panoramas get a row of their own, and the
+  last row keeps its height instead of stretching.
+- TOTP Code Row, an authenticator row that computes a real time-based one-time
+  code from a secret with CryptoKit. A ring empties over the thirty seconds the
+  code lasts, turns red and pulses at the end, and a tap copies the code.
+- Image Resolve Loader, a placeholder for a picture being generated or loaded
+  that resolves from a coarse, blurred mosaic in its own colors into the sharp
+  content, with a shimmer, a progress label and a short glow.
+- Hourglass Loader, an hourglass drawn in code whose sand drains into a growing
+  mound and turns over with a spring. It can also show real progress, and
+  VoiceOver reads it as a progress indicator.
+- Map Cards Carousel, a map with a snapping carousel of place cards that stays
+  in sync both ways: swiping to a card flies the camera to its enlarged marker,
+  and tapping a marker scrolls to its card.
+- Chaptered Seek Bar, a video seek bar split into chapter segments. While
+  scrubbing, the chapter under the thumb grows and a bubble shows its title and
+  time; releasing seeks.
+- Now Playing Bars, a small equalizer mark for the track that is playing. Its
+  bars bounce out of step, settle when paused, follow the font like a symbol
+  and take the tint.
+- Background Extension Hero, a detail screen whose artwork continues under the
+  navigation bar as a mirrored, blurred reflection instead of being stretched
+  or cropped. It takes any artwork, a title and the content that scrolls below,
+  and the effect can be turned off.
+- Terminal Window, a dark terminal that plays a script of commands typed behind
+  a blinking cursor and their output, with checkmarks, auto scroll, looping and
+  tap to replay.
+- Phone Number Field, a phone field with a flag and dial code button that opens
+  a searchable list of countries. It formats the number as it is typed, picks
+  the country of a pasted +number and reports the number in international form
+  with a validity flag.
+- Card Fan Hand, a hand of cards fanned along an arc by a custom Layout. Touch
+  a card to lift it, slide to move along the hand, and drag it up to play it
+  while the rest close the gap.
+- Podium Leaderboard, a leaderboard whose top three rise onto a podium with a
+  crown for the first, while the rest follow as ranked rows. When scores
+  change, places swap with a spring, scores roll and the current player's row
+  stays highlighted.
+- Floating Bubble Picker, a multi-select picker of floating bubbles that drift
+  without overlapping, grow and fill with their color when chosen, and enable
+  Continue once enough are picked. Reduce Motion arranges them once and keeps
+  them still.
+- Mood Flower Picker, a how-do-you-feel slider of seven steps whose breathing
+  flower morphs from a tight violet star into an open orange blossom as the
+  name of the feeling changes.
+- Liquid Pull To Refresh, a pull to refresh whose drop stretches from the top
+  edge, snaps off past the threshold, spins as a ring while your async refresh
+  runs and melts back up. It reads the pull from scroll geometry, offers
+  VoiceOver a Refresh action and falls back to a plain filling ring with Reduce
+  Motion.
+- Color Wheel Picker, a wheel for hue and saturation with a brightness slider,
+  the previous and new color side by side, and a hex code you can copy. It
+  binds to a plain `Color` and keeps the hue of grays and black.
+- Analog Clock Time Picker, a clock face for picking a time: drag the hand to
+  the hour and then to the minute, with an AM and PM switch, or an inner ring
+  for 13 to 23 when the locale uses twenty-four hours.
+- Month Year Picker, a year header with arrows over a grid of months for a card
+  expiry or a report, with the current month outlined and the months outside a
+  range dimmed. It follows the calendar and locale of the environment.
+- Tic Tac Toe Board, a game of noughts and crosses whose marks draw themselves,
+  with a struck and bouncing winning line, a shake on a draw, a score, and a
+  choice between two players and a computer that never loses.
+- Sliding Tile Puzzle, the classic fifteen puzzle in three by three or four by
+  four. Tap a tile in line with the gap to slide the whole row or column, with
+  moves, a clock, a shuffle that is always solvable and a small wave when it is
+  solved.
+- Dice Roller, one to four dice drawn as 3D cubes that tumble, bounce and land
+  on random values, with a total that rolls up, the last rolls and a seedable
+  generator for repeatable results.
+- Quiz Question Flow, a multiple-choice quiz that locks the answer, marks it
+  right or wrong with a short explanation, slides to the next question and ends
+  on a score ring with a Restart button.
+- Game Of Life Grid, Conway's Game of Life on a grid that wraps at its edges.
+  You draw cells with your finger, then play, step or change the speed, fill
+  the grid at random or place a glider, blinker, pulsar or glider gun, while
+  newborn cells fade in and dying ones fade out.
+- Generated Avatar, an avatar made from a name that is the same every time,
+  with initials on a hashed gradient or a mirrored identicon, as a circle or a
+  rounded square. It handles names of several words, emoji and scripts without
+  capitals, and picks white or black text to contrast with the background.
+- Follow Toggle Button, a follow button that shows a spinner while it saves,
+  settles into a quieter Following, asks before unfollowing and shakes back
+  when the request fails. It also comes as a small round badge for an avatar
+  that turns into a checkmark and shrinks away.
+- Presence Status Avatar, an avatar of any view with a presence dot cut out of
+  its corner that shows online, away, busy or offline by shape as well as by
+  color, on a circle or a rounded square.
+- Stopwatch With Laps, a stopwatch with hundredths, Start, Stop, Lap and Reset
+  buttons, and a list of laps where the fastest is green and the slowest red.
+  Its state is a small `Codable` value built from dates, so it stays exact
+  while the app is away.
+- Morphing Dock Panel, a floating pill at the bottom of the screen that springs
+  open into a panel for a quick note or feedback, and shrinks back with a
+  checkmark once sent. Tap outside or pull its handle down to close it.
+- Payment Success Screen, a payment confirmation whose checkmark draws itself
+  in a burst of rings above the amount and a notched receipt card with a
+  copyable reference, with a failed variant that offers Try again.
+- Calculator Pad, a working four-function calculator with round keys that
+  spring, a highlighted pending operation, repeated equals and a display that
+  groups and shrinks long numbers. It calculates with Decimal and binds the
+  number on its display.
+- Spoiler Dust Text, a spoiler that hides text under fine moving dust across
+  every wrapped line and scatters it from the touch to reveal it. VoiceOver
+  reads it as a hidden spoiler with an action to reveal it.
+- Shatter Transition, a transition that breaks a view into triangular shards
+  that fly off, spin and fall as they fade, and fly back together when the view
+  returns. You choose the number of shards, the force, the gravity and the
+  point they burst from.
+- Liquid Swipe Pager, a pager where the next page pours in from the edge as a
+  liquid wave that follows your finger, then floods the screen or settles back.
+  It takes any views as pages and a binding to the index, plays the same flood
+  when the index moves forward, and crossfades with Reduce Motion.
+- Unsaved Changes Sheet, a frame for an editing sheet with Cancel and Save that
+  will not swipe away while there are unsaved changes and asks before
+  discarding them. It comes with a helper that tells whether a draft really
+  differs from the original, ignoring the spaces around each text.
+- Search Tab Screen, a tab view with the system's search tab that filters a
+  list ignoring case and accents and remembers recent searches. Its tabs are
+  data and a picked result pushes its own detail.
+- Toolbar Spacer Groups, an editor screen whose toolbar actions are groups of
+  data, split into separate pieces of Liquid Glass by fixed toolbar spacers,
+  with a flexible spacer that keeps the primary action at the end of the bottom
+  bar.
+- Action Sheet Menu, a custom action sheet with a binding: rows with symbols
+  and subtitles, one of them destructive or disabled, and a Cancel button under
+  them. It slides up over a dimmed backdrop and closes with a drag down.
+- Filter Options Sheet, a shopping filter sheet with a sort order, category
+  chips, a minimum rating and switches. It edits a draft, shows the live number
+  of results in a pinned button that rolls as the filters change, and applies
+  only when that button is tapped.
+- Floating Card Sheet, a rounded card that springs up over a dimmed screen with
+  margins around it and a close button, like an accessory pairing card. Present
+  it with a binding and any content, or with a symbol, a title, a message and
+  one or two buttons; drag it down, tap outside or close it to dismiss.
+- Circular Text, text laid around a circle like the lettering of a seal, each
+  letter spaced by its own width, reading over the top or along the bottom and
+  optionally turning slowly.
+- Hand Drawn Highlight Text, a paragraph whose marked phrases get a marker
+  highlight, underline, wavy line or circle that draws itself by hand, one
+  after another, following the words as they wrap.
+- Dot Matrix Ticker, an LED sign that scrolls a message across glowing round
+  dots like a departures board, with its own five by seven font. It can also
+  stand still and centered, and with Reduce Motion it shows still pages that
+  fade.
+- Linkified Text, a text that finds the mentions, hashtags and web addresses in
+  a string, colors each kind and tells a closure which one was tapped instead
+  of opening the browser.
+- Markdown Blocks View, a renderer for headings, lists with nesting, quotes,
+  task items, rules and scrolling fenced code, with bold, italic, code and
+  links inline. A small parser in the file turns chat answers or release notes
+  into ordinary views that scale, mirror and read well with VoiceOver.
+- Code Block View, a card for code snippets with the name of the language, a
+  copy button that confirms with a checkmark, and line numbers that stay put
+  while long lines scroll sideways. It colors Swift-like code with a small
+  built-in tokenizer and can highlight chosen lines.
+- Keyboard Accessory Bar, a modifier that adds Previous and Next arrows, quick
+  insertions for the focused field and a Done button above the keyboard. The
+  arrows follow the order of the form, skip disabled fields and stop at the
+  ends.
+- Clock Wipe Transition, a custom transition that reveals or hides a view with
+  a radial sweep like the hand of a clock, from any start angle and in either
+  direction. It works with any `if` or `switch` and fades with Reduce Motion.
+- Cube Pager Transition, a horizontal pager whose pages turn like the faces of
+  a cube as you drag, settling on the nearest page. It takes any views as pages
+  and a binding to the current index, mirrors in right-to-left layouts and
+  slides flat with Reduce Motion.
+- Logo Mask Reveal, a launch-style reveal where a logo on a solid cover pulses
+  and then grows into a window onto the first screen of the app. Any shape or
+  symbol works as the window, growing from a point inside it, and Reduce Motion
+  turns it into a fade.
+- Scroll Tilt Hero, a landing hero whose device-like card starts tilted back in
+  3D and turns to face the viewer as the page scrolls. It follows the scroll
+  both ways, and with Reduce Motion the card stays flat.
+- Circle Expand Onboarding, an onboarding where each page grows out of the Next
+  button as a circle of its color while its content slides in. It has dots,
+  Skip and a Get started button, takes white or black text from each color, and
+  crossfades with Reduce Motion.
+- Pomodoro Timer Card, a focus timer that cycles through focus sessions, short
+  breaks and a long break, with a ring that empties, session dots and Start,
+  Pause and Skip buttons. It keeps time from end dates, so it stays right while
+  the app is away.
+- Flight Progress Arc, a flight card with a plane that glides along a dotted
+  arc between two airport codes, with the departure and arrival times, the time
+  left and an On time, Delayed or Landed pill. Its progress can be given or
+  worked out from the two dates and the clock.
+
 ### Changed
 
 - Previews are recorded in English with the United States region, whatever

@@ -1,0 +1,41 @@
+{
+  "id": "delivery-tracker-card",
+  "name": "DeliveryTrackerCard",
+  "title": "Delivery Tracker Card",
+  "category": "Commerce",
+  "summary": "An order tracking card whose line of stages fills as the order advances, with a vehicle riding to the current stage, a pulsing node and an arrival time that counts down.",
+  "keywords": {
+    "en": [
+      "order tracking",
+      "delivery status",
+      "shipment progress",
+      "stepper",
+      "eta countdown",
+      "courier",
+      "progress track",
+      "timeline"
+    ],
+    "es": [
+      "seguimiento de pedido",
+      "estado de entrega",
+      "progreso del envío",
+      "pasos",
+      "cuenta atrás de llegada",
+      "repartidor",
+      "barra de progreso",
+      "línea de tiempo"
+    ]
+  },
+  "difficulty": "intermediate",
+  "minIOS": "18.0",
+  "apis": [
+    "TimelineView",
+    "phaseAnimator",
+    "GeometryReader",
+    "contentTransition",
+    "Duration.UnitsFormatStyle"
+  ],
+  "origin": {
+    "kind": "original"
+  }
+}

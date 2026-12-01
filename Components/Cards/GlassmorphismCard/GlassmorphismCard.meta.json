@@ -1,0 +1,15 @@
+{
+  "id": "glassmorphism-card",
+  "name": "GlassmorphismCard",
+  "title": "Glassmorphism Card",
+  "category": "Cards",
+  "summary": "A frosted glass card with a gradient border, an inner highlight and a shadow, that turns opaque with Reduce Transparency.",
+  "keywords": {
+    "en": ["glassmorphism", "glass", "frosted", "blur", "material", "card", "translucent", "container"],
+    "es": ["glassmorphism", "cristal", "esmerilado", "desenfoque", "material", "tarjeta", "translúcido", "contenedor"]
+  },
+  "difficulty": "beginner",
+  "minIOS": "18.0",
+  "apis": ["Material", "RoundedRectangle", "LinearGradient", "accessibilityReduceTransparency", "Canvas", "TimelineView"],
+  "origin": { "kind": "original" }
+}

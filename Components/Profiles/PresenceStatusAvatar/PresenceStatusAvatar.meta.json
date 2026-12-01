@@ -1,0 +1,40 @@
+{
+  "id": "presence-status-avatar",
+  "name": "PresenceStatusAvatar",
+  "title": "Presence Status Avatar",
+  "category": "Profiles",
+  "summary": "An avatar with a presence dot cut out of its corner that shows online, away, busy or offline by shape as well as by color, on a circle or a rounded square.",
+  "keywords": {
+    "en": [
+      "avatar",
+      "presence",
+      "online status",
+      "status dot",
+      "away",
+      "busy",
+      "do not disturb",
+      "profile picture"
+    ],
+    "es": [
+      "avatar",
+      "presencia",
+      "estado en línea",
+      "punto de estado",
+      "ausente",
+      "ocupado",
+      "no molestar",
+      "foto de perfil"
+    ]
+  },
+  "difficulty": "beginner",
+  "minIOS": "18.0",
+  "apis": [
+    "Shape",
+    "Path.subtracting",
+    "mask",
+    "keyframeAnimator"
+  ],
+  "origin": {
+    "kind": "original"
+  }
+}

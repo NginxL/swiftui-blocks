@@ -1,0 +1,48 @@
+{
+  "id": "week-schedule-grid",
+  "name": "WeekScheduleGrid",
+  "title": "Week Schedule Grid",
+  "category": "Calendars",
+  "summary": "A week of a calendar with seven day columns, hour rows and events placed by their times, overlapping ones side by side, and a line at the current time.",
+  "keywords": {
+    "en": [
+      "week view",
+      "weekly calendar",
+      "schedule",
+      "timetable",
+      "calendar events",
+      "overlapping events",
+      "current time",
+      "agenda"
+    ],
+    "es": [
+      "vista semanal",
+      "calendario semanal",
+      "horario",
+      "planificación semanal",
+      "eventos del calendario",
+      "eventos solapados",
+      "hora actual",
+      "agenda"
+    ]
+  },
+  "difficulty": "advanced",
+  "minIOS": "18.0",
+  "apis": [
+    "ScrollPosition",
+    "TimelineView",
+    "GeometryReader",
+    "Date.IntervalFormatStyle",
+    "ScaledMetric"
+  ],
+  "origin": {
+    "kind": "original"
+  },
+  "previewSteps": [
+    "sleep 0.5",
+    "tap -x 160 -y 372",
+    "sleep 0.9",
+    "tap -x 270 -y 580",
+    "sleep 0.9"
+  ]
+}
