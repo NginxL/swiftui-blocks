@@ -28,8 +28,9 @@ const FIELDS = [
   'origin',
   'previewSteps',
   'previewManual',
+  'previewCardFrame',
 ];
-const RECORDING_FIELDS = ['previewSteps', 'previewManual'];
+const RECORDING_FIELDS = ['previewSteps', 'previewManual', 'previewCardFrame'];
 const DEFAULT_PREVIEW_SECONDS = 4;
 
 export const CATEGORY_PAGES = 'catalog';
@@ -357,6 +358,9 @@ function validateMeta(meta, relative, category, name, errors) {
     fail('"previewSteps" must be a non-empty list of strings');
   }
   if (meta.previewManual !== undefined && meta.previewManual !== true) fail('"previewManual" can only be true');
+  if (meta.previewCardFrame !== undefined && !(Number.isInteger(meta.previewCardFrame) && meta.previewCardFrame >= 0)) {
+    fail('"previewCardFrame" must be a frame index: a whole number from 0');
+  }
   validateOrigin(meta.origin, fail);
 }
 

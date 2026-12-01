@@ -149,8 +149,9 @@ anything else:
 | `apis` | The main Apple APIs it uses: `["MeshGradient", "TimelineView"]` |
 | `origin` | `{ "kind": "original" }`, `{ "kind": "inspired", "credit": "...", "url": "..." }` or `{ "kind": "adapted", "url": "...", "license": "..." }` |
 
-Two more are optional and only steer the recording: `previewSteps` and
-`previewManual`, explained in [Recording a preview](#recording-a-preview).
+Three more are optional and only steer the recording: `previewSteps` and
+`previewManual`, explained in [Recording a preview](#recording-a-preview),
+and `previewCardFrame`, the index of the preview frame its card shows.
 
 ## Rules for every component
 
@@ -227,7 +228,9 @@ rest are on you.
     Next to it, a `<Name>.jpg` of 1200 by 630 pixels and 300 KB at most is
     the card its page shows when it is shared. `make preview` and
     `make record` write it from the middle frame of the preview, and
-    `make cards` remakes it from the preview there is. The card carries the
+    `make cards` remakes it from the preview there is. When the middle falls
+    where the demo starts over and the card comes out empty, set
+    `previewCardFrame` to a frame that shows the component. The card carries the
     SHA-256 of its preview, so `make check` fails when the preview changes
     and the card does not.
 12. **Name what repeats.** ✓ A number written four or more times in a

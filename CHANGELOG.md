@@ -441,6 +441,10 @@ on `main`.
 
 ### Fixed
 
+- The social cards of Blur Fade Transition and Staggered Appear List show the
+  component instead of a nearly empty screen. Their previews start over at
+  the middle frame, so a new optional `previewCardFrame` in the metadata picks
+  the frame a card shows, and `make cards` keeps it.
 - The clock of the Notification Stack demo stays on one line with a 12-hour
   region.
 - A demo that plays by itself lets the touch that stops it reach what it
