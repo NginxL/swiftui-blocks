@@ -4461,7 +4461,9 @@
         "Capsule"
       ],
       "origin": {
-        "kind": "original"
+        "kind": "inspired",
+        "credit": "Kavsoft",
+        "url": "https://www.youtube.com/@Kavsoft"
       },
       "path": "Components/Controls/FilterChipGroup/FilterChipGroup.swift",
       "preview": "Components/Controls/FilterChipGroup/FilterChipGroup.webp",
@@ -8732,7 +8734,9 @@
         "AccessibilityNotification"
       ],
       "origin": {
-        "kind": "original"
+        "kind": "inspired",
+        "credit": "Kavsoft",
+        "url": "https://www.youtube.com/@Kavsoft"
       },
       "path": "Components/Inputs/CharacterCountTextEditor/CharacterCountTextEditor.swift",
       "preview": "Components/Inputs/CharacterCountTextEditor/CharacterCountTextEditor.webp",

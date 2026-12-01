@@ -434,13 +434,24 @@ on `main`.
 
 ### Changed
 
+- The README starts the way the site does: the skill command and what to ask
+  your agent, then how to copy a file by hand, what every component keeps and
+  the catalog. It drops the summary table and the table of contents, which
+  repeated the rules, and its credits name every source the catalog credits.
 - Previews are recorded in English with the United States region, whatever
   the simulator uses. The 38 previews that showed Spanish dates, prices,
   numbers or a Spanish keyboard were recorded again, and Weather Forecast
   Screen now shows its temperatures in Fahrenheit.
+- Filter Chip Group and Character Count Text Editor credit Kavsoft as their
+  inspiration: their tutorials on chip selection and on a limited text field
+  were looked at while writing them, though no code comes from them.
 
 ### Fixed
 
+- The social cards of Blur Fade Transition and Staggered Appear List show the
+  component instead of a nearly empty screen. Their previews start over at
+  the middle frame, so a new optional `previewCardFrame` in the metadata picks
+  the frame a card shows, and `make cards` keeps it.
 - The clock of the Notification Stack demo stays on one line with a 12-hour
   region.
 - A demo that plays by itself lets the touch that stops it reach what it

@@ -814,14 +814,19 @@ describe('recording a preview', () => {
   it('accepts the recording fields in the metadata', () => {
     assert.deepEqual(errorsFor({ metadata: meta({ previewSteps: ['sleep 1'] }) }), []);
     assert.deepEqual(errorsFor({ metadata: meta({ previewManual: true }) }), []);
+    assert.deepEqual(errorsFor({ metadata: meta({ previewCardFrame: 0 }) }), []);
+    assert.deepEqual(errorsFor({ metadata: meta({ previewCardFrame: 14 }) }), []);
   });
 
   it('rejects invalid recording fields', () => {
     assertRejected({ metadata: meta({ previewSteps: [] }) }, /"previewSteps" must be/);
     assertRejected({ metadata: meta({ previewManual: false }) }, /"previewManual" can only be true/);
+    for (const frame of [-1, 1.5, '14']) {
+      assertRejected({ metadata: meta({ previewCardFrame: frame }) }, /"previewCardFrame" must be a frame index/);
+    }
   });
 
-  for (const [field, value] of [['previewSteps', ['sleep 1']], ['previewManual', true]]) {
+  for (const [field, value] of [['previewSteps', ['sleep 1']], ['previewManual', true], ['previewCardFrame', 14]]) {
     it(`keeps ${field} out of the public catalog`, () => {
       const root = makeRoot();
       addComponent(root, { metadata: meta({ [field]: value }) });

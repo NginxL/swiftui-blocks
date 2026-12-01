@@ -2,7 +2,8 @@
 # Turns the animated preview of a component into the still image its page
 # shows when it is shared: the middle frame, at its own size, centred on a
 # 1200×630 card. The middle skips the first frames, which can be blank while
-# a demo starts.
+# a demo starts. A "previewCardFrame" in the component's metadata picks
+# another frame, for a preview whose middle falls between two loops.
 set -eu
 
 if [ "$#" -ne 2 ]; then
@@ -21,6 +22,17 @@ case $frames in
     ;;
 esac
 middle=$(( frames / 2 ))
+meta="${preview%.webp}.meta.json"
+if [ -f "$meta" ]; then
+  chosen=$(node -e 'const m = JSON.parse(require("fs").readFileSync(process.argv[1], "utf8")); if (m.previewCardFrame !== undefined) process.stdout.write(String(m.previewCardFrame));' "$meta")
+  if [ -n "$chosen" ]; then
+    if [ "$chosen" -ge "$frames" ]; then
+      echo "make-card.sh: previewCardFrame $chosen is past the $frames frames of $preview" >&2
+      exit 1
+    fi
+    middle=$chosen
+  fi
+fi
 frame=$(mktemp -d)
 trap 'rm -rf "$frame"' EXIT
 

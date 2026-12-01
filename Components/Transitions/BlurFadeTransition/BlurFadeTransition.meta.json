@@ -11,5 +11,6 @@
   "difficulty": "beginner",
   "minIOS": "18.0",
   "apis": ["Transition", "TransitionPhase", "blur", "scaleEffect"],
-  "origin": { "kind": "original" }
+  "origin": { "kind": "original" },
+  "previewCardFrame": 14
 }
