@@ -7,6 +7,17 @@ on `main`.
 
 ## Unreleased
 
+### Added
+
+- An issue form to improve an existing component, and a link to Discussions
+  for questions and ideas when you open an issue.
+
+### Changed
+
+- The README asks for a star if a component saves you time, and points new
+  contributors to the good first issues, the component requests and
+  Discussions.
+
 ## 0.22.0 - 2026-12-02
 
 ### Added
