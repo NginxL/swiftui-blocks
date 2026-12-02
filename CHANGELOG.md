@@ -7,6 +7,8 @@ on `main`.
 
 ## Unreleased
 
+## 0.22.1 - 2026-12-02
+
 ### Added
 
 - An issue form to improve an existing component, and a link to Discussions
