@@ -7,6 +7,8 @@ on `main`.
 
 ## Unreleased
 
+## 0.22.0 - 2026-12-02
+
 ### Added
 
 - Treemap Chart, a treemap whose tiles are sized by their values with the
