@@ -1,0 +1,22 @@
+{
+  "id": "histogram-range-slider",
+  "name": "HistogramRangeSlider",
+  "title": "Histogram Range Slider",
+  "category": "Controls",
+  "summary": "A two-thumb range slider over a histogram that tints the bars in range and counts the results, like a price filter.",
+  "keywords": {
+    "en": ["histogram slider", "range slider", "price filter", "price histogram", "two thumbs", "min max", "distribution", "filter results"],
+    "es": ["slider con histograma", "slider de rango", "filtro de precio", "histograma de precios", "dos asas", "mínimo y máximo", "distribución", "filtrar resultados"]
+  },
+  "difficulty": "intermediate",
+  "minIOS": "18.0",
+  "apis": ["DragGesture", "onTapGesture", "UnevenRoundedRectangle", "accessibilityAdjustableAction", "sensoryFeedback", "AnyLayout"],
+  "origin": { "kind": "original" },
+  "previewSteps": [
+    "sleep 0.5",
+    "swipe --start-x 250 --start-y 467 --end-x 335 --end-y 467 --duration 1 --delta 3",
+    "sleep 0.3",
+    "swipe --start-x 103 --start-y 467 --end-x 200 --end-y 467 --duration 1.1 --delta 3",
+    "sleep 0.6"
+  ]
+}

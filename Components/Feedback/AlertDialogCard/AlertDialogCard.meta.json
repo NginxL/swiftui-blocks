@@ -1,0 +1,22 @@
+{
+  "id": "alert-dialog-card",
+  "name": "AlertDialogCard",
+  "title": "Alert Dialog Card",
+  "category": "Feedback",
+  "summary": "A custom alert presented with a binding: a dimmed backdrop and a card with a symbol, a title, a message and one or two buttons, one of them destructive.",
+  "keywords": {
+    "en": ["alert", "dialog", "confirmation", "destructive", "modal", "popup", "custom alert", "backdrop"],
+    "es": ["alerta", "diálogo", "confirmación", "destructivo", "modal", "ventana emergente", "alerta personalizada", "fondo oscurecido"]
+  },
+  "difficulty": "beginner",
+  "minIOS": "18.0",
+  "apis": ["ViewModifier", "ViewThatFits", "ButtonRole", "AccessibilityFocusState", "transition"],
+  "origin": { "kind": "original" },
+  "previewSteps": [
+    "sleep 0.3",
+    "tap -x 201 -y 601",
+    "sleep 3.0",
+    "tap -x 267 -y 537",
+    "sleep 0.8"
+  ]
+}

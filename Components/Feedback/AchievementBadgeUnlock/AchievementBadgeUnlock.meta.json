@@ -1,0 +1,42 @@
+{
+  "id": "achievement-badge-unlock",
+  "name": "AchievementBadgeUnlock",
+  "title": "Achievement Badge Unlock",
+  "category": "Feedback",
+  "summary": "A scalloped medal on a ribbon that flips from grey to color when an achievement unlocks, with a shine, a burst of sparks and a ring of progress.",
+  "keywords": {
+    "en": [
+      "achievement",
+      "badge",
+      "medal",
+      "unlock",
+      "gamification",
+      "reward",
+      "progress ring",
+      "flip"
+    ],
+    "es": [
+      "logro",
+      "insignia",
+      "medalla",
+      "desbloquear",
+      "gamificación",
+      "recompensa",
+      "anillo de progreso",
+      "giro"
+    ]
+  },
+  "difficulty": "intermediate",
+  "minIOS": "18.0",
+  "apis": [
+    "Shape",
+    "Animatable",
+    "rotation3DEffect",
+    "Color.mix",
+    "sensoryFeedback",
+    "AccessibilityNotification"
+  ],
+  "origin": {
+    "kind": "original"
+  }
+}

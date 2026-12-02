@@ -1,0 +1,47 @@
+{
+  "id": "follow-toggle-button",
+  "name": "FollowToggleButton",
+  "title": "Follow Toggle Button",
+  "category": "Profiles",
+  "summary": "A follow button that shows a spinner while it saves, morphs into a quieter Following, asks before unfollowing and shakes back when the request fails, with a round badge variant for avatars.",
+  "keywords": {
+    "en": [
+      "follow button",
+      "following",
+      "unfollow",
+      "subscribe",
+      "social",
+      "loading button",
+      "avatar badge",
+      "toggle"
+    ],
+    "es": [
+      "botón seguir",
+      "siguiendo",
+      "dejar de seguir",
+      "suscribirse",
+      "red social",
+      "botón con carga",
+      "insignia de avatar",
+      "interruptor"
+    ]
+  },
+  "difficulty": "beginner",
+  "minIOS": "18.0",
+  "apis": [
+    "confirmationDialog",
+    "keyframeAnimator",
+    "ProgressView",
+    "AccessibilityNotification"
+  ],
+  "origin": {
+    "kind": "original"
+  },
+  "previewSteps": [
+    "sleep 0.5",
+    "tap -x 311 -y 435",
+    "sleep 1.4",
+    "tap -x 232 -y 195",
+    "sleep 2.2"
+  ]
+}

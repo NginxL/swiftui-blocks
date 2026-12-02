@@ -1,0 +1,40 @@
+{
+  "id": "markdown-blocks-view",
+  "name": "MarkdownBlocksView",
+  "title": "Markdown Blocks View",
+  "category": "Text",
+  "summary": "A renderer for headings, lists, quotes, task items, rules and fenced code in Markdown, with inline styles, for chat answers and release notes.",
+  "keywords": {
+    "en": [
+      "markdown",
+      "markdown renderer",
+      "rich text",
+      "release notes",
+      "chat answer",
+      "code block",
+      "task list",
+      "attributed string"
+    ],
+    "es": [
+      "markdown",
+      "renderizar markdown",
+      "texto enriquecido",
+      "notas de versión",
+      "respuesta de chat",
+      "bloque de código",
+      "lista de tareas",
+      "texto con atributos"
+    ]
+  },
+  "difficulty": "intermediate",
+  "minIOS": "18.0",
+  "apis": [
+    "AttributedString",
+    "AccessibilityHeadingLevel",
+    "ScaledMetric",
+    "ScrollView"
+  ],
+  "origin": {
+    "kind": "original"
+  }
+}

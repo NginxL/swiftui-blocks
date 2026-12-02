@@ -6,6 +6,15 @@ import SwiftUI
 enum ComponentRegistry {
     static let entries: [ShowcaseEntry] = [
         ShowcaseEntry(
+            id: "analog-clock-face",
+            title: "Analog Clock Face",
+            category: "Animations",
+            summary: "A live analog clock for any time zone, with a sweeping second hand and minimal, railway and dark faces.",
+            keywords: ["clock", "analog clock", "watch face", "time", "time zone", "world clock", "second hand", "railway clock", "reloj", "reloj analógico", "esfera", "hora", "zona horaria", "reloj mundial", "segundero", "reloj de estación"],
+            minIOS: "18.0",
+            demo: { AnyView(AnalogClockFaceDemo()) }
+        ),
+        ShowcaseEntry(
             id: "breathing-guide-circle",
             title: "Breathing Guide Circle",
             category: "Animations",
@@ -24,6 +33,15 @@ enum ComponentRegistry {
             demo: { AnyView(KeyframeTimelineShowcaseDemo()) }
         ),
         ShowcaseEntry(
+            id: "pendulum-wave",
+            title: "Pendulum Wave",
+            category: "Animations",
+            summary: "A row of pendulums of increasing length that drift in and out of step, drawing travelling waves before lining up again after a full cycle.",
+            keywords: ["pendulum", "wave", "physics", "oscillation", "harmonic", "swing", "hypnotic", "animated", "péndulo", "onda", "física", "oscilación", "armónico", "balanceo", "hipnótico", "animado"],
+            minIOS: "18.0",
+            demo: { AnyView(PendulumWaveDemo()) }
+        ),
+        ShowcaseEntry(
             id: "phase-animator-cycle",
             title: "Phase Animator Cycle",
             category: "Animations",
@@ -31,6 +49,15 @@ enum ComponentRegistry {
             keywords: ["phase animator", "phases", "loop", "card", "animation", "rotation", "scale", "animador de fases", "fases", "bucle", "tarjeta", "animación", "rotación"],
             minIOS: "18.0",
             demo: { AnyView(PhaseAnimatorCycleDemo()) }
+        ),
+        ShowcaseEntry(
+            id: "sorting-visualizer",
+            title: "Sorting Visualizer",
+            category: "Animations",
+            summary: "Bars sorted step by step by bubble, insertion, selection or quick sort, with the compared pair highlighted, swaps that slide, and play, step, shuffle and speed controls.",
+            keywords: ["sorting visualizer", "sorting algorithm", "bubble sort", "quick sort", "insertion sort", "selection sort", "bar chart animation", "algorithm visualization", "visualizador de ordenación", "algoritmo de ordenación", "ordenamiento burbuja", "quicksort", "ordenación por inserción", "ordenación por selección", "animación de barras", "visualización de algoritmos"],
+            minIOS: "18.0",
+            demo: { AnyView(SortingVisualizerDemo()) }
         ),
         ShowcaseEntry(
             id: "split-flap-counter",
@@ -114,6 +141,24 @@ enum ComponentRegistry {
             demo: { AnyView(ImageDerivedGradientBackgroundDemo()) }
         ),
         ShowcaseEntry(
+            id: "interactive-dot-grid-background",
+            title: "Interactive Dot Grid Background",
+            category: "Backgrounds",
+            summary: "A grid of dots that parts around the finger, glows in an accent color, springs back on release and ripples outward from a tap.",
+            keywords: ["background", "dot grid", "dots", "interactive", "touch", "ripple", "spring", "canvas", "fondo", "cuadrícula de puntos", "puntos", "interactivo", "táctil", "onda", "muelle", "animado"],
+            minIOS: "18.0",
+            demo: { AnyView(InteractiveDotGridBackgroundDemo()) }
+        ),
+        ShowcaseEntry(
+            id: "meteor-shower-background",
+            title: "Meteor Shower Background",
+            category: "Backgrounds",
+            summary: "A dark sky crossed by meteors with fading tails, falling at an angle with seeded speeds, lengths and pauses.",
+            keywords: ["background", "meteors", "meteor shower", "shooting stars", "night sky", "space", "streaks", "animated", "fondo", "meteoros", "lluvia de meteoros", "estrellas fugaces", "cielo nocturno", "espacio", "estelas", "animado"],
+            minIOS: "18.0",
+            demo: { AnyView(MeteorShowerBackgroundDemo()) }
+        ),
+        ShowcaseEntry(
             id: "particle-field-background",
             title: "Particle Field Background",
             category: "Backgrounds",
@@ -121,6 +166,15 @@ enum ComponentRegistry {
             keywords: ["background", "particles", "constellation", "network", "points", "lines", "animated", "fondo", "partículas", "constelación", "red", "puntos", "líneas", "animado"],
             minIOS: "18.0",
             demo: { AnyView(ParticleFieldBackgroundDemo()) }
+        ),
+        ShowcaseEntry(
+            id: "plasma-shader-background",
+            title: "Plasma Shader Background",
+            category: "Backgrounds",
+            summary: "A full-screen plasma of three colors that flows and curls slowly, drawn by a Metal shader, and crossfades when its palette changes.",
+            keywords: ["background", "plasma", "shader", "metal", "animated", "gradient", "fluid", "lava lamp", "palette", "fondo", "plasma", "shader", "metal", "animado", "degradado", "fluido", "lámpara de lava", "paleta"],
+            minIOS: "18.0",
+            demo: { AnyView(PlasmaShaderBackgroundDemo()) }
         ),
         ShowcaseEntry(
             id: "snowfall-background",
@@ -193,6 +247,33 @@ enum ComponentRegistry {
             keywords: ["button", "button style", "filled", "tinted", "outlined", "plain", "destructive", "control size", "primary", "secondary", "botón", "estilo de botón", "relleno", "tintado", "contorno", "destructivo", "tamaño", "primario", "secundario"],
             minIOS: "18.0",
             demo: { AnyView(ButtonVariantStyleDemo()) }
+        ),
+        ShowcaseEntry(
+            id: "copy-feedback-button",
+            title: "Copy Feedback Button",
+            category: "Buttons",
+            summary: "A button that copies a string to the pasteboard and confirms it, swapping its copy symbol for a checkmark and its title for Copied before both return.",
+            keywords: ["copy button", "copy to clipboard", "pasteboard", "clipboard", "copied", "checkmark", "invite code", "api key", "botón copiar", "copiar al portapapeles", "portapapeles", "copiado", "marca de verificación", "código de invitación", "clave api", "confirmación"],
+            minIOS: "18.0",
+            demo: { AnyView(CopyFeedbackButtonDemo()) }
+        ),
+        ShowcaseEntry(
+            id: "countdown-resend-button",
+            title: "Countdown Resend Button",
+            category: "Buttons",
+            summary: "A Resend Code button that disables itself after each send and counts down to when it works again, with waits that grow with every attempt.",
+            keywords: ["resend code", "countdown", "verification code", "otp", "cooldown", "timer button", "two-factor", "rate limit", "reenviar código", "cuenta atrás", "código de verificación", "otp", "tiempo de espera", "botón con temporizador", "doble factor", "límite de intentos"],
+            minIOS: "18.0",
+            demo: { AnyView(CountdownResendButtonDemo()) }
+        ),
+        ShowcaseEntry(
+            id: "depth-push-button-style",
+            title: "Depth Push Button Style",
+            category: "Buttons",
+            summary: "A button style with physical depth: the face sits on a darker edge of its color and travels down onto it when pressed, like a key.",
+            keywords: ["button style", "3d button", "depth", "push", "key", "arcade button", "pressed state", "tactile", "estilo de botón", "botón 3d", "profundidad", "pulsar", "tecla", "botón arcade", "estado pulsado", "táctil"],
+            minIOS: "18.0",
+            demo: { AnyView(DepthPushButtonStyleDemo()) }
         ),
         ShowcaseEntry(
             id: "elastic-drag-button",
@@ -330,6 +411,15 @@ enum ComponentRegistry {
             demo: { AnyView(ShrinkingExtendedButtonDemo()) }
         ),
         ShowcaseEntry(
+            id: "split-action-button",
+            title: "Split Action Button",
+            category: "Buttons",
+            summary: "A split button with a main action and a chevron that opens a menu of alternatives, which either run or become the new main action.",
+            keywords: ["split button", "menu button", "dropdown button", "chevron", "primary action", "secondary actions", "send options", "compose", "botón dividido", "botón con menú", "desplegable", "chevron", "acción principal", "acciones alternativas", "opciones de envío", "redactar"],
+            minIOS: "18.0",
+            demo: { AnyView(SplitActionButtonDemo()) }
+        ),
+        ShowcaseEntry(
             id: "calendar-month-grid",
             title: "Calendar Month Grid",
             category: "Calendars",
@@ -366,6 +456,33 @@ enum ComponentRegistry {
             demo: { AnyView(DayScheduleTimelineDemo()) }
         ),
         ShowcaseEntry(
+            id: "streak-calendar",
+            title: "Streak Calendar",
+            category: "Calendars",
+            summary: "A month grid for a habit where completed days in a row join into a rounded band, with the current and longest streaks.",
+            keywords: ["streak", "habit tracker", "calendar", "month", "daily goal", "consecutive days", "check in", "progress", "racha", "seguimiento de hábitos", "calendario", "mes", "objetivo diario", "días seguidos", "registro diario", "progreso"],
+            minIOS: "18.0",
+            demo: { AnyView(StreakCalendarDemo()) }
+        ),
+        ShowcaseEntry(
+            id: "week-schedule-grid",
+            title: "Week Schedule Grid",
+            category: "Calendars",
+            summary: "A week of a calendar with seven day columns, hour rows and events placed by their times, overlapping ones side by side, and a line at the current time.",
+            keywords: ["week view", "weekly calendar", "schedule", "timetable", "calendar events", "overlapping events", "current time", "agenda", "vista semanal", "calendario semanal", "horario", "planificación semanal", "eventos del calendario", "eventos solapados", "hora actual", "agenda"],
+            minIOS: "18.0",
+            demo: { AnyView(WeekScheduleGridDemo()) }
+        ),
+        ShowcaseEntry(
+            id: "year-overview-calendar",
+            title: "Year Overview Calendar",
+            category: "Calendars",
+            summary: "Twelve small month grids of a year with today circled and dots on marked days, where tapping a month zooms it into a full month view.",
+            keywords: ["year calendar", "year view", "twelve months", "month grid", "marked days", "zoom transition", "matched geometry", "activity log", "calendario anual", "vista del año", "doce meses", "cuadrícula del mes", "días marcados", "transición con zoom", "geometría emparejada", "registro de actividad"],
+            minIOS: "18.0",
+            demo: { AnyView(YearOverviewCalendarDemo()) }
+        ),
+        ShowcaseEntry(
             id: "avatar-stack",
             title: "Avatar Stack",
             category: "Cards",
@@ -384,6 +501,24 @@ enum ComponentRegistry {
             demo: { AnyView(ExpandableInfoCardDemo()) }
         ),
         ShowcaseEntry(
+            id: "folder-open-card",
+            title: "Folder Open Card",
+            category: "Cards",
+            summary: "A folder drawn in code whose flap tilts open in perspective as the papers inside rise and fan out, and a tapped paper comes forward.",
+            keywords: ["folder", "open folder", "documents", "papers", "fan out", "file card", "3d flap", "perspective", "carpeta", "abrir carpeta", "documentos", "papeles", "abanico", "archivos", "solapa 3d", "perspectiva"],
+            minIOS: "18.0",
+            demo: { AnyView(FolderOpenCardDemo()) }
+        ),
+        ShowcaseEntry(
+            id: "glassmorphism-card",
+            title: "Glassmorphism Card",
+            category: "Cards",
+            summary: "A frosted glass card with a gradient border, an inner highlight and a shadow, that turns opaque with Reduce Transparency.",
+            keywords: ["glassmorphism", "glass", "frosted", "blur", "material", "card", "translucent", "container", "glassmorphism", "cristal", "esmerilado", "desenfoque", "material", "tarjeta", "translúcido", "contenedor"],
+            minIOS: "18.0",
+            demo: { AnyView(GlassmorphismCardDemo()) }
+        ),
+        ShowcaseEntry(
             id: "holographic-card",
             title: "Holographic Card",
             category: "Cards",
@@ -400,6 +535,15 @@ enum ComponentRegistry {
             keywords: ["swipe", "cards", "deck", "stack", "tinder", "drag", "dismiss", "deslizar", "tarjetas", "baraja", "pila", "arrastrar", "descartar"],
             minIOS: "18.0",
             demo: { AnyView(SwipeableCardStackDemo()) }
+        ),
+        ShowcaseEntry(
+            id: "tear-off-ticket-card",
+            title: "Tear Off Ticket Card",
+            category: "Cards",
+            summary: "A notched ticket with a dotted perforation and a barcode stub you drag to tear off, which falls away and stamps the ticket as used.",
+            keywords: ["ticket", "tear off", "stub", "perforation", "barcode", "event pass", "boarding pass", "check in", "entrada", "arrancar", "resguardo", "perforado", "código de barras", "pase de evento", "tarjeta de embarque", "validar"],
+            minIOS: "18.0",
+            demo: { AnyView(TearOffTicketCardDemo()) }
         ),
         ShowcaseEntry(
             id: "tilt-card",
@@ -456,6 +600,15 @@ enum ComponentRegistry {
             demo: { AnyView(ContributionHeatmapDemo()) }
         ),
         ShowcaseEntry(
+            id: "funnel-chart",
+            title: "Funnel Chart",
+            category: "Charts",
+            summary: "A conversion funnel of animatable trapezoids with each stage's count and share, a drop chip between stages, and tap to highlight a stage.",
+            keywords: ["funnel chart", "conversion funnel", "sales funnel", "sign-up funnel", "drop-off", "conversion rate", "trapezoid", "pipeline", "gráfico de embudo", "embudo de conversión", "embudo de ventas", "embudo de registro", "abandono", "tasa de conversión", "trapecio", "etapas"],
+            minIOS: "18.0",
+            demo: { AnyView(FunnelChartDemo()) }
+        ),
+        ShowcaseEntry(
             id: "gauge-chart",
             title: "Gauge Chart",
             category: "Charts",
@@ -492,6 +645,24 @@ enum ComponentRegistry {
             demo: { AnyView(RadarChartDemo()) }
         ),
         ShowcaseEntry(
+            id: "range-bar-chart",
+            title: "Range Bar Chart",
+            category: "Charts",
+            summary: "A chart of daily ranges, like a heart rate, with a capsule from low to high, a marker on the average and a callout for the day you touch.",
+            keywords: ["range chart", "heart rate", "health", "min max", "floating bars", "swift charts", "daily range", "selection", "gráfico de rangos", "frecuencia cardiaca", "salud", "mínimo y máximo", "barras flotantes", "swift charts", "rango diario", "selección"],
+            minIOS: "18.0",
+            demo: { AnyView(RangeBarChartDemo()) }
+        ),
+        ShowcaseEntry(
+            id: "realtime-line-chart",
+            title: "Realtime Line Chart",
+            category: "Charts",
+            summary: "A live line chart that scrolls smoothly as samples arrive, with a pulsing dot and a readout at the newest value and a scale that follows the window.",
+            keywords: ["realtime chart", "live chart", "streaming data", "heart rate", "monitor", "scrolling line chart", "ring buffer", "sensor", "gráfico en tiempo real", "gráfico en directo", "datos en streaming", "frecuencia cardiaca", "monitor", "gráfico de líneas", "búfer circular", "sensor"],
+            minIOS: "18.0",
+            demo: { AnyView(RealtimeLineChartDemo()) }
+        ),
+        ShowcaseEntry(
             id: "scrollable-bar-chart",
             title: "Scrollable Bar Chart",
             category: "Charts",
@@ -501,6 +672,15 @@ enum ComponentRegistry {
             demo: { AnyView(ScrollableBarChartDemo()) }
         ),
         ShowcaseEntry(
+            id: "sleep-stages-chart",
+            title: "Sleep Stages Chart",
+            category: "Charts",
+            summary: "A hypnogram of one night, with a block per stretch of Awake, REM, Core and Deep sleep, a header for the block you drag across and the total of each stage.",
+            keywords: ["sleep chart", "hypnogram", "sleep stages", "health", "rem", "deep sleep", "timeline", "swift charts", "gráfico de sueño", "hipnograma", "fases del sueño", "salud", "rem", "sueño profundo", "línea de tiempo", "swift charts"],
+            minIOS: "18.0",
+            demo: { AnyView(SleepStagesChartDemo()) }
+        ),
+        ShowcaseEntry(
             id: "sparkline-stat-tile",
             title: "Sparkline Stat Tile",
             category: "Charts",
@@ -508,6 +688,24 @@ enum ComponentRegistry {
             keywords: ["sparkline", "stat tile", "kpi", "dashboard", "trend", "metric card", "minigráfico", "tarjeta de estadística", "panel", "tendencia", "métrica", "indicador"],
             minIOS: "18.0",
             demo: { AnyView(SparklineStatTileDemo()) }
+        ),
+        ShowcaseEntry(
+            id: "storage-usage-bar",
+            title: "Storage Usage Bar",
+            category: "Charts",
+            summary: "A segmented storage bar with a legend, whose categories grow in on appear and highlight with their share when tapped.",
+            keywords: ["storage bar", "usage bar", "segmented bar", "stacked bar", "disk space", "storage", "legend", "capacity", "barra de almacenamiento", "barra de uso", "barra segmentada", "barra apilada", "espacio en disco", "almacenamiento", "leyenda", "capacidad"],
+            minIOS: "18.0",
+            demo: { AnyView(StorageUsageBarDemo()) }
+        ),
+        ShowcaseEntry(
+            id: "sun-arc-tracker",
+            title: "Sun Arc Tracker",
+            category: "Charts",
+            summary: "A sunrise to sunset arc with a glowing sun at the current time, the daylight left and the length of the day, which you drag to explore the day.",
+            keywords: ["sun", "sunrise", "sunset", "daylight", "arc", "weather", "horizon", "day length", "solar", "sol", "amanecer", "atardecer", "luz del día", "arco", "tiempo", "horizonte", "duración del día", "solar"],
+            minIOS: "18.0",
+            demo: { AnyView(SunArcTrackerDemo()) }
         ),
         ShowcaseEntry(
             id: "surface-3d-chart",
@@ -520,6 +718,24 @@ enum ComponentRegistry {
                 guard #available(iOS 26.0, *) else { return nil }
                 return AnyView(Surface3DChartDemo())
             }
+        ),
+        ShowcaseEntry(
+            id: "treemap-chart",
+            title: "Treemap Chart",
+            category: "Charts",
+            summary: "A squarified treemap whose tiles are sized by value, show their labels when they fit, select with a tap and glide to new places when the data changes.",
+            keywords: ["treemap", "treemap chart", "squarified", "storage chart", "budget chart", "proportional area", "tiles", "selection", "mapa de árbol", "diagrama de árbol", "treemap", "gráfico de almacenamiento", "gráfico de presupuesto", "área proporcional", "mosaico", "selección"],
+            minIOS: "18.0",
+            demo: { AnyView(TreemapChartDemo()) }
+        ),
+        ShowcaseEntry(
+            id: "waterfall-chart",
+            title: "Waterfall Chart",
+            category: "Charts",
+            summary: "A waterfall, or bridge, chart that walks from a starting total to a closing one with floating green and red bars, connector lines and the running total of the bar you tap.",
+            keywords: ["waterfall chart", "bridge chart", "profit and loss", "running total", "floating bars", "swift charts", "finance", "revenue to profit", "gráfico de cascada", "gráfico puente", "pérdidas y ganancias", "total acumulado", "barras flotantes", "swift charts", "finanzas", "de ingresos a beneficio"],
+            minIOS: "18.0",
+            demo: { AnyView(WaterfallChartDemo()) }
         ),
         ShowcaseEntry(
             id: "chat-auto-scroll-list",
@@ -558,6 +774,15 @@ enum ComponentRegistry {
             demo: { AnyView(NestedCommentThreadDemo()) }
         ),
         ShowcaseEntry(
+            id: "prompt-composer-bar",
+            title: "Prompt Composer Bar",
+            category: "Chat",
+            summary: "The composer of an assistant chat, with attachment chips, a mode menu and a button that turns from a microphone into send and then stop while the answer streams.",
+            keywords: ["prompt", "composer", "assistant chat", "ai chat", "attachments", "send button", "stop generating", "microphone", "mode picker", "prompt", "compositor", "chat de asistente", "chat con ia", "adjuntos", "botón de enviar", "detener respuesta", "micrófono", "selector de modo"],
+            minIOS: "18.0",
+            demo: { AnyView(PromptComposerBarDemo()) }
+        ),
+        ShowcaseEntry(
             id: "swipe-to-reply-bubble",
             title: "Swipe To Reply Bubble",
             category: "Chat",
@@ -583,6 +808,15 @@ enum ComponentRegistry {
             keywords: ["typing indicator", "three dots", "chat", "message", "is typing", "bubble", "ellipsis", "indicador de escritura", "tres puntos", "chat", "mensaje", "está escribiendo", "burbuja", "puntos suspensivos"],
             minIOS: "18.0",
             demo: { AnyView(TypingIndicatorBubbleDemo()) }
+        ),
+        ShowcaseEntry(
+            id: "voice-message-recorder",
+            title: "Voice Message Recorder",
+            category: "Chat",
+            summary: "A chat composer microphone that records while held, with a live waveform and timer, slide to cancel into a bin, slide up to lock hands-free, and release to send.",
+            keywords: ["voice message", "voice note", "audio recorder", "hold to record", "slide to cancel", "lock recording", "waveform", "chat composer", "microphone", "mensaje de voz", "nota de voz", "grabadora de audio", "mantener para grabar", "deslizar para cancelar", "bloquear grabación", "forma de onda", "barra de chat", "micrófono"],
+            minIOS: "18.0",
+            demo: { AnyView(VoiceMessageRecorderDemo()) }
         ),
         ShowcaseEntry(
             id: "add-to-cart-fly-button",
@@ -612,6 +846,24 @@ enum ComponentRegistry {
             demo: { AnyView(BillingPeriodToggleDemo()) }
         ),
         ShowcaseEntry(
+            id: "delivery-tracker-card",
+            title: "Delivery Tracker Card",
+            category: "Commerce",
+            summary: "An order tracking card whose line of stages fills as the order advances, with a vehicle riding to the current stage, a pulsing node and an arrival time that counts down.",
+            keywords: ["order tracking", "delivery status", "shipment progress", "stepper", "eta countdown", "courier", "progress track", "timeline", "seguimiento de pedido", "estado de entrega", "progreso del envío", "pasos", "cuenta atrás de llegada", "repartidor", "barra de progreso", "línea de tiempo"],
+            minIOS: "18.0",
+            demo: { AnyView(DeliveryTrackerCardDemo()) }
+        ),
+        ShowcaseEntry(
+            id: "feature-comparison-table",
+            title: "Feature Comparison Table",
+            category: "Commerce",
+            summary: "A paywall table that compares plans feature by feature, with a pinned header, a sliding highlight on the chosen plan and a price and button per column.",
+            keywords: ["comparison table", "compare plans", "feature matrix", "pricing table", "paywall", "subscription", "plans", "checkmarks", "tabla comparativa", "comparar planes", "matriz de funciones", "tabla de precios", "paywall", "suscripción", "planes", "muro de pago"],
+            minIOS: "18.0",
+            demo: { AnyView(FeatureComparisonTableDemo()) }
+        ),
+        ShowcaseEntry(
             id: "pricing-tier-cards",
             title: "Pricing Tier Cards",
             category: "Commerce",
@@ -621,6 +873,15 @@ enum ComponentRegistry {
             demo: { AnyView(PricingTierCardsDemo()) }
         ),
         ShowcaseEntry(
+            id: "product-variant-picker",
+            title: "Product Variant Picker",
+            category: "Commerce",
+            summary: "Color dots and size chips for a product page, where sizes out of stock for the chosen color are struck through and a line shows how many are left.",
+            keywords: ["variant picker", "color swatch", "size selector", "product options", "out of stock", "low stock", "shop", "ecommerce", "selector de variantes", "muestra de color", "selector de talla", "opciones de producto", "agotado", "pocas unidades", "tienda", "comercio electrónico"],
+            minIOS: "18.0",
+            demo: { AnyView(ProductVariantPickerDemo()) }
+        ),
+        ShowcaseEntry(
             id: "promo-code-field",
             title: "Promo Code Field",
             category: "Commerce",
@@ -628,6 +889,15 @@ enum ComponentRegistry {
             keywords: ["promo code", "coupon", "discount code", "voucher", "checkout", "apply", "shake", "validation", "código promocional", "cupón", "código de descuento", "vale", "pago", "aplicar", "sacudida", "validación"],
             minIOS: "18.0",
             demo: { AnyView(PromoCodeFieldDemo()) }
+        ),
+        ShowcaseEntry(
+            id: "seat-selection-map",
+            title: "Seat Selection Map",
+            category: "Commerce",
+            summary: "A cinema seat map with a curved screen, aisles and row letters, where taken seats are crossed out, picked seats bounce, and a bar shows the chosen seats and their total.",
+            keywords: ["seat map", "seat picker", "cinema", "theater", "booking", "tickets", "reservation", "premium seats", "mapa de asientos", "selector de butacas", "cine", "teatro", "reserva", "entradas", "butacas", "asientos premium"],
+            minIOS: "18.0",
+            demo: { AnyView(SeatSelectionMapDemo()) }
         ),
         ShowcaseEntry(
             id: "trial-timeline-paywall",
@@ -693,6 +963,15 @@ enum ComponentRegistry {
             demo: { AnyView(FilterChipGroupDemo()) }
         ),
         ShowcaseEntry(
+            id: "histogram-range-slider",
+            title: "Histogram Range Slider",
+            category: "Controls",
+            summary: "A two-thumb range slider over a histogram that tints the bars in range and counts the results, like a price filter.",
+            keywords: ["histogram slider", "range slider", "price filter", "price histogram", "two thumbs", "min max", "distribution", "filter results", "slider con histograma", "slider de rango", "filtro de precio", "histograma de precios", "dos asas", "mínimo y máximo", "distribución", "filtrar resultados"],
+            minIOS: "18.0",
+            demo: { AnyView(HistogramRangeSliderDemo()) }
+        ),
+        ShowcaseEntry(
             id: "icon-switch-toggle-style",
             title: "Icon Switch Toggle Style",
             category: "Controls",
@@ -702,6 +981,15 @@ enum ComponentRegistry {
             demo: { AnyView(IconSwitchToggleStyleDemo()) }
         ),
         ShowcaseEntry(
+            id: "neumorphic-controls",
+            title: "Neumorphic Controls",
+            category: "Controls",
+            summary: "Soft UI controls on a matching background: a button style, a toggle style and a round icon button, drawn with light and dark shadows that follow the color scheme.",
+            keywords: ["neumorphism", "neumorphic", "soft ui", "button style", "toggle style", "inner shadow", "smart home", "icon button", "neumorfismo", "neumórfico", "interfaz suave", "estilo de botón", "estilo de interruptor", "sombra interior", "casa inteligente", "botón de icono"],
+            minIOS: "18.0",
+            demo: { AnyView(NeumorphicControlsDemo()) }
+        ),
+        ShowcaseEntry(
             id: "range-slider",
             title: "Range Slider",
             category: "Controls",
@@ -709,6 +997,15 @@ enum ComponentRegistry {
             keywords: ["range slider", "double slider", "two thumbs", "price filter", "min max", "dual slider", "interval", "slider de rango", "doble slider", "dos asas", "filtro de precio", "mínimo y máximo", "intervalo", "deslizador"],
             minIOS: "18.0",
             demo: { AnyView(RangeSliderDemo()) }
+        ),
+        ShowcaseEntry(
+            id: "rotary-knob",
+            title: "Rotary Knob",
+            category: "Controls",
+            summary: "A round knob turned by dragging around it, with tick marks, a value arc, detents with haptics and a readout, in a flat or raised style.",
+            keywords: ["rotary knob", "dial", "potentiometer", "volume knob", "audio control", "circular control", "detents", "mixer", "perilla", "potenciómetro", "dial", "control de volumen", "mando giratorio", "control de audio", "mezclador", "rueda"],
+            minIOS: "18.0",
+            demo: { AnyView(RotaryKnobDemo()) }
         ),
         ShowcaseEntry(
             id: "ruler-scroll-picker",
@@ -765,6 +1062,15 @@ enum ComponentRegistry {
             demo: { AnyView(SwipeToConfirmSliderDemo()) }
         ),
         ShowcaseEntry(
+            id: "thermostat-dial",
+            title: "Thermostat Dial",
+            category: "Controls",
+            summary: "A thermostat dial with a blue-to-orange arc, a draggable thumb in half-degree steps, plus and minus buttons, the room temperature and a heating or cooling glow.",
+            keywords: ["thermostat", "temperature dial", "smart home", "heating", "cooling", "climate control", "circular slider", "hvac", "termostato", "dial de temperatura", "casa inteligente", "calefacción", "refrigeración", "climatización", "control circular", "temperatura"],
+            minIOS: "18.0",
+            demo: { AnyView(ThermostatDialDemo()) }
+        ),
+        ShowcaseEntry(
             id: "tick-mark-slider",
             title: "Tick Mark Slider",
             category: "Controls",
@@ -775,6 +1081,15 @@ enum ComponentRegistry {
                 guard #available(iOS 26.0, *) else { return nil }
                 return AnyView(TickMarkSliderDemo())
             }
+        ),
+        ShowcaseEntry(
+            id: "vertical-fill-slider",
+            title: "Vertical Fill Slider",
+            category: "Controls",
+            summary: "A tall rounded slider that fills from the bottom like a control center tile, with a symbol that follows the level and a stretch past the ends.",
+            keywords: ["vertical slider", "volume slider", "brightness slider", "control center", "fill slider", "tall slider", "rubber band", "level control", "slider vertical", "control de volumen", "control de brillo", "centro de control", "deslizador vertical", "barra de nivel", "efecto elástico", "nivel"],
+            minIOS: "18.0",
+            demo: { AnyView(VerticalFillSliderDemo()) }
         ),
         ShowcaseEntry(
             id: "weekday-segmented-picker",
@@ -804,6 +1119,15 @@ enum ComponentRegistry {
             demo: { AnyView(DrawingPadUndoRedoDemo()) }
         ),
         ShowcaseEntry(
+            id: "node-connector-canvas",
+            title: "Node Connector Canvas",
+            category: "Drawing",
+            summary: "A small node editor on a dotted grid: drag nodes around, draw bezier wires from an output to an input, and refuse cycles and repeated wires.",
+            keywords: ["node editor", "node graph", "connect nodes", "bezier wire", "flow editor", "workflow builder", "automation", "diagram", "drag to connect", "editor de nodos", "grafo de nodos", "conectar nodos", "cable bézier", "editor de flujo", "constructor de flujos", "automatización", "diagrama", "arrastrar para conectar"],
+            minIOS: "18.0",
+            demo: { AnyView(NodeConnectorCanvasDemo()) }
+        ),
+        ShowcaseEntry(
             id: "path-trim-draw-on",
             title: "Path Trim Draw On",
             category: "Drawing",
@@ -811,6 +1135,15 @@ enum ComponentRegistry {
             keywords: ["path", "trim", "draw", "logo", "stroke", "shape", "line animation", "trazado", "dibujar", "logo", "trazo", "forma", "animación de línea"],
             minIOS: "18.0",
             demo: { AnyView(PathTrimDrawOnDemo()) }
+        ),
+        ShowcaseEntry(
+            id: "pixel-art-canvas",
+            title: "Pixel Art Canvas",
+            category: "Drawing",
+            summary: "A pixel art editor with a palette, eraser, paint bucket, undo and a live thumbnail, whose grid is a Codable value of color indices.",
+            keywords: ["pixel art", "sprite editor", "pixel grid", "paint bucket", "flood fill", "drawing", "palette", "undo", "pixel art", "editor de sprites", "cuadrícula de píxeles", "bote de pintura", "relleno", "dibujo", "paleta", "deshacer"],
+            minIOS: "18.0",
+            demo: { AnyView(PixelArtCanvasDemo()) }
         ),
         ShowcaseEntry(
             id: "polygon-morph-shape",
@@ -831,6 +1164,15 @@ enum ComponentRegistry {
             demo: { AnyView(SignaturePadDemo()) }
         ),
         ShowcaseEntry(
+            id: "animated-beam-connector",
+            title: "Animated Beam Connector",
+            category: "Effects",
+            summary: "Curved lines that join any views by id, with a bright pulse of gradient travelling along each one, like a diagram of services connected to a hub.",
+            keywords: ["beam", "connector", "animated line", "hub diagram", "integrations", "node graph", "curved path", "pulse", "haz", "conector", "línea animada", "diagrama de nodos", "integraciones", "grafo", "curva", "pulso"],
+            minIOS: "18.0",
+            demo: { AnyView(AnimatedBeamConnectorDemo()) }
+        ),
+        ShowcaseEntry(
             id: "blurred-image-backdrop",
             title: "Blurred Image Backdrop",
             category: "Effects",
@@ -847,6 +1189,15 @@ enum ComponentRegistry {
             keywords: ["border", "beam", "glow", "highlight", "light", "animated border", "outline", "borde", "haz", "brillo", "resplandor", "luz", "borde animado", "contorno"],
             minIOS: "18.0",
             demo: { AnyView(BorderBeamModifierDemo()) }
+        ),
+        ShowcaseEntry(
+            id: "crt-screen-shader",
+            title: "CRT Screen Shader",
+            category: "Effects",
+            summary: "A view modifier that makes any view look like an old tube screen, with curved glass, scanlines, an RGB grille, a vignette and a faint flicker, switched on with a power-on sweep by a Metal shader.",
+            keywords: ["crt", "retro", "scanlines", "tube screen", "terminal", "shader", "metal", "vintage monitor", "crt", "retro", "líneas de escaneo", "pantalla de tubo", "terminal", "shader", "metal", "monitor antiguo"],
+            minIOS: "18.0",
+            demo: { AnyView(CRTScreenShaderDemo()) }
         ),
         ShowcaseEntry(
             id: "chromatic-glitch-shader",
@@ -885,6 +1236,15 @@ enum ComponentRegistry {
             demo: { AnyView(ConfettiBurstDemo()) }
         ),
         ShowcaseEntry(
+            id: "dither-shader-effect",
+            title: "Dither Shader Effect",
+            category: "Effects",
+            summary: "A view modifier that draws a view through an ordered Bayer dither, in a one-bit pair of colors or a few levels per channel, with chunky dots and a slow shimmer, drawn by a Metal shader.",
+            keywords: ["dither", "bayer", "one bit", "retro", "pixel art", "shader", "metal", "halftone", "posterize", "tramado", "dither", "bayer", "un bit", "retro", "pixel art", "shader", "metal", "posterizar"],
+            minIOS: "18.0",
+            demo: { AnyView(DitherShaderEffectDemo()) }
+        ),
+        ShowcaseEntry(
             id: "fireworks-burst",
             title: "Fireworks Burst",
             category: "Effects",
@@ -921,6 +1281,15 @@ enum ComponentRegistry {
             demo: { AnyView(Globe3DWireframeDemo()) }
         ),
         ShowcaseEntry(
+            id: "icon-cloud-sphere",
+            title: "Icon Cloud Sphere",
+            category: "Effects",
+            summary: "A cloud of symbols on a slowly turning 3D sphere, drawn with perspective in one Canvas, that spins with a drag and turns a tapped symbol to the front.",
+            keywords: ["icon cloud", "tag cloud", "sphere", "3d", "globe", "perspective", "rotate", "fibonacci", "inertia", "canvas", "nube de iconos", "nube de etiquetas", "esfera", "3d", "globo", "perspectiva", "girar", "fibonacci", "inercia", "canvas"],
+            minIOS: "18.0",
+            demo: { AnyView(IconCloudSphereDemo()) }
+        ),
+        ShowcaseEntry(
             id: "intelligence-glow-border",
             title: "Intelligence Glow Border",
             category: "Effects",
@@ -937,6 +1306,15 @@ enum ComponentRegistry {
             keywords: ["jiggle", "wobble", "shake", "edit mode", "home screen", "icons", "modifier", "temblor", "sacudir", "vibrar", "modo edición", "pantalla de inicio", "iconos", "modificador"],
             minIOS: "18.0",
             demo: { AnyView(JiggleEditModifierDemo()) }
+        ),
+        ShowcaseEntry(
+            id: "magnifier-loupe-shader",
+            title: "Magnifier Loupe Shader",
+            category: "Effects",
+            summary: "A view modifier that shows a round magnifying loupe above the finger, with a lens bulge, a glass rim and a soft shadow, drawn by a Metal shader.",
+            keywords: ["magnifier", "loupe", "magnifying glass", "zoom", "lens", "shader", "metal", "layer effect", "fisheye", "lupa", "aumento", "zoom", "lente", "ampliar", "shader", "metal", "efecto de capa", "ojo de pez"],
+            minIOS: "18.0",
+            demo: { AnyView(MagnifierLoupeShaderDemo()) }
         ),
         ShowcaseEntry(
             id: "metaball-lava-lamp",
@@ -1020,6 +1398,24 @@ enum ComponentRegistry {
             demo: { AnyView(VoiceOrbDemo()) }
         ),
         ShowcaseEntry(
+            id: "achievement-badge-unlock",
+            title: "Achievement Badge Unlock",
+            category: "Feedback",
+            summary: "A scalloped medal on a ribbon that flips from grey to color when an achievement unlocks, with a shine, a burst of sparks and a ring of progress.",
+            keywords: ["achievement", "badge", "medal", "unlock", "gamification", "reward", "progress ring", "flip", "logro", "insignia", "medalla", "desbloquear", "gamificación", "recompensa", "anillo de progreso", "giro"],
+            minIOS: "18.0",
+            demo: { AnyView(AchievementBadgeUnlockDemo()) }
+        ),
+        ShowcaseEntry(
+            id: "alert-dialog-card",
+            title: "Alert Dialog Card",
+            category: "Feedback",
+            summary: "A custom alert presented with a binding: a dimmed backdrop and a card with a symbol, a title, a message and one or two buttons, one of them destructive.",
+            keywords: ["alert", "dialog", "confirmation", "destructive", "modal", "popup", "custom alert", "backdrop", "alerta", "diálogo", "confirmación", "destructivo", "modal", "ventana emergente", "alerta personalizada", "fondo oscurecido"],
+            minIOS: "18.0",
+            demo: { AnyView(AlertDialogCardDemo()) }
+        ),
+        ShowcaseEntry(
             id: "animated-badge-count",
             title: "Animated Badge Count",
             category: "Feedback",
@@ -1056,6 +1452,24 @@ enum ComponentRegistry {
             demo: { AnyView(EmptyStatePlaceholderDemo()) }
         ),
         ShowcaseEntry(
+            id: "inline-banner-alert",
+            title: "Inline Banner Alert",
+            category: "Feedback",
+            summary: "An inline banner in four tones, with an optional action and close button, that collapses out of the layout when dismissed.",
+            keywords: ["banner", "alert", "inline alert", "callout", "warning", "error message", "notice", "dismissible", "banner", "alerta", "alerta en línea", "aviso", "advertencia", "mensaje de error", "notificación", "descartable"],
+            minIOS: "18.0",
+            demo: { AnyView(InlineBannerAlertDemo()) }
+        ),
+        ShowcaseEntry(
+            id: "loading-state-container",
+            title: "Loading State Container",
+            category: "Feedback",
+            summary: "A container that crossfades between a shimmering placeholder, the loaded content, an empty state and a failure with Retry, and can run an async load for you.",
+            keywords: ["loading state", "empty state", "error state", "retry", "placeholder", "skeleton", "async load", "content unavailable", "estado de carga", "estado vacío", "estado de error", "reintentar", "marcador de posición", "esqueleto", "carga asíncrona", "contenido no disponible"],
+            minIOS: "18.0",
+            demo: { AnyView(LoadingStateContainerDemo()) }
+        ),
+        ShowcaseEntry(
             id: "notification-stack",
             title: "Notification Stack",
             category: "Feedback",
@@ -1063,6 +1477,24 @@ enum ComponentRegistry {
             keywords: ["notification stack", "lock screen", "grouped notifications", "expand", "collapse", "pile", "swipe to clear", "pila de notificaciones", "pantalla de bloqueo", "notificaciones agrupadas", "expandir", "contraer", "montón", "deslizar para borrar"],
             minIOS: "18.0",
             demo: { AnyView(NotificationStackDemo()) }
+        ),
+        ShowcaseEntry(
+            id: "poll-voting-card",
+            title: "Poll Voting Card",
+            category: "Feedback",
+            summary: "A poll card whose options are buttons and whose results stay hidden until you vote, then grow in as bars with rolling percentages, a checkmark on your choice and the leader in bold.",
+            keywords: ["poll", "vote", "survey", "voting results", "percentage bar", "social feed", "options", "quiz", "encuesta", "votación", "votar", "resultados", "barra de porcentaje", "red social", "opciones", "sondeo"],
+            minIOS: "18.0",
+            demo: { AnyView(PollVotingCardDemo()) }
+        ),
+        ShowcaseEntry(
+            id: "rating-breakdown-summary",
+            title: "Rating Breakdown Summary",
+            category: "Feedback",
+            summary: "A store-style review summary with the average, half stars and five bars that fill in sequence and filter by rating on a tap.",
+            keywords: ["rating summary", "review breakdown", "star distribution", "average rating", "histogram", "reviews filter", "half stars", "store reviews", "resumen de valoraciones", "desglose de reseñas", "distribución de estrellas", "valoración media", "histograma", "filtro de reseñas", "medias estrellas", "reseñas de tienda"],
+            minIOS: "18.0",
+            demo: { AnyView(RatingBreakdownSummaryDemo()) }
         ),
         ShowcaseEntry(
             id: "rating-stars",
@@ -1081,6 +1513,15 @@ enum ComponentRegistry {
             keywords: ["shake", "error", "validation", "form", "keyframes", "wiggle", "invalid input", "wrong password", "agitar", "sacudir", "error", "validación", "formulario", "fotogramas clave", "entrada no válida", "temblar", "contraseña incorrecta", "fallo"],
             minIOS: "18.0",
             demo: { AnyView(ShakeErrorModifierDemo()) }
+        ),
+        ShowcaseEntry(
+            id: "streak-flame-counter",
+            title: "Streak Flame Counter",
+            category: "Feedback",
+            summary: "A streak counter with a swaying flame drawn in code that swells and throws sparks when the count goes up, dims when at risk and greys out when lost, over a row of the last seven days.",
+            keywords: ["streak", "flame", "fire", "habit", "daily goal", "counter", "gamification", "week", "racha", "llama", "fuego", "hábito", "objetivo diario", "contador", "gamificación", "semana"],
+            minIOS: "18.0",
+            demo: { AnyView(StreakFlameCounterDemo()) }
         ),
         ShowcaseEntry(
             id: "toast-banner",
@@ -1126,6 +1567,15 @@ enum ComponentRegistry {
             keywords: ["swipe", "row", "complete", "task", "to do", "checkmark", "list", "deslizar", "fila", "completar", "tarea", "pendiente", "marca de verificación", "lista"],
             minIOS: "18.0",
             demo: { AnyView(CompletionSwipeRowDemo()) }
+        ),
+        ShowcaseEntry(
+            id: "corner-peel-reveal",
+            title: "Corner Peel Reveal",
+            category: "Gestures",
+            summary: "A card whose corner peels back like a sticker, folding over with a shaded paper back to reveal what lies beneath it.",
+            keywords: ["peel", "sticker", "page curl", "fold", "reveal", "coupon", "drag", "corner", "despegar", "pegatina", "doblar página", "pliegue", "revelar", "cupón", "arrastrar", "esquina"],
+            minIOS: "18.0",
+            demo: { AnyView(CornerPeelRevealDemo()) }
         ),
         ShowcaseEntry(
             id: "double-tap-heart-overlay",
@@ -1212,6 +1662,15 @@ enum ComponentRegistry {
             demo: { AnyView(SwipeActionRowDemo()) }
         ),
         ShowcaseEntry(
+            id: "transformable-sticker-board",
+            title: "Transformable Sticker Board",
+            category: "Gestures",
+            summary: "A board of stickers you drag, pinch and twist, with a selection frame whose handles delete, resize and rotate, and a tray that adds more.",
+            keywords: ["sticker", "drag", "pinch", "rotate", "resize", "transform", "photo editor", "canvas", "handles", "pegatina", "arrastrar", "pellizcar", "rotar", "redimensionar", "transformar", "editor de fotos", "lienzo", "tiradores"],
+            minIOS: "18.0",
+            demo: { AnyView(TransformableStickerBoardDemo()) }
+        ),
+        ShowcaseEntry(
             id: "glass-action-menu",
             title: "Glass Action Menu",
             category: "Glass",
@@ -1233,6 +1692,18 @@ enum ComponentRegistry {
             demo: {
                 guard #available(iOS 26.0, *) else { return nil }
                 return AnyView(GlassButtonGalleryDemo())
+            }
+        ),
+        ShowcaseEntry(
+            id: "glass-morph-transition",
+            title: "Glass Morph Transition",
+            category: "Glass",
+            summary: "A row of Liquid Glass tools that merges into one capsule and splits apart, with a matched geometry, materialize or identity transition to compare.",
+            keywords: ["liquid glass", "glass", "glass effect transition", "morph", "merge", "split", "toolbar", "matched geometry", "cristal líquido", "cristal", "transición", "transformación", "fusionar", "dividir", "barra de herramientas", "materializar"],
+            minIOS: "26.0",
+            demo: {
+                guard #available(iOS 26.0, *) else { return nil }
+                return AnyView(GlassMorphTransitionDemo())
             }
         ),
         ShowcaseEntry(
@@ -1347,6 +1818,15 @@ enum ComponentRegistry {
             demo: { AnyView(PhotoAdjustmentSlidersDemo()) }
         ),
         ShowcaseEntry(
+            id: "photo-collage-grid",
+            title: "Photo Collage Grid",
+            category: "Images",
+            summary: "A message-style photo collage whose mosaic follows the number of tiles, with a plus-N label on the last tile for the photos it leaves out.",
+            keywords: ["photo collage", "photo grid", "mosaic", "chat photos", "message attachments", "album", "gallery", "image grid", "collage de fotos", "cuadrícula de fotos", "mosaico", "fotos del chat", "adjuntos de mensaje", "álbum", "galería", "rejilla de imágenes"],
+            minIOS: "18.0",
+            demo: { AnyView(PhotoCollageGridDemo()) }
+        ),
+        ShowcaseEntry(
             id: "photo-filter-presets",
             title: "Photo Filter Presets",
             category: "Images",
@@ -1374,6 +1854,15 @@ enum ComponentRegistry {
             demo: { AnyView(PhotoMultiSelectGridDemo()) }
         ),
         ShowcaseEntry(
+            id: "qr-code-card",
+            title: "QR Code Card",
+            category: "Images",
+            summary: "A card that turns a text into a sharp QR code with Core Image, in a color of your choice, with a quiet zone and an optional symbol badge at the center.",
+            keywords: ["qr code", "qr generator", "share profile", "barcode", "scan", "core image", "badge", "link", "código qr", "generador qr", "compartir perfil", "código de barras", "escanear", "core image", "insignia", "enlace"],
+            minIOS: "18.0",
+            demo: { AnyView(QRCodeCardDemo()) }
+        ),
+        ShowcaseEntry(
             id: "scattered-photo-board",
             title: "Scattered Photo Board",
             category: "Images",
@@ -1381,6 +1870,24 @@ enum ComponentRegistry {
             keywords: ["photo board", "polaroid", "scattered", "collage", "drag", "bring to front", "moodboard", "tablero de fotos", "polaroid", "dispersas", "collage", "arrastrar", "traer al frente"],
             minIOS: "18.0",
             demo: { AnyView(ScatteredPhotoBoardDemo()) }
+        ),
+        ShowcaseEntry(
+            id: "thumbnail-strip-gallery",
+            title: "Thumbnail Strip Gallery",
+            category: "Images",
+            summary: "A paged picture gallery with a strip of thumbnails under it, kept in sync both ways by a sliding ring and a counter.",
+            keywords: ["gallery", "thumbnails", "product photos", "image pager", "carousel", "photo strip", "paging", "scroll position", "galería", "miniaturas", "fotos de producto", "paginador de imágenes", "carrusel", "tira de fotos", "paginación", "posición de desplazamiento"],
+            minIOS: "18.0",
+            demo: { AnyView(ThumbnailStripGalleryDemo()) }
+        ),
+        ShowcaseEntry(
+            id: "amount-entry-keypad",
+            title: "Amount Entry Keypad",
+            category: "Inputs",
+            summary: "A large money amount that shrinks as it grows, over a springy keypad with quick-add chips, a maximum that shakes and hold-to-clear delete.",
+            keywords: ["amount", "keypad", "money", "currency", "send money", "payment", "number pad", "price entry", "importe", "teclado numérico", "dinero", "moneda", "enviar dinero", "pago", "cantidad", "introducir precio"],
+            minIOS: "18.0",
+            demo: { AnyView(AmountEntryKeypadDemo()) }
         ),
         ShowcaseEntry(
             id: "character-count-text-editor",
@@ -1408,6 +1915,15 @@ enum ComponentRegistry {
             keywords: ["color picker", "swatches", "palette", "selection", "ring", "theme", "accent color", "selector de color", "muestras", "paleta", "selección", "anillo", "tema", "color de acento"],
             minIOS: "18.0",
             demo: { AnyView(ColorSwatchPickerDemo()) }
+        ),
+        ShowcaseEntry(
+            id: "credit-card-form",
+            title: "Credit Card Form",
+            category: "Inputs",
+            summary: "A payment card form with a live card preview that groups the number as it is typed, checks it with Luhn and the expiry, and turns over for the security code.",
+            keywords: ["credit card", "payment form", "card number", "checkout", "luhn", "expiry date", "security code", "card flip", "tarjeta de crédito", "formulario de pago", "número de tarjeta", "pago", "luhn", "fecha de caducidad", "código de seguridad", "girar tarjeta"],
+            minIOS: "18.0",
+            demo: { AnyView(CreditCardFormDemo()) }
         ),
         ShowcaseEntry(
             id: "floating-label-text-field",
@@ -1464,6 +1980,24 @@ enum ComponentRegistry {
             demo: { AnyView(PasswordStrengthFieldDemo()) }
         ),
         ShowcaseEntry(
+            id: "pattern-lock-grid",
+            title: "Pattern Lock Grid",
+            category: "Inputs",
+            summary: "A three by three grid of dots joined with a drag to unlock, which turns green when the pattern is right and red, shaking, when it is wrong.",
+            keywords: ["pattern lock", "unlock pattern", "lock screen", "dot grid", "gesture password", "connect the dots", "drag gesture", "app lock", "patrón de desbloqueo", "desbloquear", "pantalla de bloqueo", "cuadrícula de puntos", "contraseña con gesto", "unir puntos", "gesto de arrastre", "bloqueo de app"],
+            minIOS: "18.0",
+            demo: { AnyView(PatternLockGridDemo()) }
+        ),
+        ShowcaseEntry(
+            id: "phone-number-field",
+            title: "Phone Number Field",
+            category: "Inputs",
+            summary: "A phone number field with a searchable country picker that formats the number as it is typed and reports it in international form with a validity flag.",
+            keywords: ["phone number", "telephone", "country code", "dial code", "country picker", "flag", "sign up", "international", "número de teléfono", "teléfono", "prefijo", "código de país", "selector de país", "bandera", "registro", "internacional"],
+            minIOS: "18.0",
+            demo: { AnyView(PhoneNumberFieldDemo()) }
+        ),
+        ShowcaseEntry(
             id: "rich-text-editor",
             title: "Rich Text Editor",
             category: "Inputs",
@@ -1492,6 +2026,15 @@ enum ComponentRegistry {
             keywords: ["tags", "token field", "chips input", "tag editor", "labels", "keywords", "multi value", "etiquetas", "campo de etiquetas", "chips", "tokens", "palabras clave", "editor de etiquetas", "varios valores"],
             minIOS: "18.0",
             demo: { AnyView(TagInputFieldDemo()) }
+        ),
+        ShowcaseEntry(
+            id: "username-availability-field",
+            title: "Username Availability Field",
+            category: "Inputs",
+            summary: "A lowercase username field that checks local rules and then availability after a pause in typing, with a spinner, a checkmark or the reason a name cannot be used.",
+            keywords: ["username", "availability", "sign up", "debounce", "async validation", "handle", "text field", "taken", "nombre de usuario", "disponibilidad", "registro", "debounce", "validación asíncrona", "alias", "campo de texto", "ocupado"],
+            minIOS: "18.0",
+            demo: { AnyView(UsernameAvailabilityFieldDemo()) }
         ),
         ShowcaseEntry(
             id: "validated-text-field",
@@ -1566,6 +2109,15 @@ enum ComponentRegistry {
             demo: { AnyView(BentoGridLayoutDemo()) }
         ),
         ShowcaseEntry(
+            id: "card-fan-hand",
+            title: "Card Fan Hand",
+            category: "Layouts",
+            summary: "A hand of cards fanned along an arc by a custom Layout, where touching a card lifts it and dragging it up plays it.",
+            keywords: ["card fan", "hand of cards", "card game", "arc layout", "custom layout", "drag to play", "fanned cards", "deck", "abanico de cartas", "mano de cartas", "juego de cartas", "diseño en arco", "diseño personalizado", "arrastrar para jugar", "cartas en abanico", "baraja"],
+            minIOS: "18.0",
+            demo: { AnyView(CardFanHandDemo()) }
+        ),
+        ShowcaseEntry(
             id: "flow-tags-layout",
             title: "Flow Tags Layout",
             category: "Layouts",
@@ -1573,6 +2125,24 @@ enum ComponentRegistry {
             keywords: ["flow layout", "tags", "wrap", "chips", "custom layout", "line break", "tag cloud", "etiquetas", "ajuste de línea", "diseño fluido", "chips", "diseño personalizado", "nube de etiquetas"],
             minIOS: "18.0",
             demo: { AnyView(FlowTagsLayoutDemo()) }
+        ),
+        ShowcaseEntry(
+            id: "honeycomb-layout",
+            title: "Honeycomb Layout",
+            category: "Layouts",
+            summary: "A custom Layout that packs any views as rounded hexagons in interlocking rows, with an optional focus that grows the cells near the middle of the scroll view.",
+            keywords: ["honeycomb", "hexagon", "hex grid", "custom layout", "bubble launcher", "app grid", "scroll scale", "interlocking rows", "panal", "hexágono", "cuadrícula hexagonal", "diseño personalizado", "lanzador de burbujas", "rejilla de apps", "escala al desplazar", "filas entrelazadas"],
+            minIOS: "18.0",
+            demo: { AnyView(HoneycombLayoutDemo()) }
+        ),
+        ShowcaseEntry(
+            id: "justified-photo-grid",
+            title: "Justified Photo Grid",
+            category: "Layouts",
+            summary: "A custom layout that fills each row with photos of one height, keeping each aspect ratio and scaling the row to span the width, like a photo library.",
+            keywords: ["justified grid", "photo grid", "gallery", "custom layout", "aspect ratio", "rows", "photo library", "flickr", "cuadrícula justificada", "cuadrícula de fotos", "galería", "diseño personalizado", "relación de aspecto", "filas", "fototeca"],
+            minIOS: "18.0",
+            demo: { AnyView(JustifiedPhotoGridDemo()) }
         ),
         ShowcaseEntry(
             id: "kanban-board",
@@ -1677,6 +2247,15 @@ enum ComponentRegistry {
             demo: { AnyView(LoadMoreFooterDemo()) }
         ),
         ShowcaseEntry(
+            id: "podium-leaderboard",
+            title: "Podium Leaderboard",
+            category: "Lists",
+            summary: "A leaderboard whose top three rise on a podium with a crown for the first, and the rest follow as ranked rows that reorder with a spring as scores roll.",
+            keywords: ["leaderboard", "podium", "ranking", "top three", "scoreboard", "high scores", "league table", "gamification", "clasificación", "podio", "ranking", "los tres primeros", "marcador", "puntuaciones", "tabla de liga", "gamificación"],
+            minIOS: "18.0",
+            demo: { AnyView(PodiumLeaderboardDemo()) }
+        ),
+        ShowcaseEntry(
             id: "reorderable-card-list",
             title: "Reorderable Card List",
             category: "Lists",
@@ -1701,6 +2280,15 @@ enum ComponentRegistry {
             }
         ),
         ShowcaseEntry(
+            id: "sortable-data-table",
+            title: "Sortable Data Table",
+            category: "Lists",
+            summary: "A data table for a phone whose headers sort the rows up or down, with striped rows, a pinned header and a pinned first column while the rest scrolls sideways.",
+            keywords: ["data table", "sortable table", "sort by column", "spreadsheet", "grid", "frozen column", "sticky header", "zebra stripes", "tabla de datos", "tabla ordenable", "ordenar por columna", "hoja de cálculo", "cuadrícula", "columna fija", "cabecera fija", "filas alternas"],
+            minIOS: "18.0",
+            demo: { AnyView(SortableDataTableDemo()) }
+        ),
+        ShowcaseEntry(
             id: "sticky-section-headers",
             title: "Sticky Section Headers",
             category: "Lists",
@@ -1720,6 +2308,24 @@ enum ComponentRegistry {
                 guard #available(iOS 27.0, *) else { return nil }
                 return AnyView(SwipeActionCardsDemo())
             }
+        ),
+        ShowcaseEntry(
+            id: "totp-code-row",
+            title: "TOTP Code Row",
+            category: "Lists",
+            summary: "An authenticator row that computes a real time-based one-time code from a secret, with a ring that empties as it expires, a red pulse at the end and a tap to copy.",
+            keywords: ["totp", "one-time password", "authenticator", "two-factor", "2fa code", "verification code", "countdown ring", "copy code", "totp", "contraseña de un solo uso", "autenticador", "doble factor", "código 2fa", "código de verificación", "anillo de cuenta atrás", "copiar código"],
+            minIOS: "18.0",
+            demo: { AnyView(TOTPCodeRowDemo()) }
+        ),
+        ShowcaseEntry(
+            id: "todo-checklist",
+            title: "Todo Checklist",
+            category: "Lists",
+            summary: "A to-do checklist that strikes a task through, moves it to a collapsible Completed section and tracks progress with a slim bar.",
+            keywords: ["todo", "to-do list", "checklist", "checkbox", "strikethrough", "tasks", "progress", "completed", "shopping list", "lista de tareas", "checklist", "casilla", "tachado", "tareas", "progreso", "completadas", "lista de la compra"],
+            minIOS: "18.0",
+            demo: { AnyView(TodoChecklistDemo()) }
         ),
         ShowcaseEntry(
             id: "arc-segments-loader",
@@ -1747,6 +2353,33 @@ enum ComponentRegistry {
             keywords: ["loader", "dots", "pulse", "typing indicator", "chat", "loading", "cargador", "puntos", "pulso", "escribiendo", "chat", "carga", "cargando"],
             minIOS: "18.0",
             demo: { AnyView(DotsPulseLoaderDemo()) }
+        ),
+        ShowcaseEntry(
+            id: "hourglass-loader",
+            title: "Hourglass Loader",
+            category: "Loaders",
+            summary: "An hourglass drawn in code whose sand drains into a growing mound and flips over with a spring, or shows real progress.",
+            keywords: ["hourglass", "sand", "loader", "timer", "progress", "waiting", "flip", "sand clock", "reloj de arena", "arena", "cargador", "temporizador", "progreso", "espera", "girar", "carga"],
+            minIOS: "18.0",
+            demo: { AnyView(HourglassLoaderDemo()) }
+        ),
+        ShowcaseEntry(
+            id: "image-resolve-loader",
+            title: "Image Resolve Loader",
+            category: "Loaders",
+            summary: "A placeholder for a picture being generated or loaded that resolves from a coarse, blurred mosaic in its own colors into the sharp content, with a shimmer, a progress label and a short glow.",
+            keywords: ["image loader", "image generation", "pixelated placeholder", "mosaic", "progressive image", "blur up", "ai image", "shimmer", "progress", "cargador de imagen", "generación de imagen", "marcador pixelado", "mosaico", "imagen progresiva", "desenfoque", "imagen con ia", "brillo", "progreso"],
+            minIOS: "18.0",
+            demo: { AnyView(ImageResolveLoaderDemo()) }
+        ),
+        ShowcaseEntry(
+            id: "multi-step-loader",
+            title: "Multi Step Loader",
+            category: "Loaders",
+            summary: "A vertical list of named steps that checks each one off with a drawn checkmark while a spinner marks the current one, advancing by itself or through a binding.",
+            keywords: ["multi step loader", "progress steps", "checklist", "loading steps", "stepper", "order progress", "spinner", "checkmark", "cargador por pasos", "pasos de progreso", "lista de comprobación", "pasos de carga", "progreso del pedido", "indicador de actividad", "marca de verificación"],
+            minIOS: "18.0",
+            demo: { AnyView(MultiStepLoaderDemo()) }
         ),
         ShowcaseEntry(
             id: "orbit-loader",
@@ -1794,6 +2427,15 @@ enum ComponentRegistry {
             demo: { AnyView(MapAnnotationCalloutDemo()) }
         ),
         ShowcaseEntry(
+            id: "map-cards-carousel",
+            title: "Map Cards Carousel",
+            category: "Maps",
+            summary: "A map with a carousel of place cards at the bottom, in sync both ways: swiping to a card flies the camera to its marker, and tapping a marker scrolls to its card.",
+            keywords: ["map carousel", "place cards", "map cards", "mapkit", "markers", "snap scrolling", "points of interest", "store locator", "carrusel en el mapa", "tarjetas de lugares", "tarjetas sobre el mapa", "mapkit", "marcadores", "desplazamiento con imán", "puntos de interés", "buscador de tiendas"],
+            minIOS: "18.0",
+            demo: { AnyView(MapCardsCarouselDemo()) }
+        ),
+        ShowcaseEntry(
             id: "map-cluster-annotations",
             title: "Map Cluster Annotations",
             category: "Maps",
@@ -1839,6 +2481,24 @@ enum ComponentRegistry {
             demo: { AnyView(AudioPlayerCardDemo()) }
         ),
         ShowcaseEntry(
+            id: "camera-zoom-dial",
+            title: "Camera Zoom Dial",
+            category: "Media",
+            summary: "A camera zoom control: lens buttons that jump to a factor, and a curved dial that opens on drag and turns on a logarithmic scale, snapping at each lens.",
+            keywords: ["camera", "zoom", "zoom dial", "lens picker", "logarithmic slider", "viewfinder", "haptics", "magnification", "cámara", "zoom", "dial de zoom", "selector de lente", "control logarítmico", "visor", "háptica", "aumento"],
+            minIOS: "18.0",
+            demo: { AnyView(CameraZoomDialDemo()) }
+        ),
+        ShowcaseEntry(
+            id: "chaptered-seek-bar",
+            title: "Chaptered Seek Bar",
+            category: "Media",
+            summary: "A video seek bar split into chapter segments, with a bubble that names the chapter and time while scrubbing.",
+            keywords: ["seek bar", "chapters", "video player", "scrubber", "timeline", "progress bar", "segments", "playback", "barra de reproducción", "capítulos", "reproductor de vídeo", "línea de tiempo", "barra de progreso", "segmentos", "avanzar", "reproducción"],
+            minIOS: "18.0",
+            demo: { AnyView(ChapteredSeekBarDemo()) }
+        ),
+        ShowcaseEntry(
             id: "double-tap-seek-overlay",
             title: "Double Tap Seek Overlay",
             category: "Media",
@@ -1855,6 +2515,15 @@ enum ComponentRegistry {
             keywords: ["mini player", "music player", "expand", "matched geometry", "now playing", "drag", "morph", "minirreproductor", "reproductor de música", "expandir", "arrastrar", "transformación", "reproduciendo"],
             minIOS: "18.0",
             demo: { AnyView(ExpandingMiniPlayerDemo()) }
+        ),
+        ShowcaseEntry(
+            id: "now-playing-bars",
+            title: "Now Playing Bars",
+            category: "Media",
+            summary: "The small equalizer mark next to the track that is playing: thin bars that bounce out of step and settle when paused, sized by the font like a symbol.",
+            keywords: ["now playing", "equalizer", "playing indicator", "audio bars", "music", "playlist", "sound bars", "animated bars", "reproduciendo", "ecualizador", "indicador de reproducción", "barras de audio", "música", "lista de reproducción", "barras de sonido", "barras animadas"],
+            minIOS: "18.0",
+            demo: { AnyView(NowPlayingBarsDemo()) }
         ),
         ShowcaseEntry(
             id: "shutter-capture-button",
@@ -1947,6 +2616,15 @@ enum ComponentRegistry {
             demo: { AnyView(GooeyFloatingMenuDemo()) }
         ),
         ShowcaseEntry(
+            id: "morphing-dock-panel",
+            title: "Morphing Dock Panel",
+            category: "Menus",
+            summary: "A floating pill at the bottom of the screen that springs open into a panel with a text field and morphs back into the pill with a checkmark once sent.",
+            keywords: ["morph", "floating pill", "dock", "feedback box", "quick note", "expanding panel", "spring", "bottom bar", "transformación", "píldora flotante", "dock", "caja de comentarios", "nota rápida", "panel expandible", "muelle", "barra inferior"],
+            minIOS: "18.0",
+            demo: { AnyView(MorphingDockPanelDemo()) }
+        ),
+        ShowcaseEntry(
             id: "animatable-ring",
             title: "Animatable Ring",
             category: "Modern",
@@ -1956,6 +2634,18 @@ enum ComponentRegistry {
             demo: {
                 guard #available(iOS 26.0, *) else { return nil }
                 return AnyView(AnimatableRingDemo())
+            }
+        ),
+        ShowcaseEntry(
+            id: "background-extension-hero",
+            title: "Background Extension Hero",
+            category: "Modern",
+            summary: "A hero header whose artwork continues under the navigation bar, mirrored and blurred by the background extension effect instead of stretched or cropped.",
+            keywords: ["background extension effect", "hero header", "artwork", "detail header", "under navigation bar", "safe area", "mirror blur", "album detail", "efecto de extensión de fondo", "cabecera destacada", "portada", "cabecera de detalle", "bajo la barra de navegación", "área segura", "espejo desenfocado", "detalle de álbum"],
+            minIOS: "26.0",
+            demo: {
+                guard #available(iOS 26.0, *) else { return nil }
+                return AnyView(BackgroundExtensionHeroDemo())
             }
         ),
         ShowcaseEntry(
@@ -2166,6 +2856,42 @@ enum ComponentRegistry {
             demo: { AnyView(TwoPaneSplitLayoutDemo()) }
         ),
         ShowcaseEntry(
+            id: "winding-level-path",
+            title: "Winding Level Path",
+            category: "Navigation",
+            summary: "A level map that scrolls up a path winding from side to side, with finished, current and locked levels grouped in units.",
+            keywords: ["level map", "level select", "learning path", "game map", "progress path", "course map", "units", "gamification", "mapa de niveles", "selector de niveles", "ruta de aprendizaje", "mapa de juego", "camino de progreso", "mapa del curso", "unidades", "gamificación"],
+            minIOS: "18.0",
+            demo: { AnyView(WindingLevelPathDemo()) }
+        ),
+        ShowcaseEntry(
+            id: "calculator-pad",
+            title: "Calculator Pad",
+            category: "Patterns",
+            summary: "A working four-function calculator with round springy keys, a highlighted pending operation, repeated equals, a display that fits long numbers and Decimal math.",
+            keywords: ["calculator", "keypad", "arithmetic", "number pad", "math", "decimal", "split the bill", "pocket calculator", "calculadora", "teclado numérico", "aritmética", "operaciones", "matemáticas", "decimales", "dividir la cuenta", "calculadora de bolsillo"],
+            minIOS: "18.0",
+            demo: { AnyView(CalculatorPadDemo()) }
+        ),
+        ShowcaseEntry(
+            id: "login-sign-up-card",
+            title: "Login Sign Up Card",
+            category: "Patterns",
+            summary: "One card that switches between logging in and signing up, with autofill, a show-password eye, inline validation after the first attempt and a submit button that waits for an async closure.",
+            keywords: ["login", "sign up", "sign in", "authentication", "register", "password", "email", "form validation", "onboarding", "inicio de sesión", "registro", "iniciar sesión", "autenticación", "contraseña", "correo electrónico", "validación de formulario", "crear cuenta"],
+            minIOS: "18.0",
+            demo: { AnyView(LoginSignUpCardDemo()) }
+        ),
+        ShowcaseEntry(
+            id: "payment-success-screen",
+            title: "Payment Success Screen",
+            category: "Patterns",
+            summary: "A payment confirmation screen whose checkmark draws itself in a burst of rings, with the amount, a receipt card under a notched divider, and a failed variant with Try again.",
+            keywords: ["payment success", "payment confirmation", "receipt", "checkout", "checkmark animation", "transaction", "payment failed", "order complete", "pago completado", "confirmación de pago", "recibo", "pago", "animación de check", "transacción", "pago fallido", "pedido completado"],
+            minIOS: "18.0",
+            demo: { AnyView(PaymentSuccessScreenDemo()) }
+        ),
+        ShowcaseEntry(
             id: "permission-primer-screen",
             title: "Permission Primer Screen",
             category: "Patterns",
@@ -2173,6 +2899,24 @@ enum ComponentRegistry {
             keywords: ["permission", "pre-permission", "primer", "notifications", "onboarding", "allow", "privacy", "tracking", "permiso", "pantalla previa", "notificaciones", "bienvenida", "permitir", "privacidad", "seguimiento", "solicitar permiso"],
             minIOS: "18.0",
             demo: { AnyView(PermissionPrimerScreenDemo()) }
+        ),
+        ShowcaseEntry(
+            id: "settings-screen-grouped",
+            title: "Settings Screen Grouped",
+            category: "Patterns",
+            summary: "A settings screen like the system one: a profile row and grouped rows with switches, values that push a detail, pickers and actions, filtered by a search field.",
+            keywords: ["settings screen", "preferences", "grouped list", "form", "settings app", "search settings", "profile row", "toggle row", "pantalla de ajustes", "preferencias", "lista agrupada", "formulario", "app ajustes", "buscar ajustes", "fila de perfil", "fila con interruptor"],
+            minIOS: "18.0",
+            demo: { AnyView(SettingsScreenGroupedDemo()) }
+        ),
+        ShowcaseEntry(
+            id: "terminal-window",
+            title: "Terminal Window",
+            category: "Patterns",
+            summary: "A terminal window that plays a script, typing each command after a blinking cursor and printing its output, with checkmarks, auto scroll, looping and tap to replay.",
+            keywords: ["terminal", "command line", "console", "typing animation", "cli", "code demo", "landing page", "shell", "terminal", "línea de comandos", "consola", "animación de escritura", "cli", "demo de código", "página de inicio", "shell"],
+            minIOS: "18.0",
+            demo: { AnyView(TerminalWindowDemo()) }
         ),
         ShowcaseEntry(
             id: "vertical-timeline",
@@ -2193,6 +2937,24 @@ enum ComponentRegistry {
             demo: { AnyView(WeatherForecastScreenDemo()) }
         ),
         ShowcaseEntry(
+            id: "analog-clock-time-picker",
+            title: "Analog Clock Time Picker",
+            category: "Pickers",
+            summary: "A time picker with a clock face: drag the hand to the hour, then to the minute, with AM and PM or an inner ring for twenty-four hours.",
+            keywords: ["time picker", "clock", "analog clock", "clock face", "alarm", "hour", "minute", "dial", "am pm", "24 hour", "selector de hora", "reloj", "reloj analógico", "esfera", "alarma", "hora", "minutos", "dial", "am pm", "24 horas"],
+            minIOS: "18.0",
+            demo: { AnyView(AnalogClockTimePickerDemo()) }
+        ),
+        ShowcaseEntry(
+            id: "color-wheel-picker",
+            title: "Color Wheel Picker",
+            category: "Pickers",
+            summary: "A color wheel for hue and saturation with a brightness slider, the previous and new color side by side, and a hex code you can copy.",
+            keywords: ["color wheel", "color picker", "hue saturation brightness", "hsb", "hex color", "brightness slider", "swatch", "colour picker", "rueda de color", "selector de color", "tono saturación brillo", "hsb", "color hexadecimal", "control de brillo", "muestra de color", "paleta"],
+            minIOS: "18.0",
+            demo: { AnyView(ColorWheelPickerDemo()) }
+        ),
+        ShowcaseEntry(
             id: "country-picker",
             title: "Country Picker",
             category: "Pickers",
@@ -2211,6 +2973,15 @@ enum ComponentRegistry {
             demo: { AnyView(EmojiPickerDemo()) }
         ),
         ShowcaseEntry(
+            id: "floating-bubble-picker",
+            title: "Floating Bubble Picker",
+            category: "Pickers",
+            summary: "A multi-select picker of floating bubbles that drift without overlapping, grow and fill with color when chosen, and enable Continue past a minimum.",
+            keywords: ["bubble picker", "interests", "multi select", "onboarding", "topics", "genres", "physics", "floating circles", "selector de burbujas", "intereses", "selección múltiple", "onboarding", "temas", "géneros", "física", "círculos flotantes"],
+            minIOS: "18.0",
+            demo: { AnyView(FloatingBubblePickerDemo()) }
+        ),
+        ShowcaseEntry(
             id: "inline-date-picker-disclosure",
             title: "Inline Date Picker Disclosure",
             category: "Pickers",
@@ -2218,6 +2989,24 @@ enum ComponentRegistry {
             keywords: ["date picker", "calendar", "disclosure", "inline", "expand", "collapse", "date", "selector de fecha", "calendario", "desplegable", "en línea", "expandir", "colapsar", "fecha"],
             minIOS: "18.0",
             demo: { AnyView(InlineDatePickerDisclosureDemo()) }
+        ),
+        ShowcaseEntry(
+            id: "month-year-picker",
+            title: "Month Year Picker",
+            category: "Pickers",
+            summary: "A month and year picker with a year header and arrows over a grid of months, where months outside an allowed range are dimmed, for card expiry dates and reports.",
+            keywords: ["month picker", "year picker", "month and year", "card expiry", "expiration date", "billing period", "date picker", "month grid", "selector de mes", "selector de año", "mes y año", "caducidad de tarjeta", "fecha de vencimiento", "periodo de facturación", "selector de fecha", "cuadrícula de meses"],
+            minIOS: "18.0",
+            demo: { AnyView(MonthYearPickerDemo()) }
+        ),
+        ShowcaseEntry(
+            id: "mood-flower-picker",
+            title: "Mood Flower Picker",
+            category: "Pickers",
+            summary: "A seven-step mood slider that morphs a breathing flower from a tight violet star into an open orange blossom and names the feeling.",
+            keywords: ["mood picker", "state of mind", "feeling slider", "emotion tracker", "morphing shape", "flower", "journal", "wellbeing", "selector de ánimo", "estado de ánimo", "slider de emociones", "registro de emociones", "forma que cambia", "flor", "diario", "bienestar"],
+            minIOS: "18.0",
+            demo: { AnyView(MoodFlowerPickerDemo()) }
         ),
         ShowcaseEntry(
             id: "multi-photo-picker-tray",
@@ -2256,6 +3045,24 @@ enum ComponentRegistry {
             demo: { AnyView(BubbleWrapPopDemo()) }
         ),
         ShowcaseEntry(
+            id: "dice-roller",
+            title: "Dice Roller",
+            category: "Playful",
+            summary: "One to four dice drawn as 3D cubes that tumble, bounce and land on random values, with the total, the last rolls and a seedable generator.",
+            keywords: ["dice", "roll dice", "random number", "board game", "3d cube", "tumble", "seeded random", "game night", "dados", "tirar dados", "número aleatorio", "juego de mesa", "cubo 3d", "rodar", "aleatorio con semilla", "noche de juegos"],
+            minIOS: "18.0",
+            demo: { AnyView(DiceRollerDemo()) }
+        ),
+        ShowcaseEntry(
+            id: "game-of-life-grid",
+            title: "Game Of Life Grid",
+            category: "Playful",
+            summary: "Conway's Game of Life on a wrapping grid you draw on, with play, step, speed, random, clear and classic patterns, and cells that fade in and out.",
+            keywords: ["game of life", "conway", "cellular automaton", "simulation", "glider", "pixel grid", "canvas", "generations", "juego de la vida", "conway", "autómata celular", "simulación", "planeador", "cuadrícula", "canvas", "generaciones"],
+            minIOS: "18.0",
+            demo: { AnyView(GameOfLifeGridDemo()) }
+        ),
+        ShowcaseEntry(
             id: "memory-match-game",
             title: "Memory Match Game",
             category: "Playful",
@@ -2263,6 +3070,24 @@ enum ComponentRegistry {
             keywords: ["memory game", "match pairs", "concentration", "card flip", "game", "pairs", "flip animation", "puzzle", "juego de memoria", "parejas", "memorama", "girar cartas", "juego", "emparejar", "animación de giro", "puzle"],
             minIOS: "18.0",
             demo: { AnyView(MemoryMatchGameDemo()) }
+        ),
+        ShowcaseEntry(
+            id: "quiz-question-flow",
+            title: "Quiz Question Flow",
+            category: "Playful",
+            summary: "A multiple-choice quiz with a progress bar, answers that turn green or red, an explanation banner, a slide to the next question and a score ring at the end.",
+            keywords: ["quiz", "trivia", "multiple choice", "questions and answers", "score ring", "progress bar", "game", "education", "cuestionario", "trivial", "opción múltiple", "preguntas y respuestas", "anillo de puntuación", "barra de progreso", "juego", "educación"],
+            minIOS: "18.0",
+            demo: { AnyView(QuizQuestionFlowDemo()) }
+        ),
+        ShowcaseEntry(
+            id: "sliding-tile-puzzle",
+            title: "Sliding Tile Puzzle",
+            category: "Playful",
+            summary: "The classic fifteen puzzle in three by three or four by four: tap a tile in line with the gap to slide the row, with moves, a clock and a shuffle that is always solvable.",
+            keywords: ["sliding puzzle", "fifteen puzzle", "15 puzzle", "tile puzzle", "game", "shuffle", "brain teaser", "numbers", "puzle deslizante", "rompecabezas", "juego del 15", "fichas", "juego", "barajar", "acertijo", "números"],
+            minIOS: "18.0",
+            demo: { AnyView(SlidingTilePuzzleDemo()) }
         ),
         ShowcaseEntry(
             id: "slot-machine-reels",
@@ -2281,6 +3106,42 @@ enum ComponentRegistry {
             keywords: ["spin wheel", "roulette", "prize wheel", "fortune", "random", "game", "lucky draw", "ruleta", "rueda de premios", "premio", "fortuna", "aleatorio", "juego", "sorteo"],
             minIOS: "18.0",
             demo: { AnyView(SpinWheelRouletteDemo()) }
+        ),
+        ShowcaseEntry(
+            id: "tic-tac-toe-board",
+            title: "Tic Tac Toe Board",
+            category: "Playful",
+            summary: "A game of noughts and crosses whose marks draw themselves, with a struck winning line, a score, and an opponent that never loses.",
+            keywords: ["tic tac toe", "noughts and crosses", "board game", "game", "minimax", "computer opponent", "three in a row", "score", "tres en raya", "tic tac toe", "juego de mesa", "juego", "minimax", "rival de la máquina", "tres en línea", "marcador"],
+            minIOS: "18.0",
+            demo: { AnyView(TicTacToeBoardDemo()) }
+        ),
+        ShowcaseEntry(
+            id: "follow-toggle-button",
+            title: "Follow Toggle Button",
+            category: "Profiles",
+            summary: "A follow button that shows a spinner while it saves, morphs into a quieter Following, asks before unfollowing and shakes back when the request fails, with a round badge variant for avatars.",
+            keywords: ["follow button", "following", "unfollow", "subscribe", "social", "loading button", "avatar badge", "toggle", "botón seguir", "siguiendo", "dejar de seguir", "suscribirse", "red social", "botón con carga", "insignia de avatar", "interruptor"],
+            minIOS: "18.0",
+            demo: { AnyView(FollowToggleButtonDemo()) }
+        ),
+        ShowcaseEntry(
+            id: "generated-avatar",
+            title: "Generated Avatar",
+            category: "Profiles",
+            summary: "An avatar generated from a name, the same every time: initials on a hashed gradient or a mirrored identicon, as a circle or a rounded square.",
+            keywords: ["avatar", "initials", "identicon", "placeholder avatar", "profile picture", "monogram", "hash color", "user icon", "avatar", "iniciales", "identicon", "avatar por defecto", "foto de perfil", "monograma", "color por hash", "icono de usuario"],
+            minIOS: "18.0",
+            demo: { AnyView(GeneratedAvatarDemo()) }
+        ),
+        ShowcaseEntry(
+            id: "presence-status-avatar",
+            title: "Presence Status Avatar",
+            category: "Profiles",
+            summary: "An avatar with a presence dot cut out of its corner that shows online, away, busy or offline by shape as well as by color, on a circle or a rounded square.",
+            keywords: ["avatar", "presence", "online status", "status dot", "away", "busy", "do not disturb", "profile picture", "avatar", "presencia", "estado en línea", "punto de estado", "ausente", "ocupado", "no molestar", "foto de perfil"],
+            minIOS: "18.0",
+            demo: { AnyView(PresenceStatusAvatarDemo()) }
         ),
         ShowcaseEntry(
             id: "profile-header-stretchy",
@@ -2346,6 +3207,15 @@ enum ComponentRegistry {
             demo: { AnyView(DownloadPillProgressDemo()) }
         ),
         ShowcaseEntry(
+            id: "flight-progress-arc",
+            title: "Flight Progress Arc",
+            category: "Progress",
+            summary: "A flight card with a plane that glides along a dotted arc between two airport codes, with the departure and arrival times, the time left and a status pill.",
+            keywords: ["flight", "plane", "airport", "travel", "trip progress", "boarding pass", "arc", "time left", "flight status", "vuelo", "avión", "aeropuerto", "viaje", "progreso del viaje", "tarjeta de embarque", "arco", "tiempo restante", "estado del vuelo"],
+            minIOS: "18.0",
+            demo: { AnyView(FlightProgressArcDemo()) }
+        ),
+        ShowcaseEntry(
             id: "gradient-progress-bar",
             title: "Gradient Progress Bar",
             category: "Progress",
@@ -2364,6 +3234,15 @@ enum ComponentRegistry {
             demo: { AnyView(LiquidFillProgressDemo()) }
         ),
         ShowcaseEntry(
+            id: "pomodoro-timer-card",
+            title: "Pomodoro Timer Card",
+            category: "Progress",
+            summary: "A focus timer card that cycles through focus sessions and breaks, with a ring that empties, session dots and Start, Pause and Skip buttons.",
+            keywords: ["pomodoro", "focus timer", "timer", "countdown", "break", "productivity", "study timer", "ring", "pomodoro", "temporizador de concentración", "temporizador", "cuenta atrás", "descanso", "productividad", "estudio", "anillo"],
+            minIOS: "18.0",
+            demo: { AnyView(PomodoroTimerCardDemo()) }
+        ),
+        ShowcaseEntry(
             id: "step-progress-indicator",
             title: "Step Progress Indicator",
             category: "Progress",
@@ -2373,6 +3252,15 @@ enum ComponentRegistry {
             demo: { AnyView(StepProgressIndicatorDemo()) }
         ),
         ShowcaseEntry(
+            id: "stopwatch-with-laps",
+            title: "Stopwatch With Laps",
+            category: "Progress",
+            summary: "A stopwatch with hundredths that runs from a start date, Start, Stop, Lap and Reset buttons, and a list of laps with the fastest in green and the slowest in red.",
+            keywords: ["stopwatch", "lap timer", "laps", "split times", "chronometer", "elapsed time", "workout timer", "running", "cronómetro", "vueltas", "tiempos parciales", "temporizador de vueltas", "tiempo transcurrido", "entrenamiento", "carrera", "parciales"],
+            minIOS: "18.0",
+            demo: { AnyView(StopwatchWithLapsDemo()) }
+        ),
+        ShowcaseEntry(
             id: "auto-advance-carousel",
             title: "Auto Advance Carousel",
             category: "Scrolling",
@@ -2380,6 +3268,15 @@ enum ComponentRegistry {
             keywords: ["carousel", "auto advance", "autoplay", "banner", "slideshow", "paging", "timer", "carrusel", "avance automático", "reproducción automática", "banner", "presentación", "paginación", "temporizador"],
             minIOS: "18.0",
             demo: { AnyView(AutoAdvanceCarouselDemo()) }
+        ),
+        ShowcaseEntry(
+            id: "circle-expand-onboarding",
+            title: "Circle Expand Onboarding",
+            category: "Scrolling",
+            summary: "An onboarding where each page grows out of the Next button as a circle of its color, with dots, Skip and a Get started button.",
+            keywords: ["onboarding", "circle reveal", "expanding circle", "welcome screens", "walkthrough", "concentric", "page transition", "first launch", "onboarding", "círculo que crece", "revelado circular", "pantallas de bienvenida", "recorrido", "concéntrico", "transición de página", "primer inicio"],
+            minIOS: "18.0",
+            demo: { AnyView(CircleExpandOnboardingDemo()) }
         ),
         ShowcaseEntry(
             id: "cover-flow-carousel",
@@ -2407,6 +3304,15 @@ enum ComponentRegistry {
             keywords: ["marquee", "infinite scroll", "ticker", "chips", "loop", "auto scroll", "tags", "marquesina", "desplazamiento infinito", "chips", "bucle", "etiquetas", "automático"],
             minIOS: "18.0",
             demo: { AnyView(InfiniteMarqueeRowDemo()) }
+        ),
+        ShowcaseEntry(
+            id: "liquid-pull-to-refresh",
+            title: "Liquid Pull To Refresh",
+            category: "Scrolling",
+            summary: "A pull to refresh whose liquid drop stretches from the top edge, snaps off past a threshold, spins as a ring while the refresh runs and melts back up.",
+            keywords: ["pull to refresh", "liquid", "drop", "blob", "refresh", "gooey", "spinner", "scroll", "reload", "deslizar para actualizar", "líquido", "gota", "actualizar", "recargar", "indicador de carga", "desplazamiento", "tirar para refrescar"],
+            minIOS: "18.0",
+            demo: { AnyView(LiquidPullToRefreshDemo()) }
         ),
         ShowcaseEntry(
             id: "netflix-rows-scroller",
@@ -2481,6 +3387,15 @@ enum ComponentRegistry {
             demo: { AnyView(ScrollProgressBarDemo()) }
         ),
         ShowcaseEntry(
+            id: "scroll-tilt-hero",
+            title: "Scroll Tilt Hero",
+            category: "Scrolling",
+            summary: "A landing hero whose device-like card starts tilted back in 3D and turns flat, grows and softens its shadow as the page scrolls.",
+            keywords: ["scroll animation", "3d tilt", "hero", "landing page", "device mockup", "perspective", "scroll effect", "onboarding", "animación de scroll", "inclinación 3d", "portada", "página de inicio", "maqueta de dispositivo", "perspectiva", "efecto de desplazamiento", "bienvenida"],
+            minIOS: "18.0",
+            demo: { AnyView(ScrollTiltHeroDemo()) }
+        ),
+        ShowcaseEntry(
             id: "scroll-visibility-reveal",
             title: "Scroll Visibility Reveal",
             category: "Scrolling",
@@ -2517,6 +3432,15 @@ enum ComponentRegistry {
             demo: { AnyView(VerticalFullScreenFeedDemo()) }
         ),
         ShowcaseEntry(
+            id: "action-sheet-menu",
+            title: "Action Sheet Menu",
+            category: "Sheets",
+            summary: "A custom action sheet presented with a binding: a card of actions with symbols and subtitles over a dimmed backdrop, a Cancel button under it, and a drag down to dismiss.",
+            keywords: ["action sheet", "bottom sheet", "menu", "actions", "destructive", "drag to dismiss", "cancel", "modal", "hoja de acciones", "hoja inferior", "menú", "acciones", "destructivo", "arrastrar para cerrar", "cancelar", "modal"],
+            minIOS: "18.0",
+            demo: { AnyView(ActionSheetMenuDemo()) }
+        ),
+        ShowcaseEntry(
             id: "custom-detent-sheet",
             title: "Custom Detent Sheet",
             category: "Sheets",
@@ -2533,6 +3457,33 @@ enum ComponentRegistry {
             keywords: ["tray", "self sizing sheet", "dynamic height", "bottom sheet", "steps", "fit content", "detent", "bandeja", "hoja autoajustable", "altura dinámica", "hoja inferior", "pasos", "ajustar al contenido", "detent"],
             minIOS: "18.0",
             demo: { AnyView(DynamicHeightTrayDemo()) }
+        ),
+        ShowcaseEntry(
+            id: "filter-options-sheet",
+            title: "Filter Options Sheet",
+            category: "Sheets",
+            summary: "A shopping filter sheet with a sort order, category chips, a minimum rating and switches, a Reset button and a pinned button whose result count rolls as the filters change.",
+            keywords: ["filter", "filter sheet", "sort", "shopping", "chips", "rating", "results count", "reset", "bottom sheet", "filtro", "hoja de filtros", "ordenar", "tienda", "chips", "valoración", "número de resultados", "restablecer", "hoja inferior"],
+            minIOS: "18.0",
+            demo: { AnyView(FilterOptionsSheetDemo()) }
+        ),
+        ShowcaseEntry(
+            id: "floating-card-sheet",
+            title: "Floating Card Sheet",
+            category: "Sheets",
+            summary: "A rounded card that springs up over a dimmed screen with margins around it and a close button, for pairing prompts and confirmations, presented with a binding and dragged down to dismiss.",
+            keywords: ["floating sheet", "card sheet", "pairing card", "bottom card", "modal", "drag to dismiss", "popup", "confirmation", "hoja flotante", "tarjeta flotante", "tarjeta de emparejamiento", "tarjeta inferior", "modal", "arrastrar para cerrar", "ventana emergente", "confirmación"],
+            minIOS: "18.0",
+            demo: { AnyView(FloatingCardSheetDemo()) }
+        ),
+        ShowcaseEntry(
+            id: "unsaved-changes-sheet",
+            title: "Unsaved Changes Sheet",
+            category: "Sheets",
+            summary: "An editing sheet with Cancel and Save that will not swipe away with unsaved changes and asks before discarding them.",
+            keywords: ["unsaved changes", "discard changes", "edit sheet", "cancel save", "confirmation dialog", "dismiss", "draft", "form", "cambios sin guardar", "descartar cambios", "hoja de edición", "cancelar guardar", "diálogo de confirmación", "cerrar", "borrador", "formulario"],
+            minIOS: "18.0",
+            demo: { AnyView(UnsavedChangesSheetDemo()) }
         ),
         ShowcaseEntry(
             id: "whats-new-sheet",
@@ -2574,6 +3525,18 @@ enum ComponentRegistry {
             demo: { AnyView(ScrollingTabStripDemo()) }
         ),
         ShowcaseEntry(
+            id: "search-tab-screen",
+            title: "Search Tab Screen",
+            category: "Tabs",
+            summary: "A tab view with a search tab set apart by the system that filters a list ignoring case and accents, and remembers recent searches.",
+            keywords: ["search tab", "tab bar", "search", "recent searches", "filter list", "searchable", "liquid glass", "tabs", "pestaña de búsqueda", "barra de pestañas", "búsqueda", "búsquedas recientes", "filtrar lista", "buscador", "cristal líquido", "pestañas"],
+            minIOS: "26.0",
+            demo: {
+                guard #available(iOS 26.0, *) else { return nil }
+                return AnyView(SearchTabScreenDemo())
+            }
+        ),
+        ShowcaseEntry(
             id: "tabs-picker-pages",
             title: "Tabs Picker Pages",
             category: "Tabs",
@@ -2604,6 +3567,24 @@ enum ComponentRegistry {
             demo: { AnyView(BouncyLettersTextDemo()) }
         ),
         ShowcaseEntry(
+            id: "circular-text",
+            title: "Circular Text",
+            category: "Text",
+            summary: "Text laid around a circle like the lettering of a seal, each glyph spaced by its own width, reading over the top or along the bottom, and turning slowly if you want.",
+            keywords: ["circular text", "text on a circle", "curved text", "text on path", "seal", "badge", "stamp", "rotating text", "texto circular", "texto en círculo", "texto curvo", "sello", "insignia", "emblema", "texto que gira", "texto en arco"],
+            minIOS: "18.0",
+            demo: { AnyView(CircularTextDemo()) }
+        ),
+        ShowcaseEntry(
+            id: "code-block-view",
+            title: "Code Block View",
+            category: "Text",
+            summary: "A code snippet card with its language, a copy button that confirms with a checkmark, line numbers that stay put while long lines scroll sideways, highlighted lines and light syntax coloring.",
+            keywords: ["code block", "code snippet", "syntax highlighting", "line numbers", "copy code", "monospaced", "source code", "documentation", "bloque de código", "fragmento de código", "resaltado de sintaxis", "números de línea", "copiar código", "monoespaciada", "código fuente", "documentación"],
+            minIOS: "18.0",
+            demo: { AnyView(CodeBlockViewDemo()) }
+        ),
+        ShowcaseEntry(
             id: "counting-number-text",
             title: "Counting Number Text",
             category: "Text",
@@ -2611,6 +3592,15 @@ enum ComponentRegistry {
             keywords: ["counter", "count up", "number", "numeric text", "content transition", "statistics", "odometer", "contador", "contar", "número", "transición de contenido", "estadísticas", "cifras"],
             minIOS: "18.0",
             demo: { AnyView(CountingNumberTextDemo()) }
+        ),
+        ShowcaseEntry(
+            id: "dot-matrix-ticker",
+            title: "Dot Matrix Ticker",
+            category: "Text",
+            summary: "An LED dot-matrix sign that scrolls a message across glowing round dots, with a built-in five by seven font, like a departures board.",
+            keywords: ["led sign", "dot matrix", "ticker", "departures board", "scrolling text", "pixel font", "marquee", "transit", "letrero led", "matriz de puntos", "texto desplazable", "panel de salidas", "fuente de píxeles", "marquesina", "transporte", "cartel luminoso"],
+            minIOS: "18.0",
+            demo: { AnyView(DotMatrixTickerDemo()) }
         ),
         ShowcaseEntry(
             id: "glitch-text",
@@ -2631,6 +3621,15 @@ enum ComponentRegistry {
             demo: { AnyView(GlyphWaveTextDemo()) }
         ),
         ShowcaseEntry(
+            id: "hand-drawn-highlight-text",
+            title: "Hand Drawn Highlight Text",
+            category: "Text",
+            summary: "A paragraph whose marked phrases get a marker highlight, underline, wavy line or circle that draws itself by hand, one after another, following the words as they wrap.",
+            keywords: ["highlight", "highlighter", "marker", "underline", "wavy underline", "circle annotation", "hand drawn", "text annotation", "text renderer", "resaltado", "rotulador", "marcador", "subrayado", "subrayado ondulado", "círculo", "dibujado a mano", "anotación de texto"],
+            minIOS: "18.0",
+            demo: { AnyView(HandDrawnHighlightTextDemo()) }
+        ),
+        ShowcaseEntry(
             id: "highlighted-search-text",
             title: "Highlighted Search Text",
             category: "Text",
@@ -2647,6 +3646,24 @@ enum ComponentRegistry {
             keywords: ["karaoke", "lyrics", "sing along", "text fill", "highlight", "music", "text renderer", "karaoke", "letra", "letras de canciones", "cantar", "relleno de texto", "resaltado", "música"],
             minIOS: "18.0",
             demo: { AnyView(KaraokeLyricsTextDemo()) }
+        ),
+        ShowcaseEntry(
+            id: "linkified-text",
+            title: "Linkified Text",
+            category: "Text",
+            summary: "Text that finds its mentions, hashtags and web addresses, colors them and reports each tap to a closure instead of opening the browser.",
+            keywords: ["mentions", "hashtags", "links", "detect urls", "tappable text", "attributed string", "social feed", "open url", "menciones", "hashtags", "enlaces", "detectar direcciones", "texto pulsable", "texto con atributos", "feed social", "abrir enlace"],
+            minIOS: "18.0",
+            demo: { AnyView(LinkifiedTextDemo()) }
+        ),
+        ShowcaseEntry(
+            id: "markdown-blocks-view",
+            title: "Markdown Blocks View",
+            category: "Text",
+            summary: "A renderer for headings, lists, quotes, task items, rules and fenced code in Markdown, with inline styles, for chat answers and release notes.",
+            keywords: ["markdown", "markdown renderer", "rich text", "release notes", "chat answer", "code block", "task list", "attributed string", "markdown", "renderizar markdown", "texto enriquecido", "notas de versión", "respuesta de chat", "bloque de código", "lista de tareas", "texto con atributos"],
+            minIOS: "18.0",
+            demo: { AnyView(MarkdownBlocksViewDemo()) }
         ),
         ShowcaseEntry(
             id: "marquee-text",
@@ -2694,6 +3711,15 @@ enum ComponentRegistry {
             demo: { AnyView(ShimmerTextDemo()) }
         ),
         ShowcaseEntry(
+            id: "spoiler-dust-text",
+            title: "Spoiler Dust Text",
+            category: "Text",
+            summary: "Text hidden as a spoiler under drifting, twinkling dust that follows each wrapped line and scatters away from the finger to reveal it.",
+            keywords: ["spoiler", "hidden text", "dust", "particles", "reveal text", "chat", "blur spoiler", "tap to reveal", "spoiler", "texto oculto", "polvo", "partículas", "revelar texto", "chat", "destripe", "tocar para revelar"],
+            minIOS: "18.0",
+            demo: { AnyView(SpoilerDustTextDemo()) }
+        ),
+        ShowcaseEntry(
             id: "streaming-text",
             title: "Streaming Text",
             category: "Text",
@@ -2739,6 +3765,15 @@ enum ComponentRegistry {
             demo: { AnyView(FloatingDockBarDemo()) }
         ),
         ShowcaseEntry(
+            id: "keyboard-accessory-bar",
+            title: "Keyboard Accessory Bar",
+            category: "Toolbars",
+            summary: "A bar above the keyboard with Previous and Next arrows that move the focus through a form, a Done button, and quick insertions for the focused field.",
+            keywords: ["keyboard toolbar", "input accessory", "previous next", "done button", "focus state", "form navigation", "dismiss keyboard", "email suffix", "barra del teclado", "accesorio de teclado", "anterior siguiente", "botón hecho", "foco", "navegar formulario", "ocultar teclado", "sufijo de correo"],
+            minIOS: "18.0",
+            demo: { AnyView(KeyboardAccessoryBarDemo()) }
+        ),
+        ShowcaseEntry(
             id: "minimizing-navigation-bar",
             title: "Minimizing Navigation Bar",
             category: "Toolbars",
@@ -2748,6 +3783,18 @@ enum ComponentRegistry {
             demo: {
                 guard #available(iOS 27.0, *) else { return nil }
                 return AnyView(MinimizingNavigationBarDemo())
+            }
+        ),
+        ShowcaseEntry(
+            id: "toolbar-spacer-groups",
+            title: "Toolbar Spacer Groups",
+            category: "Toolbars",
+            summary: "An editor screen whose toolbar actions come in groups, split into separate pieces of Liquid Glass by fixed and flexible toolbar spacers.",
+            keywords: ["toolbar", "toolbar spacer", "toolbar groups", "liquid glass", "bottom bar", "navigation bar", "editor toolbar", "primary action", "barra de herramientas", "espaciador de barra", "grupos de acciones", "cristal líquido", "barra inferior", "barra de navegación", "barra de editor", "acción principal"],
+            minIOS: "26.0",
+            demo: {
+                guard #available(iOS 26.0, *) else { return nil }
+                return AnyView(ToolbarSpacerGroupsDemo())
             }
         ),
         ShowcaseEntry(
@@ -2769,6 +3816,15 @@ enum ComponentRegistry {
             demo: { AnyView(CircleRevealTransitionDemo()) }
         ),
         ShowcaseEntry(
+            id: "clock-wipe-transition",
+            title: "Clock Wipe Transition",
+            category: "Transitions",
+            summary: "A custom transition that reveals or hides a view with a radial sweep, like the hand of a clock, from any start angle and in either direction.",
+            keywords: ["clock wipe", "radial wipe", "pie mask", "sweep transition", "transition", "reveal", "clock hand", "image switch", "barrido de reloj", "barrido radial", "máscara circular", "transición", "revelar", "manecilla", "cambio de imagen"],
+            minIOS: "18.0",
+            demo: { AnyView(ClockWipeTransitionDemo()) }
+        ),
+        ShowcaseEntry(
             id: "content-swap-transition",
             title: "Content Swap Transition",
             category: "Transitions",
@@ -2788,6 +3844,15 @@ enum ComponentRegistry {
                 guard #available(iOS 27.0, *) else { return nil }
                 return AnyView(CrossFadeNavigationDemo())
             }
+        ),
+        ShowcaseEntry(
+            id: "cube-pager-transition",
+            title: "Cube Pager Transition",
+            category: "Transitions",
+            summary: "A horizontal pager whose pages turn like the faces of a cube, following the finger and settling on the nearest page.",
+            keywords: ["cube", "pager", "3d transition", "stories", "paging scroll view", "rotation", "perspective", "swipe pages", "cubo", "paginador", "transición 3d", "historias", "scroll paginado", "rotación", "perspectiva", "deslizar páginas"],
+            minIOS: "18.0",
+            demo: { AnyView(CubePagerTransitionDemo()) }
         ),
         ShowcaseEntry(
             id: "dissolve-shader-transition",
@@ -2817,6 +3882,24 @@ enum ComponentRegistry {
             demo: { AnyView(InteractivePagerTransitionDemo()) }
         ),
         ShowcaseEntry(
+            id: "liquid-swipe-pager",
+            title: "Liquid Swipe Pager",
+            category: "Transitions",
+            summary: "A pager whose next page pours in from the edge as a liquid wave that follows the finger, then floods the screen or settles back.",
+            keywords: ["liquid swipe", "pager", "wave", "onboarding", "page transition", "drag", "bulge", "fluid", "deslizamiento líquido", "paginador", "ola", "introducción", "transición de página", "arrastrar", "fluido", "onda"],
+            minIOS: "18.0",
+            demo: { AnyView(LiquidSwipePagerDemo()) }
+        ),
+        ShowcaseEntry(
+            id: "logo-mask-reveal",
+            title: "Logo Mask Reveal",
+            category: "Transitions",
+            summary: "A launch-style reveal where a logo on a solid cover pulses, then grows into a window onto the first screen of the app until the cover is gone.",
+            keywords: ["launch screen", "splash", "logo reveal", "mask", "intro animation", "app opening", "zoom reveal", "window", "pantalla de inicio", "splash", "revelado de logo", "máscara", "animación de entrada", "apertura de la app", "zoom", "ventana"],
+            minIOS: "18.0",
+            demo: { AnyView(LogoMaskRevealDemo()) }
+        ),
+        ShowcaseEntry(
             id: "matched-hero-card",
             title: "Matched Hero Card",
             category: "Transitions",
@@ -2833,6 +3916,15 @@ enum ComponentRegistry {
             keywords: ["transition", "parallax", "push", "page transition", "slide", "custom transition", "transición", "parallax", "empujar", "cambio de página", "deslizar", "transición personalizada"],
             minIOS: "18.0",
             demo: { AnyView(ParallaxPushTransitionDemo()) }
+        ),
+        ShowcaseEntry(
+            id: "shatter-transition",
+            title: "Shatter Transition",
+            category: "Transitions",
+            summary: "A transition that breaks a view into triangular shards that fly off, spin and fall as they fade, and fly back together when it returns.",
+            keywords: ["shatter", "break", "glass", "shards", "explode", "pieces", "triangles", "removal transition", "canvas", "physics", "romper", "hacer añicos", "cristal", "fragmentos", "explotar", "piezas", "triángulos", "transición de salida", "canvas", "física"],
+            minIOS: "18.0",
+            demo: { AnyView(ShatterTransitionDemo()) }
         ),
         ShowcaseEntry(
             id: "slide-scale-transition",

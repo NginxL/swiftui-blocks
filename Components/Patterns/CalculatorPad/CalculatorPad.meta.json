@@ -1,0 +1,52 @@
+{
+  "id": "calculator-pad",
+  "name": "CalculatorPad",
+  "title": "Calculator Pad",
+  "category": "Patterns",
+  "summary": "A working four-function calculator with round springy keys, a highlighted pending operation, repeated equals, a display that fits long numbers and Decimal math.",
+  "keywords": {
+    "en": [
+      "calculator",
+      "keypad",
+      "arithmetic",
+      "number pad",
+      "math",
+      "decimal",
+      "split the bill",
+      "pocket calculator"
+    ],
+    "es": [
+      "calculadora",
+      "teclado numérico",
+      "aritmética",
+      "operaciones",
+      "matemáticas",
+      "decimales",
+      "dividir la cuenta",
+      "calculadora de bolsillo"
+    ]
+  },
+  "difficulty": "intermediate",
+  "minIOS": "18.0",
+  "apis": [
+    "Grid",
+    "ButtonStyle",
+    "Decimal.FormatStyle",
+    "contentTransition",
+    "sensoryFeedback",
+    "AccessibilityNotification.Announcement"
+  ],
+  "origin": {
+    "kind": "original"
+  },
+  "previewSteps": [
+    "sleep 0.5",
+    "tap -x 341 -y 694",
+    "sleep 0.8",
+    "tap -x 60 -y 694",
+    "tap -x 247 -y 601",
+    "sleep 0.3",
+    "tap -x 341 -y 788",
+    "sleep 1.2"
+  ]
+}

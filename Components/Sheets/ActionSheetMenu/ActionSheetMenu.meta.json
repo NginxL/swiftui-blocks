@@ -1,0 +1,26 @@
+{
+  "id": "action-sheet-menu",
+  "name": "ActionSheetMenu",
+  "title": "Action Sheet Menu",
+  "category": "Sheets",
+  "summary": "A custom action sheet presented with a binding: a card of actions with symbols and subtitles over a dimmed backdrop, a Cancel button under it, and a drag down to dismiss.",
+  "keywords": {
+    "en": ["action sheet", "bottom sheet", "menu", "actions", "destructive", "drag to dismiss", "cancel", "modal"],
+    "es": ["hoja de acciones", "hoja inferior", "menú", "acciones", "destructivo", "arrastrar para cerrar", "cancelar", "modal"]
+  },
+  "difficulty": "beginner",
+  "minIOS": "18.0",
+  "apis": ["ViewModifier", "DragGesture", "ViewThatFits", "ButtonStyle", "AccessibilityFocusState", "transition"],
+  "origin": { "kind": "original" },
+  "previewSteps": [
+    "sleep 0.5",
+    "tap -x 340 -y 583",
+    "sleep 0.6",
+    "tap -x 150 -y 582",
+    "sleep 0.5",
+    "tap -x 340 -y 583",
+    "sleep 0.6",
+    "swipe --start-x 200 --start-y 600 --end-x 200 --end-y 750 --duration 0.6 --delta 4",
+    "sleep 0.3"
+  ]
+}

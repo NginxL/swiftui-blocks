@@ -1,0 +1,15 @@
+{
+  "id": "interactive-dot-grid-background",
+  "name": "InteractiveDotGridBackground",
+  "title": "Interactive Dot Grid Background",
+  "category": "Backgrounds",
+  "summary": "A grid of dots that parts around the finger, glows in an accent color, springs back on release and ripples outward from a tap.",
+  "keywords": {
+    "en": ["background", "dot grid", "dots", "interactive", "touch", "ripple", "spring", "canvas"],
+    "es": ["fondo", "cuadrícula de puntos", "puntos", "interactivo", "táctil", "onda", "muelle", "animado"]
+  },
+  "difficulty": "intermediate",
+  "minIOS": "18.0",
+  "apis": ["Canvas", "TimelineView", "DragGesture", "GraphicsContext"],
+  "origin": { "kind": "inspired", "credit": "React Bits Dot Grid", "url": "https://reactbits.dev/backgrounds/dot-grid" }
+}

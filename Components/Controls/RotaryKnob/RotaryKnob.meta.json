@@ -1,0 +1,15 @@
+{
+  "id": "rotary-knob",
+  "name": "RotaryKnob",
+  "title": "Rotary Knob",
+  "category": "Controls",
+  "summary": "A round knob turned by dragging around it, with tick marks, a value arc, detents with haptics and a readout, in a flat or raised style.",
+  "keywords": {
+    "en": ["rotary knob", "dial", "potentiometer", "volume knob", "audio control", "circular control", "detents", "mixer"],
+    "es": ["perilla", "potenciómetro", "dial", "control de volumen", "mando giratorio", "control de audio", "mezclador", "rueda"]
+  },
+  "difficulty": "intermediate",
+  "minIOS": "18.0",
+  "apis": ["DragGesture", "GeometryReader", "Shape", "sensoryFeedback", "accessibilityAdjustableAction"],
+  "origin": { "kind": "original" }
+}

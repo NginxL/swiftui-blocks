@@ -1,0 +1,15 @@
+{
+  "id": "sorting-visualizer",
+  "name": "SortingVisualizer",
+  "title": "Sorting Visualizer",
+  "category": "Animations",
+  "summary": "Bars sorted step by step by bubble, insertion, selection or quick sort, with the compared pair highlighted, swaps that slide, and play, step, shuffle and speed controls.",
+  "keywords": {
+    "en": ["sorting visualizer", "sorting algorithm", "bubble sort", "quick sort", "insertion sort", "selection sort", "bar chart animation", "algorithm visualization"],
+    "es": ["visualizador de ordenación", "algoritmo de ordenación", "ordenamiento burbuja", "quicksort", "ordenación por inserción", "ordenación por selección", "animación de barras", "visualización de algoritmos"]
+  },
+  "difficulty": "intermediate",
+  "minIOS": "18.0",
+  "apis": ["withAnimation", "UnevenRoundedRectangle", "task(id:)", "sensoryFeedback", "Slider"],
+  "origin": { "kind": "original" }
+}

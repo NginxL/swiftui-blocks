@@ -1,0 +1,50 @@
+{
+  "id": "phone-number-field",
+  "name": "PhoneNumberField",
+  "title": "Phone Number Field",
+  "category": "Inputs",
+  "summary": "A phone number field with a searchable country picker that formats the number as it is typed and reports it in international form with a validity flag.",
+  "keywords": {
+    "en": [
+      "phone number",
+      "telephone",
+      "country code",
+      "dial code",
+      "country picker",
+      "flag",
+      "sign up",
+      "international"
+    ],
+    "es": [
+      "número de teléfono",
+      "teléfono",
+      "prefijo",
+      "código de país",
+      "selector de país",
+      "bandera",
+      "registro",
+      "internacional"
+    ]
+  },
+  "difficulty": "intermediate",
+  "minIOS": "18.0",
+  "apis": [
+    "TextField",
+    "searchable",
+    "Locale",
+    "AnyLayout",
+    "FocusState"
+  ],
+  "origin": {
+    "kind": "original"
+  },
+  "previewSteps": [
+    "tap -x 300 -y 240",
+    "sleep 0.5",
+    "key-sequence --keycodes 31,39,31,34,34,34,39,30,33,32 --delay 0.08",
+    "sleep 0.6",
+    "tap -x 75 -y 240",
+    "sleep 0.2",
+    "tap -x 200 -y 760"
+  ]
+}

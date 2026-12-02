@@ -1,0 +1,45 @@
+{
+  "id": "countdown-resend-button",
+  "name": "CountdownResendButton",
+  "title": "Countdown Resend Button",
+  "category": "Buttons",
+  "summary": "A Resend Code button that disables itself after each send and counts down to when it works again, with waits that grow with every attempt.",
+  "keywords": {
+    "en": [
+      "resend code",
+      "countdown",
+      "verification code",
+      "otp",
+      "cooldown",
+      "timer button",
+      "two-factor",
+      "rate limit"
+    ],
+    "es": [
+      "reenviar código",
+      "cuenta atrás",
+      "código de verificación",
+      "otp",
+      "tiempo de espera",
+      "botón con temporizador",
+      "doble factor",
+      "límite de intentos"
+    ]
+  },
+  "difficulty": "beginner",
+  "minIOS": "18.0",
+  "apis": [
+    "contentTransition",
+    "task(id:)",
+    "Duration.TimeFormatStyle",
+    "accessibilityValue"
+  ],
+  "origin": {
+    "kind": "original"
+  },
+  "previewSteps": [
+    "sleep 0.1",
+    "tap -x 201 -y 577",
+    "sleep 4.9"
+  ]
+}

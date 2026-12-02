@@ -1,0 +1,15 @@
+{
+  "id": "color-wheel-picker",
+  "name": "ColorWheelPicker",
+  "title": "Color Wheel Picker",
+  "category": "Pickers",
+  "summary": "A color wheel for hue and saturation with a brightness slider, the previous and new color side by side, and a hex code you can copy.",
+  "keywords": {
+    "en": ["color wheel", "color picker", "hue saturation brightness", "hsb", "hex color", "brightness slider", "swatch", "colour picker"],
+    "es": ["rueda de color", "selector de color", "tono saturación brillo", "hsb", "color hexadecimal", "control de brillo", "muestra de color", "paleta"]
+  },
+  "difficulty": "intermediate",
+  "minIOS": "18.0",
+  "apis": ["AngularGradient", "RadialGradient", "DragGesture", "Color.Resolved", "accessibilityAdjustableAction", "UIPasteboard"],
+  "origin": { "kind": "original" }
+}

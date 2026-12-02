@@ -1,0 +1,40 @@
+{
+  "id": "storage-usage-bar",
+  "name": "StorageUsageBar",
+  "title": "Storage Usage Bar",
+  "category": "Charts",
+  "summary": "A segmented storage bar with a legend, whose categories grow in on appear and highlight with their share when tapped.",
+  "keywords": {
+    "en": [
+      "storage bar",
+      "usage bar",
+      "segmented bar",
+      "stacked bar",
+      "disk space",
+      "storage",
+      "legend",
+      "capacity"
+    ],
+    "es": [
+      "barra de almacenamiento",
+      "barra de uso",
+      "barra segmentada",
+      "barra apilada",
+      "espacio en disco",
+      "almacenamiento",
+      "leyenda",
+      "capacidad"
+    ]
+  },
+  "difficulty": "beginner",
+  "minIOS": "18.0",
+  "apis": [
+    "GeometryReader",
+    "AnyLayout",
+    "ScaledMetric",
+    "UnitInformationStorage"
+  ],
+  "origin": {
+    "kind": "original"
+  }
+}

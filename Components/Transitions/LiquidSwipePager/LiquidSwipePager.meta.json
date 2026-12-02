@@ -1,0 +1,15 @@
+{
+  "id": "liquid-swipe-pager",
+  "name": "LiquidSwipePager",
+  "title": "Liquid Swipe Pager",
+  "category": "Transitions",
+  "summary": "A pager whose next page pours in from the edge as a liquid wave that follows the finger, then floods the screen or settles back.",
+  "keywords": {
+    "en": ["liquid swipe", "pager", "wave", "onboarding", "page transition", "drag", "bulge", "fluid"],
+    "es": ["deslizamiento líquido", "paginador", "ola", "introducción", "transición de página", "arrastrar", "fluido", "onda"]
+  },
+  "difficulty": "advanced",
+  "minIOS": "18.0",
+  "apis": ["Shape", "AnimatablePair", "DragGesture", "GestureState", "mask", "withAnimation"],
+  "origin": { "kind": "inspired", "credit": "Liquid Swipe by Cuberto", "url": "https://github.com/Cuberto/liquid-swipe" }
+}

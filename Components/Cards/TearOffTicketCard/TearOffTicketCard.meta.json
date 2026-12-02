@@ -1,0 +1,15 @@
+{
+  "id": "tear-off-ticket-card",
+  "name": "TearOffTicketCard",
+  "title": "Tear Off Ticket Card",
+  "category": "Cards",
+  "summary": "A notched ticket with a dotted perforation and a barcode stub you drag to tear off, which falls away and stamps the ticket as used.",
+  "keywords": {
+    "en": ["ticket", "tear off", "stub", "perforation", "barcode", "event pass", "boarding pass", "check in"],
+    "es": ["entrada", "arrancar", "resguardo", "perforado", "código de barras", "pase de evento", "tarjeta de embarque", "validar"]
+  },
+  "difficulty": "intermediate",
+  "minIOS": "18.0",
+  "apis": ["Shape", "UIGestureRecognizerRepresentable", "UIPanGestureRecognizer", "AnyTransition.asymmetric", "Canvas", "accessibilityActions"],
+  "origin": { "kind": "original" }
+}

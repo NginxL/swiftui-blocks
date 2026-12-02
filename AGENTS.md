@@ -149,8 +149,9 @@ anything else:
 | `apis` | The main Apple APIs it uses: `["MeshGradient", "TimelineView"]` |
 | `origin` | `{ "kind": "original" }`, `{ "kind": "inspired", "credit": "...", "url": "..." }` or `{ "kind": "adapted", "url": "...", "license": "..." }` |
 
-Two more are optional and only steer the recording: `previewSteps` and
-`previewManual`, explained in [Recording a preview](#recording-a-preview).
+Three more are optional and only steer the recording: `previewSteps` and
+`previewManual`, explained in [Recording a preview](#recording-a-preview),
+and `previewCardFrame`, the index of the preview frame its card shows.
 
 ## Rules for every component
 
@@ -227,7 +228,9 @@ rest are on you.
     Next to it, a `<Name>.jpg` of 1200 by 630 pixels and 300 KB at most is
     the card its page shows when it is shared. `make preview` and
     `make record` write it from the middle frame of the preview, and
-    `make cards` remakes it from the preview there is. The card carries the
+    `make cards` remakes it from the preview there is. When the middle falls
+    where the demo starts over and the card comes out empty, set
+    `previewCardFrame` to a frame that shows the component. The card carries the
     SHA-256 of its preview, so `make check` fails when the preview changes
     and the card does not.
 12. **Name what repeats.** ✓ A number written four or more times in a
@@ -260,20 +263,47 @@ rest are on you.
     launched with `-AppleLanguages "(es)"`.
 14. **A demo stops playing when it is touched.** A demo may move by itself, so
     it looks alive and its preview records without touches, but never against
-    the person trying it. Every demo that does uses the same piece:
+    the person trying it. The first touch anywhere stops it for good, and
+    still does what it touched. Every demo that does uses the same piece: a
+    gesture recognizer that sees each touch begin and lets it through. A
+    `DragGesture(minimumDistance: 0)` on the root does not let it through.
+    Under it, a segmented `Picker`, a toolbar button with an icon and, on
+    iOS 18, a `Slider` ignore the touch.
 
     ```swift
     /// Only for this demo: it plays by itself until someone touches it.
     @State private var isAutoPlaying = true
 
-    // on the root of the demo, and inside a sheet it presents
-    .simultaneousGesture(DragGesture(minimumDistance: 0).onChanged { _ in isAutoPlaying = false })
+    // on the root of the demo, outside its NavigationStack, and on the root of a sheet it presents
+    .gesture(DemoTouchObserver { isAutoPlaying = false })
 
     // in the task that plays it
     while isAutoPlaying {
         try? await Task.sleep(for: .seconds(1.3))
         guard !Task.isCancelled, isAutoPlaying else { return }
         // the next step
+    }
+
+    // last in the demo section, just before the #Preview
+    /// Only for this demo: it sees every touch begin and lets it through to what was touched.
+    private struct DemoTouchObserver: UIGestureRecognizerRepresentable {
+        let onTouch: () -> Void
+
+        func makeUIGestureRecognizer(context: Context) -> Recognizer {
+            let recognizer = Recognizer()
+            recognizer.onTouch = onTouch
+            return recognizer
+        }
+
+        final class Recognizer: UIGestureRecognizer {
+            var onTouch: () -> Void = {}
+
+            override func touchesBegan(_ touches: Set<UITouch>, with event: UIEvent) {
+                super.touchesBegan(touches, with: event)
+                onTouch()
+                state = .failed
+            }
+        }
     }
     ```
 
@@ -367,15 +397,18 @@ an iPhone 18 Pro simulator on the newest iOS, after `make catalog`, and run:
 make record COMPONENT=Buttons/PressableButtonStyle
 ```
 
-It opens the demo alone, records it and writes the preview, resized to 320
+It opens the demo alone, in English with the United States region whatever
+the simulator uses, records it and writes the preview, resized to 320
 pixels wide at 20 frames per second, and the social card. A demo that animates by itself records
 for 4 seconds. A demo that needs touches lists them in `previewSteps` in its
 metadata, as `axe batch` steps: `["tap --label Like", "sleep 1"]`.
 
 When AXe cannot perform the gesture, such as holding before a drag, record by
-hand, set `"previewManual": true` and convert it:
+hand, set `"previewManual": true` and convert it. Open the demo the way
+`make record` does, so its dates, prices and keyboard read the same:
 
 ```sh
+xcrun simctl launch booted com.magnoscg.AwesomeSwiftUI.Showcase -showcaseComponent <id> -AppleLanguages '(en)' -AppleLocale en_US
 xcrun simctl io booted recordVideo recording.mov   # Ctrl-C to stop
 make preview INPUT=recording.mov COMPONENT=Lists/ReorderableCardList
 ```

@@ -1,0 +1,41 @@
+{
+  "id": "floating-bubble-picker",
+  "name": "FloatingBubblePicker",
+  "title": "Floating Bubble Picker",
+  "category": "Pickers",
+  "summary": "A multi-select picker of floating bubbles that drift without overlapping, grow and fill with color when chosen, and enable Continue past a minimum.",
+  "keywords": {
+    "en": [
+      "bubble picker",
+      "interests",
+      "multi select",
+      "onboarding",
+      "topics",
+      "genres",
+      "physics",
+      "floating circles"
+    ],
+    "es": [
+      "selector de burbujas",
+      "intereses",
+      "selección múltiple",
+      "onboarding",
+      "temas",
+      "géneros",
+      "física",
+      "círculos flotantes"
+    ]
+  },
+  "difficulty": "advanced",
+  "minIOS": "18.0",
+  "apis": [
+    "TimelineView",
+    "onGeometryChange",
+    "ScaledMetric",
+    "accessibilityRepresentation",
+    "sensoryFeedback"
+  ],
+  "origin": {
+    "kind": "original"
+  }
+}

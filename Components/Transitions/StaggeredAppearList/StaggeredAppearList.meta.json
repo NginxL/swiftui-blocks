@@ -11,5 +11,6 @@
   "difficulty": "beginner",
   "minIOS": "18.0",
   "apis": ["Animation.delay", "animation(_:value:)", "offset", "opacity"],
-  "origin": { "kind": "original" }
+  "origin": { "kind": "original" },
+  "previewCardFrame": 16
 }

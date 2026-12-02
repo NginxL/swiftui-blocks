@@ -1,0 +1,47 @@
+{
+  "id": "corner-peel-reveal",
+  "name": "CornerPeelReveal",
+  "title": "Corner Peel Reveal",
+  "category": "Gestures",
+  "summary": "A card whose corner peels back like a sticker, folding over with a shaded paper back to reveal what lies beneath it.",
+  "keywords": {
+    "en": [
+      "peel",
+      "sticker",
+      "page curl",
+      "fold",
+      "reveal",
+      "coupon",
+      "drag",
+      "corner"
+    ],
+    "es": [
+      "despegar",
+      "pegatina",
+      "doblar página",
+      "pliegue",
+      "revelar",
+      "cupón",
+      "arrastrar",
+      "esquina"
+    ]
+  },
+  "difficulty": "advanced",
+  "minIOS": "18.0",
+  "apis": [
+    "DragGesture",
+    "Animatable",
+    "Path",
+    "CGAffineTransform",
+    "mask",
+    "LinearGradient"
+  ],
+  "origin": {
+    "kind": "original"
+  },
+  "previewSteps": [
+    "sleep 0.5",
+    "swipe --start-x 358 --start-y 554 --end-x 100 --end-y 395 --duration 1.6 --delta 3",
+    "sleep 1.2"
+  ]
+}
