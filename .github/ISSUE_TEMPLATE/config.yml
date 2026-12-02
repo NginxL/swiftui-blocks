@@ -1,5 +1,8 @@
 blank_issues_enabled: false
 contact_links:
+  - name: Questions and ideas
+    url: https://github.com/magnoscg/swiftui-blocks/discussions
+    about: Ask how to use a component, or suggest what to build next.
   - name: Security vulnerability
     url: https://github.com/magnoscg/swiftui-blocks/security/advisories/new
     about: Report it privately, never in a public issue.

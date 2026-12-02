@@ -25,6 +25,7 @@ npx skills add magnoscg/swiftui-blocks-skill
 
 It works with Claude Code, Codex, Copilot CLI, Cursor and Gemini CLI.
 No agent? [Copy the file yourself](#no-agent-copy-the-file).
+If it saves you time, a ⭐ helps other iOS developers find it.
 
 <div align="center">
 
@@ -196,6 +197,12 @@ Ideas, components and fixes are welcome. Start with
 the commands, for you and for your agent: a change is done when `make verify`
 passes. Everyone involved follows the [code of conduct](CODE_OF_CONDUCT.md),
 and vulnerabilities go through [SECURITY.md](SECURITY.md).
+
+Not sure where to begin? The
+[good first issues](https://github.com/magnoscg/swiftui-blocks/issues?q=is%3Aopen+label%3A%22good+first+issue%22)
+and [component requests](https://github.com/magnoscg/swiftui-blocks/issues?q=is%3Aopen+label%3A%22component+request%22)
+are a good start, and [Discussions](https://github.com/magnoscg/swiftui-blocks/discussions)
+is the place for questions and for ideas about what to build next.
 
 ## Credits
 

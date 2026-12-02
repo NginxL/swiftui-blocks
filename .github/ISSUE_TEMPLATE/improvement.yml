@@ -1,0 +1,36 @@
+name: Improve a component
+description: Make an existing component better, with a new option, a change of behaviour or more polish.
+labels: [enhancement]
+body:
+  - type: markdown
+    attributes:
+      value: Thanks for helping a component get better. Something that is broken is a bug report instead, and a new component has its own form.
+  - type: input
+    id: component
+    attributes:
+      label: Component
+      placeholder: Buttons/PressableButtonStyle
+    validations:
+      required: true
+  - type: textarea
+    id: change
+    attributes:
+      label: What should change?
+      description: The option, the behaviour or the detail you would improve. A screenshot or a video helps.
+    validations:
+      required: true
+  - type: textarea
+    id: reason
+    attributes:
+      label: Why does it help?
+      description: The case in your app where the component falls short today.
+  - type: dropdown
+    id: contribution
+    attributes:
+      label: Would you like to open the pull request?
+      options:
+        - Yes, I would like to work on it
+        - Maybe, with some guidance
+        - No, I am only suggesting it
+    validations:
+      required: true
