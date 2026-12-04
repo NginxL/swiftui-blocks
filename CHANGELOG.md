@@ -7,6 +7,10 @@ on `main`.
 
 ## Unreleased
 
+### Fixed
+
+- Blur Fade Transition keeps the card above the background while it blurs and fades out, so removal no longer disappears in one frame.
+
 ## 0.22.1 - 2026-12-02
 
 ### Added

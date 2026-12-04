@@ -72,6 +72,7 @@ struct BlurFadeTransitionDemo: View {
                 .frame(maxWidth: .infinity)
                 .background(.white.opacity(0.12), in: .rect(cornerRadius: 32))
                 .padding(28)
+                .zIndex(1)
                 .transition(.blurFade)
             }
         }
